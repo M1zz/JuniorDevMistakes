@@ -30,10 +30,6 @@ struct CategoryListView: View {
         }
     }
 
-    private var lockedCount: Int {
-        allCategories.count - StoreKitManager.freeCategoryLimit
-    }
-
     var body: some View {
         NavigationStack(path: $path) {
             ScrollView {
@@ -48,10 +44,6 @@ struct CategoryListView: View {
                         continueCard(item)
                     }
 
-                    if !storeManager.isPremium {
-                        proBanner
-                    }
-
                     LazyVStack(spacing: 12) {
                         ForEach(allCategories) { category in
                             let isLocked = storeManager.isCategoryLocked(category.id)
@@ -62,6 +54,7 @@ struct CategoryListView: View {
                                     CategoryCard(category: category, isLocked: true)
                                 }
                                 .buttonStyle(.plain)
+                                .accessibilityHint(Text("구독하여 잠금 해제"))
                             } else {
                                 NavigationLink(value: category) {
                                     CategoryCard(category: category, isLocked: false)
@@ -209,46 +202,6 @@ struct CategoryListView: View {
         .accessibilityElement(children: .combine)
     }
 
-    // MARK: - PRO 배너
-
-    private var proBanner: some View {
-        Button {
-            showPaywall = true
-        } label: {
-            HStack(spacing: 12) {
-                Image(systemName: "crown.fill")
-                    .font(.system(size: 16))
-                    .foregroundStyle(AppTheme.retroAmber)
-                    .accessibilityHidden(true)
-
-                VStack(alignment: .leading, spacing: 2) {
-                    Text("\(lockedCount)개 카테고리가 잠겨 있습니다")
-                        .font(.system(.subheadline, design: .rounded, weight: .semibold))
-                        .foregroundStyle(.primary)
-                    Text("PRO로 업그레이드하여 전체 학습하기")
-                        .font(.system(.caption, design: .rounded))
-                        .foregroundStyle(.secondary)
-                }
-
-                Spacer()
-
-                Image(systemName: "chevron.forward")
-                    .font(.system(size: 12, weight: .semibold))
-                    .foregroundStyle(.quaternary)
-            }
-            .padding(14)
-            .background(
-                RoundedRectangle(cornerRadius: 14)
-                    .fill(AppTheme.retroAmber.opacity(0.08))
-                    .overlay(
-                        RoundedRectangle(cornerRadius: 14)
-                            .strokeBorder(AppTheme.retroAmber.opacity(0.2), lineWidth: 1)
-                    )
-            )
-        }
-        .buttonStyle(.plain)
-    }
-
     // MARK: - 헤더 카드
 
     private var headerCard: some View {
@@ -263,36 +216,15 @@ struct CategoryListView: View {
                 .frame(width: 140, height: 140)
                 .offset(x: -80, y: 50)
 
-            HStack {
-                VStack(alignment: .leading, spacing: 8) {
-                    Text("나의 성장 여정")
-                        .font(.system(.title2, design: .rounded, weight: .bold))
-                        .foregroundStyle(.white)
-                    Text("\(manager.totalChecked) / 100 경험 완료")
-                        .font(.system(.subheadline, design: .rounded, weight: .medium))
-                        .foregroundStyle(.white.opacity(0.8))
-                }
-                Spacer()
-                ZStack {
-                    Circle()
-                        .stroke(.white.opacity(0.2), lineWidth: 5)
-                        .frame(width: 64, height: 64)
-                    Circle()
-                        .trim(from: 0, to: manager.progress)
-                        .stroke(.white, style: StrokeStyle(lineWidth: 5, lineCap: .round))
-                        .frame(width: 64, height: 64)
-                        .rotationEffect(.degrees(-90))
-                        .animation(.spring(response: 0.8), value: manager.progress)
-                    Text("\(Int(manager.progress * 100))%")
-                        .font(.system(.callout, design: .rounded, weight: .bold))
-                        .foregroundStyle(.white)
-                        .lineLimit(1)
-                        .minimumScaleFactor(0.5)
-                        .padding(6)
-                }
-                // 고리는 아랍어에서도 12시에서 시계 방향으로 찬다.
-                .environment(\.layoutDirection, .leftToRight)
+            VStack(alignment: .leading, spacing: 8) {
+                Text("나의 성장 여정")
+                    .font(.system(.title2, design: .rounded, weight: .bold))
+                    .foregroundStyle(.white)
+                Text("\(manager.totalChecked) / 100 경험 완료")
+                    .font(.system(.subheadline, design: .rounded, weight: .medium))
+                    .foregroundStyle(.white.opacity(0.8))
             }
+            .frame(maxWidth: .infinity, alignment: .leading)
             .padding(20)
         }
         .clipShape(RoundedRectangle(cornerRadius: 20))
@@ -354,22 +286,9 @@ struct CategoryCard: View {
                     Text(category.title)
                         .font(.system(.callout, design: .rounded, weight: .bold))
                         .foregroundStyle(isLocked ? .secondary : .primary)
-                    if isLocked {
-                        Text("PRO")
-                            .font(.system(.caption2, design: .rounded, weight: .bold))
-                            .foregroundStyle(.white)
-                            .padding(.horizontal, 5)
-                            .padding(.vertical, 2)
-                            .background(AppTheme.primary)
-                            .clipShape(Capsule())
-                    }
                 }
 
-                if isLocked {
-                    Text("구독하여 잠금 해제")
-                        .font(.system(.caption, design: .rounded))
-                        .foregroundStyle(.tertiary)
-                } else {
+                if !isLocked {
                     GeometryReader { geo in
                         ZStack(alignment: .leading) {
                             RoundedRectangle(cornerRadius: 4)

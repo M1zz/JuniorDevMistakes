@@ -132,13 +132,7 @@ struct OverallProgressView: View {
 
     // MARK: - Stats Grid
     private var statsGrid: some View {
-        LazyVGrid(columns: [GridItem(.flexible(), spacing: 12), GridItem(.flexible(), spacing: 12)], spacing: 12) {
-            StatCard(
-                icon: "checkmark.circle.fill",
-                color: AppTheme.actionGreen,
-                value: "\(manager.totalChecked)",
-                label: String(localized: "경험한 실수")
-            )
+        LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 12), count: 3), spacing: 12) {
             StatCard(
                 icon: "text.book.closed.fill",
                 color: AppTheme.retroAmber,
@@ -163,16 +157,10 @@ struct OverallProgressView: View {
     // MARK: - 100-Cell Progress Grid
     private var progressGrid: some View {
         VStack(alignment: .leading, spacing: 16) {
-            HStack {
-                Text("나의 실수 100")
-                    .font(.system(.body, design: .rounded, weight: .bold))
-                    .accessibilityAddTraits(.isHeader)
-                Spacer()
-                Text(verbatim: "\u{2066}\(manager.totalChecked) / 100\u{2069}")
-                    .font(.system(.footnote, design: .rounded, weight: .semibold))
-                    .foregroundStyle(.secondary)
-            }
-            .padding(.top, 4)
+            Text("나의 실수 100")
+                .font(.system(.body, design: .rounded, weight: .bold))
+                .accessibilityAddTraits(.isHeader)
+                .padding(.top, 4)
 
             LazyVGrid(
                 columns: Array(repeating: GridItem(.flexible(), spacing: 6), count: 10),
@@ -191,7 +179,7 @@ struct OverallProgressView: View {
                         .animation(.spring(response: 0.4), value: checked)
                 }
             }
-            .accessibilityHidden(true)  // 칸 100개 대신 위의 "N / 100" 을 읽는다
+            .accessibilityHidden(true)  // 칸 100개 대신 맨 위 고리의 "N / 100" 을 읽는다
         }
         .padding(20)
         .background(
