@@ -176,14 +176,9 @@ struct MistakeDetailView: View {
                     .font(.system(size: 18))
                     .foregroundStyle(AppTheme.retroAmber)
                     .accessibilityHidden(true)
-                VStack(alignment: .leading, spacing: 2) {
-                    Text("회고 질문")
-                        .font(.system(.callout, design: .rounded, weight: .bold))
-                        .foregroundStyle(AppTheme.retroAmber)
-                    Text("실수 후 스스로에게 물어보세요")
-                        .font(.system(.caption, design: .rounded))
-                        .foregroundStyle(.secondary)
-                }
+                Text("회고 질문")
+                    .font(.system(.callout, design: .rounded, weight: .bold))
+                    .foregroundStyle(AppTheme.retroAmber)
             }
             .padding(.bottom, 2)
 

@@ -148,9 +148,6 @@ struct PaywallView: View {
                             .font(.system(.subheadline, design: .rounded))
                             .foregroundStyle(.primary)
                         Spacer()
-                        Image(systemName: "checkmark")
-                            .font(.system(size: 12, weight: .bold))
-                            .foregroundStyle(AppTheme.actionGreen)
                     }
                     .padding(.horizontal, 16)
                     .padding(.vertical, 13)

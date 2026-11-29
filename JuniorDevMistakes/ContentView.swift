@@ -305,9 +305,6 @@ struct SettingsView: View {
                     }
                 } header: {
                     Text("데이터")
-                } footer: {
-                    Text("체크리스트, 회고 기록, 북마크가 모두 삭제됩니다.")
-                        .font(.system(.caption2, design: .rounded))
                 }
 
                 // 정보 섹션
