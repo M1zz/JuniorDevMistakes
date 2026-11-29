@@ -125,16 +125,6 @@ struct MistakeDetailView: View {
                         .clipShape(Capsule())
 
                     Spacer()
-
-                    if manager.isChecked(item.id) {
-                        Label("경험 완료", systemImage: "checkmark.seal.fill")
-                            .font(.system(.caption, design: .rounded, weight: .semibold))
-                            .foregroundStyle(.white)
-                            .padding(.horizontal, 12)
-                            .padding(.vertical, 6)
-                            .background(.white.opacity(0.15))
-                            .clipShape(Capsule())
-                    }
                 }
 
                 Text(item.mistake)

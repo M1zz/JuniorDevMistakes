@@ -4,7 +4,6 @@ import LeeoKit
 struct OverallProgressView: View {
     @EnvironmentObject var manager: ChecklistManager
     @EnvironmentObject var storeManager: StoreKitManager
-    @State private var showResetAlert = false
 
     var body: some View {
         NavigationStack {
@@ -26,36 +25,12 @@ struct OverallProgressView: View {
 
                     // 100-cell progress map
                     progressGrid
-
-                    // Reset button
-                    Button(role: .destructive) {
-                        showResetAlert = true
-                    } label: {
-                        Label("전체 초기화", systemImage: "arrow.counterclockwise")
-                            .font(.system(.subheadline, design: .rounded, weight: .medium))
-                            .foregroundStyle(.red.opacity(0.6))
-                            .padding(.horizontal, 16)
-                            .padding(.vertical, 8)
-                            .background(
-                                Capsule()
-                                    .fill(.red.opacity(0.06))
-                            )
-                    }
-                    .padding(.top, 16)
-                    .padding(.bottom, 40)
+                        .padding(.bottom, 40)
                 }
                 .padding(.horizontal)
             }
             .background(Color(.systemGroupedBackground))
             .navigationTitle("진행률")
-            .alert("전체 초기화", isPresented: $showResetAlert) {
-                Button("취소", role: .cancel) { }
-                Button("초기화", role: .destructive) {
-                    withAnimation { manager.resetAll() }
-                }
-            } message: {
-                Text("체크리스트, 회고 기록, 북마크가 모두 삭제됩니다. 이 작업은 되돌릴 수 없습니다.")
-            }
         }
     }
 

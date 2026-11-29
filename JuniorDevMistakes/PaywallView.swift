@@ -30,10 +30,8 @@ struct PaywallView: View {
     }
 
     private let featureItems: [(String, String)] = [
-        ("lock.open.fill",          String(localized: "카테고리 4-10 완전 잠금 해제")),
         ("number.circle.fill",      String(localized: "실수 #031-100 전체 학습")),
         ("questionmark.bubble.fill",String(localized: "280개 추가 회고 질문")),
-        ("chart.bar.fill",          String(localized: "100개 완전한 성장 추적")),
         ("sparkles",                String(localized: "향후 모든 콘텐츠 업데이트")),
     ]
 

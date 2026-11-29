@@ -19,12 +19,6 @@ struct OnboardingView: View {
             description: String(localized: "현직 개발자들이 가장 많이 하는\n실수를 미리 알고 더 빨리 성장하세요")
         ),
         Page(
-            icon: "checkmark.circle.fill",
-            iconColor: AppTheme.actionGreen,
-            title: String(localized: "100가지 실수\n체크리스트"),
-            description: String(localized: "10개 카테고리, 100가지 실수\n직접 경험하기 전에 미리 배우세요")
-        ),
-        Page(
             icon: "book.closed.fill",
             iconColor: AppTheme.retroAmber,
             title: String(localized: "회고로 진짜\n성장을 경험하세요"),
