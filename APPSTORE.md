@@ -67,7 +67,7 @@ Avoid 100 junior dev mistakes
 
 ### 키워드
 
-junior,developer,programming,checklist,git,debugging,code review,learn,career,journal,software,tips
+developer,programming,checklist,git,debugging,code review,learn,career,journal,software,tips,coder
 
 ### 프로모션 텍스트
 
@@ -119,7 +119,7 @@ Avoid 100 junior dev mistakes
 
 ### 키워드
 
-junior,developer,programming,coding,git,debugging,code review,learn,career,journal,software,tips
+developer,programming,coding,git,debugging,code review,learn,career,journal,software,tips,coder,bugs
 
 ### 프로모션 텍스트
 
@@ -375,7 +375,7 @@ Crece sin tropezar dos veces
 
 ### 키워드
 
-programador,junior,código,git,depuración,checklist,diario,reflexión,aprender,software,consejos
+programador,junior,código,git,depuración,checklist,diario,reflexión,aprender,software,consejos,bugs
 
 ### 프로모션 텍스트
 
@@ -583,7 +583,7 @@ Evolua sem repetir o erro
 
 ### 키워드
 
-programador,programação,código,git,depuração,checklist,diário,retrospectiva,aprender,software
+programador,programação,código,git,depuração,checklist,diário,retrospectiva,aprender,software,dicas
 
 ### 프로모션 텍스트
 
@@ -1221,7 +1221,7 @@ Kontrol listesi ve geri bakış
 
 ### 키워드
 
-yazılım,kodlama,programlama,mentor,kariyer,günlük,rehber,debug,git,test,bug,ipucu,icloud,tüyo
+yazılım,kodlama,programlama,mentor,kariyer,günlük,rehber,debug,git,test,bug,ipucu,icloud,tüyo,kod
 
 ### 프로모션 텍스트
 
