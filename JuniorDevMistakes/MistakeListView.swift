@@ -110,7 +110,7 @@ struct MistakeRow: View {
                             Text("회고 완료")
                                 .font(.system(.caption2, design: .rounded, weight: .medium))
                         }
-                        .foregroundStyle(AppTheme.retroAmber)
+                        .foregroundStyle(AppTheme.retroAmberText)
                         .padding(.horizontal, 6)
                         .padding(.vertical, 2)
                         .background(AppTheme.retroAmber.opacity(0.1))

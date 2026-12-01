@@ -22,6 +22,23 @@ enum AppTheme {
     static let growthBlue = Color(red: 0.30, green: 0.55, blue: 0.92)
     static let retroAmber = Color(red: 0.95, green: 0.70, blue: 0.20)
 
+    // 글자로 쓰는 색. 밝은 화면에서 호박색·산호색 글자는 흰 바탕과 1.9:1 · 3.0:1 이라
+    // 같은 색조를 진하게 눌러 4.5:1 을 넘긴다(어두운 화면은 원래 색이 이미 7:1 이상).
+    /// 산호색 면 위에 흰 글자를 얹을 때 — 화면 모드와 상관없이 흰 글자 5.4:1
+    static let accentDeep = Color(red: 0.75, green: 0.23, blue: 0.23)
+    /// 산호색 글자 (밝은 화면 흰 바탕 5.4:1)
+    static let accentText = Color(uiColor: UIColor { traits in
+        traits.userInterfaceStyle == .dark
+            ? UIColor(red: 0.94, green: 0.42, blue: 0.42, alpha: 1)
+            : UIColor(red: 0.75, green: 0.23, blue: 0.23, alpha: 1)
+    })
+    /// 호박색 글자 (밝은 화면 흰 바탕 5.6:1)
+    static let retroAmberText = Color(uiColor: UIColor { traits in
+        traits.userInterfaceStyle == .dark
+            ? UIColor(red: 0.95, green: 0.70, blue: 0.20, alpha: 1)
+            : UIColor(red: 0.56, green: 0.37, blue: 0.0, alpha: 1)
+    })
+
     // Category colors - more vibrant pastels
     static let categoryColors: [Color] = [
         Color(red: 0.94, green: 0.38, blue: 0.38),   // Coral Red

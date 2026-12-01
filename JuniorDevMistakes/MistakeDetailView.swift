@@ -178,7 +178,7 @@ struct MistakeDetailView: View {
                     .accessibilityHidden(true)
                 Text("회고 질문")
                     .font(.system(.callout, design: .rounded, weight: .bold))
-                    .foregroundStyle(AppTheme.retroAmber)
+                    .foregroundStyle(AppTheme.retroAmberText)
             }
             .padding(.bottom, 2)
 
@@ -212,7 +212,7 @@ struct MistakeDetailView: View {
                 Spacer()
                 Text("\(manager.entries(for: item.id).count)개")
                     .font(.system(.caption, design: .rounded, weight: .semibold))
-                    .foregroundStyle(AppTheme.retroAmber)
+                    .foregroundStyle(AppTheme.retroAmberText)
                     .padding(.horizontal, 8)
                     .padding(.vertical, 3)
                     .background(AppTheme.retroAmber.opacity(0.1))
@@ -460,7 +460,7 @@ struct RetroAnswerSheet: View {
                 HStack(alignment: .top, spacing: 10) {
                     Text("Q\(questionIndex + 1)")
                         .font(.system(.footnote, design: .rounded, weight: .bold))
-                        .foregroundStyle(AppTheme.retroAmber)
+                        .foregroundStyle(AppTheme.retroAmberText)
                     Text(item.retroQuestions[questionIndex])
                         .font(.system(.subheadline, design: .rounded, weight: .semibold))
                         .fixedSize(horizontal: false, vertical: true)

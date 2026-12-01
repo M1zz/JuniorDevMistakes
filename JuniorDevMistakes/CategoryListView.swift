@@ -108,7 +108,7 @@ struct CategoryListView: View {
                 VStack(alignment: .leading, spacing: 4) {
                     Text("이어서 보기")
                         .font(.system(.body, design: .rounded, weight: .bold))
-                        .foregroundStyle(AppTheme.accent)
+                        .foregroundStyle(AppTheme.accentText)
                     Text(item.mistake)
                         .font(.system(.body, design: .rounded))
                         .foregroundStyle(.primary)

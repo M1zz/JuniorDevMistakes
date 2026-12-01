@@ -359,7 +359,7 @@ struct ProductOptionCard: View {
                                 .foregroundStyle(.white)
                                 .padding(.horizontal, 7)
                                 .padding(.vertical, 2)
-                                .background(AppTheme.accent)
+                                .background(AppTheme.accentDeep)
                                 .clipShape(Capsule())
                         }
                     }

@@ -178,7 +178,7 @@ struct RetroEntryCard: View {
 
                     Text("Q\(entry.questionIndex + 1)")
                         .font(.system(.caption2, design: .rounded, weight: .bold))
-                        .foregroundStyle(AppTheme.retroAmber)
+                        .foregroundStyle(AppTheme.retroAmberText)
                         .padding(.horizontal, 7)
                         .padding(.vertical, 3)
                         .background(AppTheme.retroAmber.opacity(0.12))
@@ -201,7 +201,7 @@ struct RetroEntryCard: View {
                 if entry.questionIndex < mistake.retroQuestions.count {
                     Text(mistake.retroQuestions[entry.questionIndex])
                         .font(.system(.caption, design: .rounded, weight: .medium))
-                        .foregroundStyle(AppTheme.retroAmber)
+                        .foregroundStyle(AppTheme.retroAmberText)
                         .lineLimit(2)
                         .lineSpacing(1)
                 }
