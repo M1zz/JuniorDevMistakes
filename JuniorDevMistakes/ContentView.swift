@@ -334,6 +334,11 @@ struct SettingsView: View {
                             .font(.system(.subheadline, design: .rounded))
                             .foregroundStyle(.secondary)
                     }
+                    // Siri와 단축어 — 무엇을 말하면 되는지 (LeeoKit, 문구 원본은 MistakeIntents.swift)
+                    NavigationLink { LeeoShortcutsView(appName: JuniorDevMistakesSpec.displayName) } label: {
+                        Label(LeeoShortcutsText.entry, systemImage: "square.2.layers.3d")
+                            .font(.system(.subheadline, design: .rounded))
+                    }
                 } header: {
                     Text("정보")
                 }

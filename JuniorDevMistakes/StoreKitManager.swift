@@ -106,18 +106,22 @@ final class StoreKitManager: ObservableObject {
 
     // MARK: - Status Refresh
     func refreshStatus() async {
-        var active = false
+        setPremium(await Self.hasActiveEntitlement())
+    }
+
+    /// 지금 PRO 인가 — 영수증에서 바로 읽는다. 화면과 Siri(MistakeIntents)가 같은 기준을 쓴다.
+    static func hasActiveEntitlement() async -> Bool {
         for await result in Transaction.currentEntitlements {
             guard case .verified(let tx) = result,
-                  Self.allIds.contains(tx.productID),
+                  allIds.contains(tx.productID),
                   tx.revocationDate == nil else { continue }
             if let exp = tx.expirationDate {
-                if exp > Date() { active = true }
+                if exp > Date() { return true }
             } else {
-                active = true // 평생 이용권
+                return true // 평생 이용권
             }
         }
-        setPremium(active)
+        return false
     }
 
     // MARK: - Category Access

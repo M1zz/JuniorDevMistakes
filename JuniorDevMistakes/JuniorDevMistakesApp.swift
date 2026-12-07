@@ -1,13 +1,10 @@
 import SwiftUI
+import AppIntents
 import LeeoKit
 
 @main
 struct JuniorDevMistakesApp: App {
-    @StateObject private var checklistManager: ChecklistManager = {
-        let manager = ChecklistManager()
-        if ScreenshotScene.current != nil { manager.seedForScreenshots() }
-        return manager
-    }()
+    @StateObject private var checklistManager: ChecklistManager
     @StateObject private var storeManager = StoreKitManager()
     @AppStorage("hasSeenOnboarding") private var hasSeenOnboarding = false
     @Environment(\.scenePhase) private var scenePhase
@@ -15,6 +12,11 @@ struct JuniorDevMistakesApp: App {
     init() {
         // 백업 금고: 체크리스트 저장소(Core Data)가 열리기 전에 예약된 복원을 적용하고 업데이트 직전 백업을 뜬다.
         LeeoVault.start(JuniorDevMistakesSpec.self)
+        let manager = ChecklistManager()
+        if ScreenshotScene.current != nil { manager.seedForScreenshots() }
+        _checklistManager = StateObject(wrappedValue: manager)
+        // Siri 가 남긴 체크 · 회고가 화면과 같은 매니저를 거쳐 바로 보이게 한다 (→ MistakeIntents.swift)
+        AppDependencyManager.shared.add(dependency: manager)
     }
 
     var body: some Scene {
