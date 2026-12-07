@@ -4,7 +4,8 @@
 
 ### 이름
 
-시니어 개발자로
+<!-- 2026-12-07 이름에 사람들이 치는 말(코딩 공부)을 넣었다. 이름 · 부제의 낱말은 키워드에 다시 적지 않는다. -->
+시니어 개발자로 - 코딩 공부
 
 ### 부제
 
@@ -12,7 +13,7 @@
 
 ### 키워드
 
-신입,프로그래밍,코딩,회고,일지,디버깅,깃,코드리뷰,커리어,습관,개발공부,취업,실패,교훈,리팩토링,테스트,협업,면접,부트캠프,백엔드,프론트엔드,앱개발,신입사원,멘토,개발팁,클린코드
+신입,프로그래밍,회고,일지,디버깅,깃,코드리뷰,커리어,습관,취업,실패,교훈,리팩토링,테스트,협업,면접,부트캠프,백엔드,프론트엔드,앱개발,신입사원,멘토,개발팁,클린코드
 
 ### 프로모션 텍스트
 
@@ -59,7 +60,7 @@ https://m1zz.github.io/JuniorDevMistakes/ko/index.html
 
 ### 이름
 
-Road to Senior Dev
+Road to Senior Dev: Coding
 
 ### 부제
 
@@ -111,7 +112,7 @@ https://m1zz.github.io/JuniorDevMistakes/en/index.html
 
 ### 이름
 
-Road to Senior Dev
+Road to Senior Dev: Coding
 
 ### 부제
 
@@ -119,7 +120,7 @@ Avoid 100 junior dev mistakes
 
 ### 키워드
 
-developer,programming,coding,git,debugging,code review,learn,career,journal,software,tips,coder,bugs
+developer,programming,git,debugging,code review,learn,career,journal,software,tips,coder,bugs
 
 ### 프로모션 텍스트
 
