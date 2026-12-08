@@ -10,8 +10,9 @@ struct JuniorDevMistakesApp: App {
     @Environment(\.scenePhase) private var scenePhase
 
     init() {
-        // 백업 금고: 체크리스트 저장소(Core Data)가 열리기 전에 예약된 복원을 적용하고 업데이트 직전 백업을 뜬다.
-        LeeoVault.start(JuniorDevMistakesSpec.self)
+        // 체크리스트 저장소(Core Data)가 열리기 전에 먼저: 백업 금고(예약된 복원 · 업데이트 직전 백업) ·
+        // 크래시 진단 · 사용 통계 (LeeoKit)
+        LeeoKit.bootstrap(JuniorDevMistakesSpec.self)
         let manager = ChecklistManager()
         if ScreenshotScene.current != nil { manager.seedForScreenshots() }
         _checklistManager = StateObject(wrappedValue: manager)
