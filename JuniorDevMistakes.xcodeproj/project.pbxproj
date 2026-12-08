@@ -7,6 +7,7 @@
 	objects = {
 
 /* Begin PBXBuildFile section */
+		0DC2AEF035B5474F8795D4CA /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = ED40FE0F02DBA3F763B81F66 /* PrivacyInfo.xcprivacy */; };
 		0EE2DA83707A1BF6A806AE72 /* MistakeIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 488770FB4ADF0B41A7D4CCAB /* MistakeIntents.swift */; };
 		6FD73AF405627DD2A236555A /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 86414C32D02062F66E6DFD13 /* AppShortcuts.xcstrings */; };
 		9C53980C2F4EBE5800905CF0 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C53980A2F4EBE5800905CF0 /* PaywallView.swift */; };
@@ -14,7 +15,6 @@
 		A10001 /* JuniorDevMistakesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001 /* JuniorDevMistakesApp.swift */; };
 		A10002 /* ContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20002 /* ContentView.swift */; };
 		A10003 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20003 /* Assets.xcassets */; };
-		A10099 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = A20099 /* AppIcon.icon */; };
 		A10004 /* MistakeData.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20004 /* MistakeData.swift */; };
 		A10005 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20005 /* Models.swift */; };
 		A10006 /* CategoryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20006 /* CategoryListView.swift */; };
@@ -23,6 +23,7 @@
 		A10009 /* ProgressView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20009 /* ProgressView.swift */; };
 		A10010 /* ChecklistManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20010 /* ChecklistManager.swift */; };
 		A10012 /* RetroJournalView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20012 /* RetroJournalView.swift */; };
+		A10099 /* AppIcon.icon in Resources */ = {isa = PBXBuildFile; fileRef = A20099 /* AppIcon.icon */; };
 		A10101 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A20101 /* Localizable.xcstrings */; };
 		A10102 /* Mistakes.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A20102 /* Mistakes.xcstrings */; };
 		A10103 /* InfoPlist.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A20103 /* InfoPlist.xcstrings */; };
@@ -41,7 +42,6 @@
 		A20001 /* JuniorDevMistakesApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = JuniorDevMistakesApp.swift; sourceTree = "<group>"; };
 		A20002 /* ContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ContentView.swift; sourceTree = "<group>"; };
 		A20003 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
-		A20099 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		A20004 /* MistakeData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MistakeData.swift; sourceTree = "<group>"; };
 		A20005 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
 		A20006 /* CategoryListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryListView.swift; sourceTree = "<group>"; };
@@ -50,6 +50,7 @@
 		A20009 /* ProgressView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProgressView.swift; sourceTree = "<group>"; };
 		A20010 /* ChecklistManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChecklistManager.swift; sourceTree = "<group>"; };
 		A20012 /* RetroJournalView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RetroJournalView.swift; sourceTree = "<group>"; };
+		A20099 /* AppIcon.icon */ = {isa = PBXFileReference; lastKnownFileType = folder.iconcomposer.icon; path = AppIcon.icon; sourceTree = "<group>"; };
 		A20101 /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		A20102 /* Mistakes.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = Mistakes.xcstrings; sourceTree = "<group>"; };
 		A20103 /* InfoPlist.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; path = InfoPlist.xcstrings; sourceTree = "<group>"; };
@@ -61,6 +62,7 @@
 		CD0007 /* JuniorDevMistakes.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = JuniorDevMistakes.entitlements; sourceTree = "<group>"; };
 		CD0009 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 		CD0010 /* JuniorDevMistakes.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = JuniorDevMistakes.storekit; sourceTree = "<group>"; };
+		ED40FE0F02DBA3F763B81F66 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFrameworksBuildPhase section */
@@ -121,6 +123,7 @@
 				A20104 /* Version.xcconfig */,
 				488770FB4ADF0B41A7D4CCAB /* MistakeIntents.swift */,
 				86414C32D02062F66E6DFD13 /* AppShortcuts.xcstrings */,
+				ED40FE0F02DBA3F763B81F66 /* PrivacyInfo.xcprivacy */,
 			);
 			path = JuniorDevMistakes;
 			sourceTree = "<group>";
@@ -227,6 +230,7 @@
 				A10102 /* Mistakes.xcstrings in Resources */,
 				A10103 /* InfoPlist.xcstrings in Resources */,
 				6FD73AF405627DD2A236555A /* AppShortcuts.xcstrings in Resources */,
+				0DC2AEF035B5474F8795D4CA /* PrivacyInfo.xcprivacy in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
