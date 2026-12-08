@@ -1,5 +1,207 @@
 # 실수 100 릴리즈 노트
 
+## 2026.50.1
+
+### 앱스토어 (한국어)
+
+Siri에게 말해서 회고를 남길 수 있어요
+겪은 실수를 Siri로 바로 체크해요
+아랍어를 새로 지원해요
+글자 색이 더 또렷해져 읽기 편해요
+겹치던 안내를 덜어 화면이 깔끔해졌어요
+
+### App Store (English)
+
+Add a reflection just by asking Siri
+Check off a mistake with Siri
+Now available in Arabic
+Sharper text colors, easier to read
+Cleaner screens with less repeated text
+
+### App Store (en-GB)
+
+Add a reflection just by asking Siri
+Tick off a mistake with Siri
+Now available in Arabic
+Sharper text colours, easier to read
+Tidier screens with less repeated text
+
+### App Store (zh-Hans)
+
+对 Siri 说一声就能写下复盘
+用 Siri 直接勾选踩过的坑
+新增阿拉伯语
+文字颜色更清晰，读起来更轻松
+去掉重复的提示，界面更清爽
+
+### App Store (zh-Hant)
+
+跟 Siri 說一聲就能寫下回顧
+用 Siri 直接勾選踩過的雷
+新增阿拉伯文
+文字顏色更清晰，讀起來更輕鬆
+拿掉重複的提示，畫面更清爽
+
+### App Store (Japanese, ja)
+
+Siriに話しかけて振り返りを残せます
+経験した失敗をSiriでチェックできます
+アラビア語に対応しました
+文字の色がはっきりして読みやすくなりました
+重なっていた案内を減らしてすっきりしました
+
+### App Store (Russian, ru)
+
+Запишите разбор, просто попросив Siri
+Отмечайте ошибки с помощью Siri
+Добавлен арабский язык
+Текст стал контрастнее и легче читается
+Убрали повторы, экраны стали чище
+
+### App Store (Spanish, es)
+
+Dicta una reflexión pidiéndoselo a Siri
+Marca un error vivido con Siri
+Ahora disponible en árabe
+Textos más nítidos y fáciles de leer
+Pantallas más limpias y sin repeticiones
+
+### App Store (German, de)
+
+Reflexion einfach per Siri festhalten
+Erlebte Fehler mit Siri abhaken
+Jetzt auch auf Arabisch
+Klarere Textfarben, besser lesbar
+Aufgeräumter, ohne doppelte Hinweise
+
+### App Store (French, fr)
+
+Dictez une rétrospective à Siri
+Cochez une erreur vécue avec Siri
+Désormais disponible en arabe
+Textes plus nets et plus lisibles
+Écrans plus épurés, sans répétitions
+
+### App Store (Italian, it)
+
+Detta una riflessione chiedendolo a Siri
+Spunta un errore vissuto con Siri
+Ora disponibile in arabo
+Testi più nitidi e facili da leggere
+Schermate più pulite, senza ripetizioni
+
+### App Store (pt-BR)
+
+Dite uma reflexão pedindo à Siri
+Marque um erro vivido com a Siri
+Agora disponível em árabe
+Textos mais nítidos e fáceis de ler
+Telas mais limpas, sem textos repetidos
+
+### App Store (Thai, th)
+
+สั่ง Siri ให้จดบันทึกทบทวนได้เลย
+ติ๊กข้อพลาดที่เคยเจอผ่าน Siri
+รองรับภาษาอาหรับแล้ว
+สีตัวอักษรคมชัดขึ้น อ่านง่ายกว่าเดิม
+ตัดข้อความซ้ำออก หน้าจอสะอาดตาขึ้น
+
+### App Store (Vietnamese, vi)
+
+Nhờ Siri ghi lại phần nhìn lại của bạn
+Đánh dấu sai lầm đã gặp bằng Siri
+Đã hỗ trợ tiếng Ả Rập
+Màu chữ rõ hơn, dễ đọc hơn
+Màn hình gọn hơn, bớt chữ lặp lại
+
+### App Store (Czech, cs)
+
+Reflexi teď zapíšete hlasem přes Siri
+Odškrtněte chybu pomocí Siri
+Nově také v arabštině
+Výraznější barvy textu, lepší čtení
+Přehlednější obrazovky bez opakování
+
+### App Store (Danish, da)
+
+Skriv en refleksion ved at bede Siri
+Sæt flueben ved en fejl med Siri
+Nu også på arabisk
+Tydeligere tekstfarver, lettere at læse
+Renere skærme uden gentagelser
+
+### App Store (Greek, el)
+
+Γράψε ανασκόπηση ζητώντας το από το Siri
+Τσέκαρε ένα λάθος με το Siri
+Τώρα και στα αραβικά
+Πιο ευκρινή χρώματα στο κείμενο
+Πιο καθαρές οθόνες χωρίς επαναλήψεις
+
+### App Store (Finnish, fi)
+
+Kirjaa pohdinta pyytämällä Siriä
+Merkitse koettu virhe Sirillä
+Nyt myös arabiaksi
+Tarkemmat tekstivärit, helpompi lukea
+Selkeämmät näkymät ilman toistoa
+
+### App Store (Indonesian, id)
+
+Catat refleksi cukup dengan meminta Siri
+Centang kesalahan lewat Siri
+Kini tersedia dalam bahasa Arab
+Warna teks lebih tegas dan mudah dibaca
+Layar lebih rapi tanpa teks berulang
+
+### App Store (Norwegian, nb)
+
+Skriv en refleksjon ved å be Siri
+Huk av en feil med Siri
+Nå også på arabisk
+Tydeligere tekstfarger, lettere å lese
+Ryddigere skjermer uten gjentakelser
+
+### App Store (Dutch, nl)
+
+Leg een reflectie vast via Siri
+Vink een gemaakte fout af met Siri
+Nu ook in het Arabisch
+Scherpere tekstkleuren, prettiger lezen
+Rustigere schermen zonder herhaling
+
+### App Store (Polish, pl)
+
+Zapisz refleksję, prosząc o to Siri
+Odhacz popełniony błąd z Siri
+Teraz także po arabsku
+Wyraźniejsze kolory tekstu
+Czytelniejsze ekrany bez powtórzeń
+
+### App Store (Swedish, sv)
+
+Skriv en reflektion genom att be Siri
+Bocka av ett misstag med Siri
+Nu även på arabiska
+Tydligare textfärger, lättare att läsa
+Renare skärmar utan upprepningar
+
+### App Store (Turkish, tr)
+
+Siri’ye söyleyerek geri bakış notu yaz
+Yaşadığın hatayı Siri ile işaretle
+Artık Arapça da var
+Yazı renkleri netleşti, okuması kolay
+Tekrarlar gitti, ekranlar sadeleşti
+
+### App Store (Arabic, ar)
+
+دوّن مراجعتك بطلب من Siri
+علّم على الخطأ الذي وقعت فيه عبر Siri
+متوفر الآن باللغة العربية
+ألوان نص أوضح تسهّل القراءة
+شاشات أنظف بلا عبارات مكررة
+
 ## 1.0.6
 
 ### 앱스토어 (한국어, ko)
