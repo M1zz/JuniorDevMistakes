@@ -96,10 +96,12 @@ enum AppLocale {
 
 // MARK: - App Store 스크린샷 장면
 
-/// `-screenshotScene home|list|detail|retro|progress` 로 실행하면 그 화면을 데이터가 찬 채로 연다.
+/// `-screenshotScene home|list|detail|retro|progress|gift` 로 실행하면 그 화면을 데이터가 찬 채로 연다.
 /// 디버그 빌드에서만 켜진다. 찍는 법은 scripts/capture_screenshots.sh.
 enum ScreenshotScene: String {
     case home, list, detail, retro, progress
+    /// 인앱 심사 그림용 선물 화면 (docs/iap-review).
+    case gift
 
     static let current: ScreenshotScene? = {
 #if DEBUG

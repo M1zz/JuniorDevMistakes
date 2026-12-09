@@ -102,6 +102,11 @@ struct ContentView: View {
         // 펴면 시스템 탭바 대신 고르는 쪽 판 바닥에 막대가 선다. 진행률은 늘 결과 쪽 판에 있어 빠진다.
         .foldTabBar(items: FoldTab<EmptyView>.items, selected: tab == 1 ? 0 : tab) { tab = $0 }
         .modifier(FoldProgressTabRedirect(tab: $tab))
+        // 인앱 심사 그림: 선물 화면을 바로 연다 (DEBUG 전용 `-screenshotScene gift`).
+        // 시뮬레이터는 상품을 못 불러오므로 결제하지 않는 미리보기 입구에 App Store Connect 의 실제 가격(미국)을 넣는다.
+        .fullScreenCover(isPresented: .constant(ScreenshotScene.current == .gift)) {
+            NavigationStack { LeeoGiftView<JuniorDevMistakesSpec>(previewPrice: "$19.99", gift: JuniorDevMistakesSpec.gift) }
+        }
 #if targetEnvironment(macCatalyst)
         .tabViewStyle(.sidebarAdaptable)
 #endif
