@@ -69,6 +69,9 @@
     근거는 클립키보드 — 거기 선물 상품 gift.pro 가 Pro 평생(com.Ysoup.TokenMemo.pro)과 같은 값이다(둘 다 미국 $26.99 · 대한민국 ₩39,000).
     .storekit 의 39,900원은 테스트용 예시값이라 실제 값과 다르다.
   - 현지화는 한국어만 — 레포에 선물 상품 이름의 다른 언어 글이 없다(클립키보드 gift.pro 도 영어 한 줄뿐).
-  - 남은 것: 심사 스크린샷(레포에 인앱 심사용 그림이 없음. 클립키보드는 선물 화면 한 장을 올렸다 — docs/marketing/screenshots/iap-review) · 심사에 추가(앱 버전과 함께 제출)
+  - 2026-12-09 심사 스크린샷 올림: docs/iap-review/gift-pro-en.png (1242x2688, 영어 선물 화면, 버튼 "Gift for $19.99").
+    DEBUG `-screenshotScene gift -hasSeenOnboarding YES -AppleLanguages "(en)"` 로 iPhone 18 Pro Max 에서 찍음(LeeoGiftView 미리보기 입구에 ASC 실제 가격).
+    올린 뒤에도 ASC 상태는 "제출 준비 중" 그대로였다.
+  - 남은 것: 다음 버전 제출 때 Gift PRO 를 함께 심사에 추가
 - [ ] 평생 이용권(pro.1lifetime)에 일회용 오퍼 코드 만들어 FeedbackHub "선물 코드 묶음"에 채우기
 - [ ] Xcode 에서 실행해 설정 화면의 선물 · 응원 줄 눈으로 확인 (simctl 실행은 StoreKit 테스트 상품을 못 불러옴)
