@@ -1340,3 +1340,7 @@ largerText
 darkInterface
 differentiateWithoutColor
 reducedMotion
+
+## 연령 등급
+
+해당 없음
