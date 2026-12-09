@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 struct RetroJournalView: View {
     @EnvironmentObject var manager: ChecklistManager
@@ -112,7 +113,7 @@ struct FilterChip: View {
     var body: some View {
         Button(action: action) {
             Text(title)
-                .font(.system(size: 13, weight: isSelected ? .semibold : .regular, design: .rounded))
+                .leeoFont(size: 13, weight: isSelected ? .semibold : .regular, design: .rounded)
                 .foregroundStyle(isSelected ? .white : .primary)
                 .padding(.horizontal, 14)
                 .padding(.vertical, 7)
