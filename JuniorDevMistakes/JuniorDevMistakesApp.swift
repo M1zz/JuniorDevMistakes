@@ -36,11 +36,13 @@ struct JuniorDevMistakesApp: App {
                 .task { await JuniorDevMistakesSpec.tipJar.startStandalone() }
                 // 선물 상품을 불러오고, 결제는 됐는데 코드를 못 받은 선물을 마저 처리한다.
                 .task {
-                    let gift = JuniorDevMistakesSpec.gift
-                    gift.alreadyEntitled = { storeManager.isPremium }
-                    await gift.loadProduct()
-                    await gift.resumePending()
-                    await gift.refresh()
+                    // 평생 선물만 '이미 가졌다' 를 본다. 구독 선물은 받는 사람이 그 구독의 무료 기간을 받는다.
+                    JuniorDevMistakesSpec.gift.alreadyEntitled = { storeManager.isPremium }
+                    for gift in JuniorDevMistakesSpec.gifts {
+                        await gift.loadProduct()
+                        await gift.resumePending()
+                        await gift.refresh()
+                    }
                 }
                 .fullScreenCover(isPresented: Binding(
                     get: { !hasSeenOnboarding },

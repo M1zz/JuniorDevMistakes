@@ -304,7 +304,8 @@ struct SettingsView: View {
                 }
 
                 // PRO 선물하기 · 받은 선물 코드 넣기
-                GiftRows(gift: JuniorDevMistakesSpec.gift, isPro: storeManager.isPremium)
+                GiftRows(gift: JuniorDevMistakesSpec.gift, last: JuniorDevMistakesSpec.subscriptionGifts.last ?? JuniorDevMistakesSpec.gift,
+                         gifts: JuniorDevMistakesSpec.gifts, isPro: storeManager.isPremium)
 
                 // 개발자 응원하기 — 판매 중인 팁이 있어야 선다.
                 Section {
@@ -370,14 +371,22 @@ struct SettingsView: View {
 /// ⚠️ 보내기 줄은 선물 상품이 App Store 에서 와야 선다(`isAvailable`). 이미 결제했거나 보낸 선물이 있는 사람에게는
 ///    늘 보인다 — 상품을 못 불러온 날에도 코드를 다시 보거나 문의까지 갈 길이 있어야 한다.
 /// ⚠️ 문구는 LeeoKit 카탈로그(`LeeoGiftText`)에 24개 언어로 들어 있다.
+/// ⚠️ 보내는 선물은 평생과 1개월 · 1년 구독을 한 화면에서 고른다(`LeeoGiftPickerView`). 첫 선물과 마지막 선물을 지켜본다.
 private struct GiftRows: View {
     @ObservedObject var gift: LeeoGiftStore
+    @ObservedObject var last: LeeoGiftStore
+    let gifts: [LeeoGiftStore]
     let isPro: Bool
     @State private var showSupport = false
 
-    private var showsSend: Bool {
-        gift.isAvailable || gift.pendingCount > 0 || !gift.sentGifts.isEmpty
+    /// 보낼 수 있는 선물, 짧은 것부터: 1개월 · 1년 · 평생. 처음 골라 둔 줄은 맨 끝이다.
+    private var senders: [LeeoGiftStore] {
+        let terms: [LeeoGiftTerm] = [.month, .year, .lifetime]
+        return gifts
+            .filter { $0.isAvailable || $0.pendingCount > 0 || !$0.sentGifts.isEmpty }
+            .sorted { (terms.firstIndex(of: $0.config.term) ?? 0) < (terms.firstIndex(of: $1.config.term) ?? 0) }
     }
+    private var showsSend: Bool { !senders.isEmpty }
     /// 이미 PRO 인 사람은 받을 것이 없다.
     private var showsRedeem: Bool { gift.canRedeem && !isPro }
 
@@ -386,8 +395,8 @@ private struct GiftRows: View {
             Section {
                 if showsSend {
                     NavigationLink {
-                        LeeoGiftView<JuniorDevMistakesSpec>(gift: gift, showsRedeemLink: false,
-                                                            onContactSupport: { showSupport = true })
+                        LeeoGiftPickerView<JuniorDevMistakesSpec>(gifts: senders, showsRedeemLink: false,
+                                                                  onContactSupport: { showSupport = true })
                     } label: {
                         Label(LeeoGiftText.sendEntry(tier: gift.config.tierName), systemImage: "gift.fill")
                             .font(.system(.body, design: .rounded))
@@ -405,7 +414,7 @@ private struct GiftRows: View {
             }
             .sheet(isPresented: $showSupport) {
                 NavigationStack {
-                    LeeoFeedbackView<JuniorDevMistakesSpec>(initialType: .bug, extraInfo: gift.supportLines,
+                    LeeoFeedbackView<JuniorDevMistakesSpec>(initialType: .bug, extraInfo: gifts.flatMap(\.supportLines),
                                                             initialCategory: .purchase)
                         .toolbar {
                             ToolbarItem(placement: .cancellationAction) {

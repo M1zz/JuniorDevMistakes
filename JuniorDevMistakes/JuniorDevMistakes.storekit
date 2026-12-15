@@ -1,8 +1,6 @@
 {
   "identifier" : "A1B2C3D4-0001-0001-0001-A1B2C3D40001",
-  "nonRenewingSubscriptions" : [
-
-  ],
+  "nonRenewingSubscriptions" : [],
   "products" : [
     {
       "displayPrice" : "39900",
@@ -78,6 +76,46 @@
       "productID" : "com.leeo.JuniorDevMistakes.gift.pro",
       "referenceName" : "Gift PRO",
       "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "3100",
+      "familyShareable" : false,
+      "internalID" : "gift_pro_month",
+      "localizations" : [
+        {
+          "description" : "A gift of 실수100 Pro 1 month for someone else.",
+          "displayName" : "Gift Pro 1 Month",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "다른 사람에게 보내는 실수100 Pro 1개월 선물",
+          "displayName" : "Pro 1개월 선물",
+          "locale" : "ko"
+        }
+      ],
+      "productID" : "com.leeo.JuniorDevMistakes.gift.pro.1monthly",
+      "referenceName" : "Gift pro.1monthly",
+      "type" : "Consumable"
+    },
+    {
+      "displayPrice" : "19900",
+      "familyShareable" : false,
+      "internalID" : "gift_pro_year",
+      "localizations" : [
+        {
+          "description" : "A gift of 실수100 Pro 1 year for someone else.",
+          "displayName" : "Gift Pro 1 Year",
+          "locale" : "en_US"
+        },
+        {
+          "description" : "다른 사람에게 보내는 실수100 Pro 1년 선물",
+          "displayName" : "Pro 1년 선물",
+          "locale" : "ko"
+        }
+      ],
+      "productID" : "com.leeo.JuniorDevMistakes.gift.pro.1yearly",
+      "referenceName" : "Gift pro.1yearly",
+      "type" : "Consumable"
     }
   ],
   "settings" : {
@@ -102,12 +140,8 @@
       "name" : "PRO 구독",
       "subscriptions" : [
         {
-          "adHocOffers" : [
-
-          ],
-          "codeOffers" : [
-
-          ],
+          "adHocOffers" : [],
+          "codeOffers" : [],
           "displayPrice" : "3900",
           "familySharable" : false,
           "gracePeriod" : null,
@@ -126,12 +160,8 @@
           "type" : "RecurringSubscription"
         },
         {
-          "adHocOffers" : [
-
-          ],
-          "codeOffers" : [
-
-          ],
+          "adHocOffers" : [],
+          "codeOffers" : [],
           "displayPrice" : "24900",
           "familySharable" : false,
           "gracePeriod" : null,

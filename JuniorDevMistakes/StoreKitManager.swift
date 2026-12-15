@@ -190,8 +190,23 @@ enum JuniorDevMistakesSpec: LeeoAppSpec {
         grantsProductID: StoreKitManager.lifetimeId,
         containerIdentifier: "iCloud.com.Ysoup.FeedbackHub",
         sellsGifts: true,
-        tierName: "PRO"
+        tierName: "Pro"   // 선물 화면의 요금제 이름은 Plus · Pro 로만 (2026-12-15)
     ))
+
+    /// PRO 1개월 · 1년 구독 선물. 받는 사람에게 그 구독의 무료 기간이 App Store 오퍼 코드로 간다.
+    /// 값은 같은 구독보다 20% 싸다(2026-12-15 결정). 묶음 열쇠는 저절로 "<번들>#<구독 상품 ID>" 다.
+    /// ⚠️ 이것도 `StoreKitManager.allIds` 에 넣지 않는다.
+    @MainActor static let subscriptionGifts: [LeeoGiftStore] = [
+        ("com.leeo.JuniorDevMistakes.gift.pro.1monthly", StoreKitManager.monthlyId, LeeoGiftTerm.month),
+        ("com.leeo.JuniorDevMistakes.gift.pro.1yearly", StoreKitManager.yearlyId, .year),
+    ].map { productID, grants, term in
+        LeeoGiftStore(config: LeeoGiftConfig(productID: productID, grantsProductID: grants,
+                                             containerIdentifier: "iCloud.com.Ysoup.FeedbackHub",
+                                             sellsGifts: true, tierName: "Pro", term: term))
+    }
+
+    /// 선물 전부: 평생 · 1개월 · 1년.
+    @MainActor static var gifts: [LeeoGiftStore] { [gift] + subscriptionGifts }
 }
 
 /// 팁을 부탁할 만한 순간 — 돌아본(경험했다고 체크한) 실수 수. 실수 하나를 체크할 때마다 는다.
