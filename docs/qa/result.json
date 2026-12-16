@@ -1,0 +1,244 @@
+{
+  "date": "2026-12-16",
+  "commit": "b917dee",
+  "verdict": "needs-human",
+  "passed": 22,
+  "failed": 0,
+  "bugs": [],
+  "suspects": [
+    {
+      "id": "S1",
+      "title": "평생 이용권 가격이 페이월($9.99)과 선물 화면($19.99)에서 다르고, 연간($14.99)보다 싸다",
+      "severity": "medium",
+      "locale": "ko, en-US",
+      "test": "QAButtonsTests/test01_settingsRows"
+    },
+    {
+      "id": "S2",
+      "title": "홈의 잠긴 분야(4~10) 칸이 폭을 채우지 않고 좁게 가운데로 그려진다",
+      "severity": "low",
+      "locale": "ko, en-US",
+      "test": "QAButtonsTests/test05_progressGridAndHomeLockedRows"
+    },
+    {
+      "id": "S3",
+      "title": "분야 목록의 실수 행 체크 동그라미 버튼에 접근성 이름이 없다",
+      "severity": "low",
+      "locale": "ko",
+      "test": ""
+    }
+  ],
+  "notChecked": [
+    "실제 결제(월간 · 연간 · 평생) · 구매 복원 · PRO 해제 뒤 #031~100",
+    "선물하기 결제 · 선물 코드 받기",
+    "개발자 응원(팁) 결제",
+    "iCloud 기기 간 동기화",
+    "백업 파일 내보내기 · 가져오기",
+    "Siri · 단축어 실제 실행",
+    "바깥 링크(EULA · 개인정보처리방침)",
+    "ko · en-US 밖 23개 언어(ar 오른쪽 정렬 포함)",
+    "en-US 첫 실행 온보딩 문구",
+    "iPad · Mac 판"
+  ],
+  "device": "iPhone 16 Plus (실기기, POS-KJ29XWKT6H)",
+  "locales": [
+    "ko",
+    "en-US"
+  ],
+  "failures": [],
+  "checks": [
+    {
+      "area": "핵심 기능",
+      "feature": "앱 켜기",
+      "what": "앱을 켰더니 첫 화면이 떴다",
+      "result": "pass",
+      "test": "LaunchSmokeTests/testAppLaunches"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "10개 분야와 실수 설명",
+      "what": "홈에 분야 10개가 있고 #001을 열었더니 세 부분 설명과 질문 Q1~Q4가 보였다",
+      "result": "pass",
+      "test": "QACoreTests/test01_tenCategoriesAndThreePartDetail"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "무료 30개 실수",
+      "what": "분야 1~3을 열었더니 각 10개 항목과 첫 실수가 보였다",
+      "result": "pass",
+      "test": "QACoreTests/test02_freeCategoriesOpen"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "잠긴 분야 안내",
+      "what": "분야 4를 눌렀더니 월간 · 연간 · 평생 PRO 안내가 뜨고 닫기로 돌아왔다",
+      "result": "pass",
+      "test": "QACoreTests/test03_lockedCategoryShowsPaywall"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "겪어 본 실수 체크",
+      "what": "#003을 체크했더니 홈 · 진행률 숫자가 1 올랐고 풀었더니 원래대로 돌아왔다",
+      "result": "pass",
+      "test": "QACoreTests/test04_experienceCheckUpdatesProgress"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "회고 질문에 답하기",
+      "what": "#002 Q1에 답을 저장했더니 상세와 회고 일지에 보였고 지웠더니 사라졌다",
+      "result": "pass",
+      "test": "QACoreTests/test05_reflectionGoesToJournal"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "북마크",
+      "what": "#004를 북마크했더니 북마크 탭에 보였고 풀었더니 사라졌다",
+      "result": "pass",
+      "test": "QACoreTests/test06_bookmarkShowsInTab"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "실수 검색",
+      "what": "'매직 넘버'로 검색했더니 그 실수만 나왔고 누르면 상세가 열렸다",
+      "result": "pass",
+      "test": "QACoreTests/test07_searchFindsMistake"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "다음 실수로 이어 읽기",
+      "what": "#001에서 '다음 실수'를 눌렀더니 #002가 열렸다 · #030에서는 다음으로 넘어가는 버튼이 없어 잠긴 #031에 닿지 않았다",
+      "result": "pass",
+      "test": "QACoreTests/test08_nextMistake, test09_freeLimitAt30"
+    },
+    {
+      "area": "저장",
+      "feature": "체크 저장",
+      "what": "#011을 체크하고 강제로 끈 뒤 다시 켰더니 체크가 남아 있었고, 푼 것도 그대로 풀려 있었다",
+      "result": "pass",
+      "test": "QAPersistenceTests/test01_experienceSurvivesRelaunch"
+    },
+    {
+      "area": "저장",
+      "feature": "회고 답 저장",
+      "what": "답을 쓰고 다시 켰더니 회고 일지에 있었고, 지운 뒤 다시 켰더니 되살아나지 않았다",
+      "result": "pass",
+      "test": "QAPersistenceTests/test02_reflectionSurvivesRelaunchAndDeleteToo"
+    },
+    {
+      "area": "저장",
+      "feature": "북마크 저장",
+      "what": "#013을 북마크하고 다시 켰더니 남아 있었고, 푼 뒤 다시 켰더니 풀린 채였다",
+      "result": "pass",
+      "test": "QAPersistenceTests/test03_bookmarkSurvivesRelaunch"
+    },
+    {
+      "area": "저장",
+      "feature": "온보딩 한 번만",
+      "what": "강제로 끄고 다시 켰더니 온보딩이 다시 뜨지 않았다",
+      "result": "pass",
+      "test": "QAPersistenceTests/test04_onboardingNotShownAgain"
+    },
+    {
+      "area": "다국어",
+      "feature": "한국어 화면",
+      "what": "14개 화면을 돌았더니 키가 그대로 보이거나 엉뚱한 글자가 보이는 곳이 없었고 앱이 죽지 않았다",
+      "result": "pass",
+      "test": "QALocalizationTests/test_ko",
+      "locale": "ko"
+    },
+    {
+      "area": "다국어",
+      "feature": "영어 화면",
+      "what": "14개 화면을 돌았더니 한글이나 키가 하나도 없었고, 잘린 글자도 없었으며 앱이 죽지 않았다",
+      "result": "pass",
+      "test": "QALocalizationTests/test_enUS",
+      "locale": "en-US"
+    },
+    {
+      "area": "버튼",
+      "feature": "설정 화면 버튼",
+      "what": "PRO로 업그레이드 · Pro 선물하기 · 선물 코드 입력 · 개발자 응원하기 · 백업 및 복원 · Siri와 단축어를 눌렀더니 모두 화면이 열렸고 돌아올 수 있었다",
+      "result": "pass",
+      "test": "QAButtonsTests/test01_settingsRows"
+    },
+    {
+      "area": "버튼",
+      "feature": "모든 데이터 초기화",
+      "what": "눌렀더니 확인창이 먼저 떴다(취소함)",
+      "result": "pass",
+      "test": "QAButtonsTests/test02_resetAllDataAsksFirst"
+    },
+    {
+      "area": "버튼",
+      "feature": "회고 질문 편집기",
+      "what": "Q2~Q4가 열리고 닫혔고, 빈 답일 때 저장이 꺼져 있었으며, 취소한 답은 저장되지 않았다",
+      "result": "pass",
+      "test": "QAButtonsTests/test03_detailButtons"
+    },
+    {
+      "area": "버튼",
+      "feature": "이어서 보기 · 일지 분야 칩",
+      "what": "'이어서 보기'를 눌렀더니 상세가 열렸고, 일지 분야 칩을 골랐더니 그 분야 기록만 보였다",
+      "result": "pass",
+      "test": "QAButtonsTests/test04_homeContinueAndJournalChips"
+    },
+    {
+      "area": "버튼",
+      "feature": "진행률 격자 · 홈 아래쪽",
+      "what": "진행률 격자와 홈의 잠긴 분야 칸을 스크린샷으로 보았다",
+      "result": "pass",
+      "test": "QAButtonsTests/test05_progressGridAndHomeLockedRows"
+    },
+    {
+      "area": "버튼",
+      "feature": "탐색 자료 정리",
+      "what": "탐색하며 남긴 #001 답 · 북마크 · 체크를 지웠더니 회고 일지가 비었다",
+      "result": "pass",
+      "test": "QAButtonsTests/test00_cleanLeftovers"
+    },
+    {
+      "area": "다국어",
+      "feature": "영어 · 한국어 화면 모양",
+      "what": "주요 화면 스크린샷 14장을 눈으로 보았더니 잘린 글자나 겹친 글자가 없었다",
+      "result": "pass",
+      "test": "QALocalizationTests (스크린샷)",
+      "locale": "en-US"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "PRO 결제 · 구매 복원",
+      "what": "실제 결제라 자동으로 하지 않았다",
+      "result": "skip"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "선물 · 팁 결제",
+      "what": "실제 결제라 화면이 열리는 것까지만 보았다",
+      "result": "skip"
+    },
+    {
+      "area": "핵심 기능",
+      "feature": "iCloud 기기 간 동기화",
+      "what": "기기 하나로는 확인할 수 없다",
+      "result": "skip"
+    },
+    {
+      "area": "버튼",
+      "feature": "백업 파일 내보내기 · 가져오기",
+      "what": "파일 앱과 오가는 일이라 누르지 않았다",
+      "result": "skip"
+    },
+    {
+      "area": "버튼",
+      "feature": "이용약관 · 개인정보처리방침 링크",
+      "what": "바깥 링크라 누르지 않았다",
+      "result": "skip"
+    },
+    {
+      "area": "다국어",
+      "feature": "나머지 23개 언어",
+      "what": "이번 실행 범위가 ko · en-US였다",
+      "result": "skip"
+    }
+  ]
+}
