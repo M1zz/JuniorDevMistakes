@@ -345,6 +345,8 @@ struct SettingsView: View {
                         Label(LeeoShortcutsText.entry, systemImage: "square.2.layers.3d")
                             .font(.system(.subheadline, design: .rounded))
                     }
+                    // 함께 쓰는 앱 - 같은 사람이 만든 다른 앱 (LeeoKit)
+                    LeeoFamilySettingsRow<JuniorDevMistakesSpec>()
                 } header: {
                     Text("정보")
                 }
