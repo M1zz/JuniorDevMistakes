@@ -229,7 +229,7 @@ struct SettingsView: View {
     var body: some View {
         NavigationStack {
             List {
-                // PRO — 지금 상태 · 업그레이드 · 구매 복원
+                // 요금제와 응원: 지금 상태 · 업그레이드 · 응원 · 선물 · 구매 복원
                 Section {
                     if storeManager.isPremium {
                         HStack(spacing: 14) {
@@ -282,7 +282,16 @@ struct SettingsView: View {
                             .padding(.vertical, 4)
                         }
                         .buttonStyle(.plain)
+                    }
 
+                    // 개발자 응원하기 - 판매 중인 팁이 있어야 선다.
+                    LeeoTipJarLink<JuniorDevMistakesSpec>(tipJar: JuniorDevMistakesSpec.tipJar)
+
+                    // PRO 선물하기 · 받은 선물 코드 넣기
+                    GiftRows(gift: JuniorDevMistakesSpec.gift, last: JuniorDevMistakesSpec.subscriptionGifts.last ?? JuniorDevMistakesSpec.gift,
+                             gifts: JuniorDevMistakesSpec.gifts, isPro: storeManager.isPremium)
+
+                    if !storeManager.isPremium {
                         Button {
                             Task { await storeManager.restorePurchases() }
                         } label: {
@@ -300,16 +309,7 @@ struct SettingsView: View {
                         .disabled(storeManager.isLoading)
                     }
                 } header: {
-                    Text(verbatim: "PRO")
-                }
-
-                // PRO 선물하기 · 받은 선물 코드 넣기
-                GiftRows(gift: JuniorDevMistakesSpec.gift, last: JuniorDevMistakesSpec.subscriptionGifts.last ?? JuniorDevMistakesSpec.gift,
-                         gifts: JuniorDevMistakesSpec.gifts, isPro: storeManager.isPremium)
-
-                // 개발자 응원하기 — 판매 중인 팁이 있어야 선다.
-                Section {
-                    LeeoTipJarLink<JuniorDevMistakesSpec>(tipJar: JuniorDevMistakesSpec.tipJar)
+                    Text(LeeoTipText.planSection)
                 }
 
                 // 데이터 섹션
@@ -367,7 +367,7 @@ struct SettingsView: View {
 
 // MARK: - 선물
 
-/// PRO 칸 바로 아래의 **선물** 줄. 보내는 사람은 소모성 선물 상품을 사고 App Store 오퍼 코드 링크를 건넨다.
+/// 요금제 칸 안의 **선물** 줄(응원 아래). 보내는 사람은 소모성 선물 상품을 사고 App Store 오퍼 코드 링크를 건넨다.
 /// 받는 사람은 링크를 누르거나 여기서 코드를 넣는다.
 ///
 /// ⚠️ 보내기 줄은 선물 상품이 App Store 에서 와야 선다(`isAvailable`). 이미 결제했거나 보낸 선물이 있는 사람에게는
@@ -393,38 +393,38 @@ private struct GiftRows: View {
     private var showsRedeem: Bool { gift.canRedeem && !isPro }
 
     var body: some View {
-        if showsSend || showsRedeem {
-            Section {
-                if showsSend {
-                    NavigationLink {
-                        LeeoGiftPickerView<JuniorDevMistakesSpec>(gifts: senders, showsRedeemLink: false,
-                                                                  onContactSupport: { showSupport = true })
-                    } label: {
-                        Label(LeeoGiftText.sendEntry(tier: gift.config.tierName), systemImage: "gift.fill")
-                            .font(.system(.body, design: .rounded))
+        if showsSend {
+            NavigationLink {
+                LeeoGiftPickerView<JuniorDevMistakesSpec>(gifts: senders, showsRedeemLink: false,
+                                                          onContactSupport: { showSupport = true })
+                    .sheet(isPresented: $showSupport) { supportSheet }
+            } label: {
+                Label(LeeoGiftText.sendEntry(tier: gift.config.tierName), systemImage: "gift.fill")
+                    .font(.system(.body, design: .rounded))
+            }
+        }
+        if showsRedeem {
+            NavigationLink {
+                LeeoGiftRedeemView<JuniorDevMistakesSpec>(gift: gift,
+                                                          onContactSupport: { showSupport = true })
+                    .sheet(isPresented: $showSupport) { supportSheet }
+            } label: {
+                Label(LeeoGiftText.redeemEntry, systemImage: "giftcard")
+                    .font(.system(.body, design: .rounded))
+            }
+        }
+    }
+
+    /// 선물 문의. 요금제 칸 안의 줄들이라 시트는 들어간 화면(보내기 · 받기)에 단다.
+    private var supportSheet: some View {
+        NavigationStack {
+            LeeoFeedbackView<JuniorDevMistakesSpec>(initialType: .bug, extraInfo: gifts.flatMap(\.supportLines),
+                                                    initialCategory: .purchase)
+                .toolbar {
+                    ToolbarItem(placement: .cancellationAction) {
+                        Button("닫기", systemImage: "xmark") { showSupport = false }
                     }
                 }
-                if showsRedeem {
-                    NavigationLink {
-                        LeeoGiftRedeemView<JuniorDevMistakesSpec>(gift: gift,
-                                                                  onContactSupport: { showSupport = true })
-                    } label: {
-                        Label(LeeoGiftText.redeemEntry, systemImage: "giftcard")
-                            .font(.system(.body, design: .rounded))
-                    }
-                }
-            }
-            .sheet(isPresented: $showSupport) {
-                NavigationStack {
-                    LeeoFeedbackView<JuniorDevMistakesSpec>(initialType: .bug, extraInfo: gifts.flatMap(\.supportLines),
-                                                            initialCategory: .purchase)
-                        .toolbar {
-                            ToolbarItem(placement: .cancellationAction) {
-                                Button("닫기", systemImage: "xmark") { showSupport = false }
-                            }
-                        }
-                }
-            }
         }
     }
 }
