@@ -347,6 +347,7 @@ struct SettingsView: View {
                     }
                     // 함께 쓰는 앱 - 같은 사람이 만든 다른 앱 (LeeoKit)
                     LeeoFamilySettingsRow<JuniorDevMistakesSpec>()
+                    LeeoShareAppLink<JuniorDevMistakesSpec>()
                 } header: {
                     Text("정보")
                 }
