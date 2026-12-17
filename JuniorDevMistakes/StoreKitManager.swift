@@ -224,3 +224,22 @@ enum JuniorDevMistakesTipMoments {
         }
     }
 }
+
+// MARK: - 앞으로 만들 것
+//
+// 설정 ▸ 앞으로 만들 기능(`LeeoRoadmapView`)이 이 목록을 그대로 보여 준다.
+// 개발하다 "이건 다음에" 가 생기면 여기에 한 줄을 더한다. 새 항목은 `.planned`, 손대기 시작하면 `.building`,
+// 내보내면 `.shipped("버전")`. id 는 한 번 정하면 바꾸지 않는다. 문구는 사용자 말로, 앱의 모든 언어로 채운다.
+extension JuniorDevMistakesSpec {
+    static var roadmap: [LeeoRoadmapItem] {[
+        .init(id: "notify.daily", status: .planned,
+              title: String(localized: "오늘의 실수 알림", comment: "Roadmap item: notify.daily"),
+              detail: String(localized: "하루에 하나씩, 정한 시간에 실수를 알려 줘요.", comment: "Roadmap item detail: notify.daily")),
+        .init(id: "widget.home", status: .planned,
+              title: String(localized: "홈 화면 위젯", comment: "Roadmap item: widget.home"),
+              detail: String(localized: "오늘의 실수와 진행 상황을 홈 화면에서 바로 봐요.", comment: "Roadmap item detail: widget.home")),
+        .init(id: "mistake.custom", status: .planned,
+              title: String(localized: "내 실수 직접 적기", comment: "Roadmap item: mistake.custom"),
+              detail: String(localized: "목록에 없는 내 실수를 적고 회고해요.", comment: "Roadmap item detail: mistake.custom")),
+    ]}
+}

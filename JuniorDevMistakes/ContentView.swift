@@ -345,6 +345,11 @@ struct SettingsView: View {
                         Label(LeeoShortcutsText.entry, systemImage: "square.2.layers.3d")
                             .font(.system(.subheadline, design: .rounded))
                     }
+                    // 앞으로 만들 기능 — 원본은 StoreKitManager.swift 의 roadmap
+                    NavigationLink { LeeoRoadmapView<JuniorDevMistakesSpec>() } label: {
+                        Label(LeeoRoadmapText.entry, systemImage: "calendar")
+                            .font(.system(.subheadline, design: .rounded))
+                    }
                     // 함께 쓰는 앱 - 같은 사람이 만든 다른 앱 (LeeoKit)
                     LeeoFamilySettingsRow<JuniorDevMistakesSpec>()
                     LeeoShareAppLink<JuniorDevMistakesSpec>()
