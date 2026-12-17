@@ -3,19 +3,213 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>100 Dev Mistakes</title>
+  <title>Road to Senior Dev: a growth checklist for junior developers</title>
+  <meta name="description" content="Read the 100 mistakes junior developers make most, check off the ones you&#x27;ve made, and answer reflection questions. The first 30 are free.">
+  <meta name="theme-color" content="#403885" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0a0d0f" media="(prefers-color-scheme: dark)">
+  <meta name="apple-itunes-app" content="app-id=6759643878">
   <link rel="canonical" href="https://m1zz.github.io/JuniorDevMistakes/en/">
-  <meta http-equiv="refresh" content="1; url=en/">
-  <script>
-    // 소개 페이지는 언어 폴더에 있다. 브라우저 언어에 맞는 폴더로 보낸다 (없으면 영어).
-    const have = ["ko","en","en-GB","zh-Hans","zh-Hant","ja","ru","es","de","fr","it","pt-BR","th","vi","cs","da","el","fi","id","nb","nl","pl","sv","tr","ar"];
-    const pick = l => have.find(h => h.toLowerCase() === l.toLowerCase())
-      || (/^zh-(tw|hk|mo|hant)/i.test(l) && "zh-Hant") || (/^zh/i.test(l) && "zh-Hans")
-      || (/^(no|nn)/i.test(l) && "nb") || (/^pt/i.test(l) && "pt-BR")
-      || have.find(h => h.split("-")[0] === l.split("-")[0].toLowerCase());
-    const code = (navigator.languages || [navigator.language]).map(pick).find(Boolean) || "en";
-    location.replace(code + "/");
-  </script>
+  <link rel="alternate" hreflang="ko" href="https://m1zz.github.io/JuniorDevMistakes/ko/">
+  <link rel="alternate" hreflang="en" href="https://m1zz.github.io/JuniorDevMistakes/en/">
+  <link rel="alternate" hreflang="en-GB" href="https://m1zz.github.io/JuniorDevMistakes/en-GB/">
+  <link rel="alternate" hreflang="zh-Hans" href="https://m1zz.github.io/JuniorDevMistakes/zh-Hans/">
+  <link rel="alternate" hreflang="zh-Hant" href="https://m1zz.github.io/JuniorDevMistakes/zh-Hant/">
+  <link rel="alternate" hreflang="ja" href="https://m1zz.github.io/JuniorDevMistakes/ja/">
+  <link rel="alternate" hreflang="ru" href="https://m1zz.github.io/JuniorDevMistakes/ru/">
+  <link rel="alternate" hreflang="es" href="https://m1zz.github.io/JuniorDevMistakes/es/">
+  <link rel="alternate" hreflang="de" href="https://m1zz.github.io/JuniorDevMistakes/de/">
+  <link rel="alternate" hreflang="fr" href="https://m1zz.github.io/JuniorDevMistakes/fr/">
+  <link rel="alternate" hreflang="it" href="https://m1zz.github.io/JuniorDevMistakes/it/">
+  <link rel="alternate" hreflang="pt-BR" href="https://m1zz.github.io/JuniorDevMistakes/pt-BR/">
+  <link rel="alternate" hreflang="th" href="https://m1zz.github.io/JuniorDevMistakes/th/">
+  <link rel="alternate" hreflang="vi" href="https://m1zz.github.io/JuniorDevMistakes/vi/">
+  <link rel="alternate" hreflang="cs" href="https://m1zz.github.io/JuniorDevMistakes/cs/">
+  <link rel="alternate" hreflang="da" href="https://m1zz.github.io/JuniorDevMistakes/da/">
+  <link rel="alternate" hreflang="el" href="https://m1zz.github.io/JuniorDevMistakes/el/">
+  <link rel="alternate" hreflang="fi" href="https://m1zz.github.io/JuniorDevMistakes/fi/">
+  <link rel="alternate" hreflang="id" href="https://m1zz.github.io/JuniorDevMistakes/id/">
+  <link rel="alternate" hreflang="nb" href="https://m1zz.github.io/JuniorDevMistakes/nb/">
+  <link rel="alternate" hreflang="nl" href="https://m1zz.github.io/JuniorDevMistakes/nl/">
+  <link rel="alternate" hreflang="pl" href="https://m1zz.github.io/JuniorDevMistakes/pl/">
+  <link rel="alternate" hreflang="sv" href="https://m1zz.github.io/JuniorDevMistakes/sv/">
+  <link rel="alternate" hreflang="tr" href="https://m1zz.github.io/JuniorDevMistakes/tr/">
+  <link rel="alternate" hreflang="ar" href="https://m1zz.github.io/JuniorDevMistakes/ar/">
+  <link rel="alternate" hreflang="x-default" href="https://m1zz.github.io/JuniorDevMistakes/en/">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Road to Senior Dev: a growth checklist for junior developers">
+  <meta property="og:description" content="Read the 100 mistakes junior developers make most, check off the ones you&#x27;ve made, and answer reflection questions. The first 30 are free.">
+  <meta property="og:url" content="https://m1zz.github.io/JuniorDevMistakes/en/">
+  <meta property="og:image" content="https://m1zz.github.io/JuniorDevMistakes/img/en/og.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="icon.png">
+  <link rel="apple-touch-icon" href="icon.png">
+  <link rel="stylesheet" href="sitegen.css">
+  <link rel="stylesheet" href="demo.css">
+  <style>:root{--accent:#403885}@media (prefers-color-scheme:dark){:root{--accent:#8C82E6}}</style>
+  <script>document.documentElement.classList.add("js")</script>
+  <script>(function () {
+    var P = {"ko": "ko/", "en": "en/", "en-GB": "en-GB/", "zh-Hans": "zh-Hans/", "zh-Hant": "zh-Hant/", "ja": "ja/", "ru": "ru/", "es": "es/", "de": "de/", "fr": "fr/", "it": "it/", "pt-BR": "pt-BR/", "th": "th/", "vi": "vi/", "cs": "cs/", "da": "da/", "el": "el/", "fi": "fi/", "id": "id/", "nb": "nb/", "nl": "nl/", "pl": "pl/", "sv": "sv/", "tr": "tr/", "ar": "ar/"}, here = "en", want;
+    try { want = localStorage.getItem("sitegen-lang"); } catch (e) {}
+    function match(tag) {
+      var t = (tag || "").toLowerCase(), b = t.split("-")[0], ks = Object.keys(P), i;
+      for (i = 0; i < ks.length; i++) if (ks[i].toLowerCase() === t) return ks[i];
+      if (b === "zh") return /hant|tw|hk|mo/.test(t) ? (P["zh-Hant"] !== undefined ? "zh-Hant" : null) : (P["zh-Hans"] !== undefined ? "zh-Hans" : null);
+      if (b === "no" || b === "nn") b = "nb";
+      if (P[b] !== undefined) return b;
+      for (i = 0; i < ks.length; i++) if (ks[i].toLowerCase().split("-")[0] === b) return ks[i];
+      return null;
+    }
+    if (!(want in P)) {
+      want = null;
+      var ls = navigator.languages || [navigator.language];
+      for (var i = 0; i < ls.length && !want; i++) want = match(ls[i]);
+    }
+    if (want && want !== here) location.replace(P[want] + location.hash);
+  })();</script>
 </head>
-<body><p><a href="en/">100 Dev Mistakes</a> · <a href="ko/">실수 100</a></p></body>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="bar">
+    <a class="brand" href="en/"><img src="icon.png" alt="" width="32" height="32">Road to Senior Dev</a>
+    <a class="lang-link" href="#languages">Language</a>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="copy">
+        <h1>Learn the mistakes<br>before they hurt</h1>
+        <p class="lead">The 100 mistakes junior developers make most, in one place. For each one, read what happens, what to do and what you learn, then answer a reflection question so you don't make it twice.</p>
+        <div class="actions"><a class="cta" href="https://apps.apple.com/app/id6759643878?pt=121139664&ct=web-landing">Get it free on the App Store</a><a class="try" href="#try">Open a mistake ↓</a></div>
+        <p class="muted small">The first 30 mistakes are free. Works on iPhone, iPad and Mac.</p>
+      </div>
+      <div class="phone"><img src="img/en/home.jpg" alt="Learn the mistakes before they hurt" width="600" height="1303" decoding="async"></div>
+    </section>
+
+
+    <section class="reveal" id="try">
+      <h2>Open a mistake</h2>
+      <p class="muted">These are the 10 mistakes in the first free category, word for word from the app. Mark the ones you've been through as Experienced.</p>
+      <div id="demo" class="card demo-card" data-text="{&quot;title&quot;: &quot;Open a mistake&quot;, &quot;lead&quot;: &quot;These are the 10 mistakes in the first free category, word for word from the app. Mark the ones you&#x27;ve been through as Experienced.&quot;, &quot;note&quot;: &quot;This web demo doesn&#x27;t save your checks. In the app, checks and reflections sync to all your devices through iCloud.&quot;, &quot;category&quot;: &quot;Coding Habits&quot;, &quot;labels&quot;: {&quot;happens&quot;: &quot;What Happens&quot;, &quot;todo&quot;: &quot;What to Do&quot;, &quot;learn&quot;: &quot;What You&#x27;ll Learn&quot;, &quot;retro&quot;: &quot;Reflection Questions&quot;, &quot;done&quot;: &quot;Experienced&quot;}, &quot;items&quot;: [{&quot;n&quot;: 1, &quot;mistake&quot;: &quot;Giving variables meaningless names like a, b, and x&quot;, &quot;situation&quot;: &quot;When you write code in a hurry, you fall into the habit of naming things temp, data, result, and val. At the moment you write them, the context is in your head, so it feels fine. But a week later you&#x27;re re-reading the code from the top, wondering, &#x27;What was this variable again?&#x27;&quot;, &quot;action&quot;: &quot;Spend three seconds thinking about what the variable actually holds. Put its role in the name: userProfileList instead of data, formattedDate instead of temp, filteredActiveUsers instead of result. The goal is code that reads like an English sentence. For example, if (isUserActive &amp;&amp; hasPermission) tells you what it means just by reading the condition.&quot;, &quot;growth&quot;: &quot;Code is read ten times more often than it is written. A good name is more powerful than a comment. Agree on naming conventions (camelCase, snake_case, and so on) with your team, avoid abbreviations (usr → user, btn → button), and use names you can search for. This one habit alone dramatically improves code review speed and maintainability.&quot;, &quot;retro&quot;: &quot;Was there a variable in the code you wrote recently whose meaning was unclear? What was the name, and what would have been a better one?&quot;}, {&quot;n&quot;: 2, &quot;mistake&quot;: &quot;Cramming 100+ lines of code into a single function&quot;, &quot;situation&quot;: &quot;While implementing one feature, you write input validation, data transformation, the API call, result processing, and error handling all in one function. At first the flow is easy to see, but once the function passes 200 lines, it&#x27;s hard to find what to change, and side effects become impossible to predict.&quot;, &quot;action&quot;: &quot;Consider splitting a function once it passes 20 lines. The test is: can you describe what this function does in one sentence? Split each step into its own function, like validateUserInput(), transformToAPIFormat(), callPaymentAPI(), and formatResponse(), and let the main function act only as an orchestrator that calls them in order.&quot;, &quot;growth&quot;: &quot;You learn the Single Responsibility Principle (SRP) by doing. A small function reveals its role through its name, can be tested on its own, and can be reused elsewhere. Structuring code so it reads like a story is a core skill of senior developers.&quot;, &quot;retro&quot;: &quot;How many lines is the longest function in your current project? Can you describe what it does in one sentence?&quot;}, {&quot;n&quot;: 3, &quot;mistake&quot;: &quot;Repeating code by copying and pasting&quot;, &quot;situation&quot;: &quot;When you need similar logic, you copy existing code and tweak a few parts. The code to fetch a user list and the code to fetch an order list are 90% identical, yet you write each separately. Later, when a bug turns up in the shared part, you have to hunt down every pasted copy and fix each one, and if you miss even one, the same bug comes back somewhere else.&quot;, &quot;action&quot;: &quot;The moment you want to copy and paste is the signal to refactor. Extract the shared logic into a function or class, and pass only what differs as parameters or callbacks. Once something repeats three times (the Rule of Three), you should definitely abstract it. For example, a single fetchList(endpoint, transformer) can handle many kinds of list queries.&quot;, &quot;growth&quot;: &quot;You build the DRY (Don&#x27;t Repeat Yourself) principle and the ability to abstract. Over-abstraction is dangerous too, so ask: is this code really changing together for the same reason? The right abstraction doesn&#x27;t shrink the amount of code; it lowers the cost of change.&quot;, &quot;retro&quot;: &quot;Have you copied and pasted code recently? Why did you choose copy-paste over abstraction?&quot;}, {&quot;n&quot;: 4, &quot;mistake&quot;: &quot;Writing complex business logic with no comments&quot;, &quot;situation&quot;: &quot;A discount calculation has a triple-nested condition and no comment. Half a year later, when a change request comes in, nobody can explain why it was written that way. Reading the code shows what it does, but not why it does it.&quot;, &quot;action&quot;: &quot;Write comments that explain the why. Leave the business context, the background of the decision, and related issue numbers, like // Extra discount for VIP customers based on annual purchases (requested by marketing, 2024 Q3, JIRA-1234). For complex algorithms, put a block comment before the function summarizing the overall flow.&quot;, &quot;growth&quot;: &quot;You come to understand that the code itself says What, comments say Why, and documentation says How. A good comment is a gift that lets future developers, including you, understand the code and change it with confidence.&quot;, &quot;retro&quot;: &quot;In the code you wrote recently, did you leave comments where you needed to explain why you did it that way?&quot;}, {&quot;n&quot;: 5, &quot;mistake&quot;: &quot;Over-commenting and explaining every single line&quot;, &quot;situation&quot;: &quot;You write obvious comments on every line, like let count = 0; // initialize count to 0. When the code changes, the comments need to change too, but you forget to update them and the code and comments drift apart. A comment that lies is worse than no comment at all.&quot;, &quot;action&quot;: &quot;Write code that explains itself. With good variable and function names, most comments become unnecessary. When you feel a comment is needed, first check whether you can refactor the code so it&#x27;s clear without one. Use comments only to explain why, or to record the background of a non-obvious decision.&quot;, &quot;growth&quot;: &quot;You build the ability to write self-documenting code. The more readable your code, the less you need comments, and the comments you do write in the right places carry far more value.&quot;, &quot;retro&quot;: &quot;Have you ever found a comment that didn&#x27;t match the code? What confusion did that false comment cause?&quot;}, {&quot;n&quot;: 6, &quot;mistake&quot;: &quot;Hardcoding magic numbers all over the code&quot;, &quot;situation&quot;: &quot;Code like if (retryCount &gt; 3), setTimeout(() =&gt; {}, 86400000), and if (role === 2) is scattered everywhere. Only the author knows what the 3, the 86400000, and the 2 mean. When the policy changes and the retry count has to become 5, you have to find every 3 in the codebase, and since other 3s mean other things, you risk changing the wrong one.&quot;, &quot;action&quot;: &quot;Create a constant that gives meaning to every literal value: const MAX_RETRY_COUNT = 3, const ONE_DAY_MS = 86400000, const ROLE_ADMIN = 2. Let the name alone carry the meaning. If you keep your constants in one place, a policy change means editing just one line.&quot;, &quot;growth&quot;: &quot;You build the habit of making the intent of your code clear. This is the foundation of maintainability, and it naturally grows into the architectural pattern of externalizing configuration.&quot;, &quot;retro&quot;: &quot;Is there anywhere in your code with a hardcoded number or string whose meaning is hard to tell?&quot;}, {&quot;n&quot;: 7, &quot;mistake&quot;: &quot;Ignoring coding conventions and sticking to your own style&quot;, &quot;situation&quot;: &quot;camelCase and snake_case are mixed in one file, and the indentation swings between tabs and spaces. Teammates spend energy decoding your style when they read your code, and code reviews turn into formatting debates instead of discussions about logic.&quot;, &quot;action&quot;: &quot;Follow your team&#x27;s coding conventions, and set up automation like ESLint, Prettier, or SwiftLint in your project. If you set up format-on-save, you won&#x27;t even have to think about style. If there are no conventions yet, propose some to your team and use an industry standard (such as the Airbnb Style Guide) as a starting point.&quot;, &quot;growth&quot;: &quot;You learn the teamwork principle that consistency matters more than personal taste. You also learn the efficiency of not spending human energy on things a tool can automate. This directly affects team productivity and how quickly new people get up to speed.&quot;, &quot;retro&quot;: &quot;Do you know your team&#x27;s coding conventions exactly? If not, where can you find them?&quot;}, {&quot;n&quot;: 8, &quot;mistake&quot;: &quot;Ignoring errors with an empty catch block&quot;, &quot;situation&quot;: &quot;You swallow errors with try { ... } catch(e) {}. The service behaves strangely, but there&#x27;s no error log, so you can&#x27;t find the cause. Users report that payments aren&#x27;t going through, and the server has no record of anything.&quot;, &quot;action&quot;: &quot;Log the error in every catch block, at the very least. If you can recover from it, recover; if you can&#x27;t, propagate it upward. Give users a friendly message and give developers a detailed log. The basic form looks like this: catch(e) { logger.error(&#x27;Payment failed&#x27;, { userId, orderId, error: e.message }); throw new PaymentError(&#x27;Something went wrong while processing your payment&#x27;); }&quot;, &quot;growth&quot;: &quot;You build the ability to design an error handling strategy (recover, propagate, log) systematically. You internalize the principle that someone must handle every error, which is the foundation of a service&#x27;s stability and observability.&quot;, &quot;retro&quot;: &quot;Are there empty catch blocks in your current project? Search for them. How many are there?&quot;}, {&quot;n&quot;: 9, &quot;mistake&quot;: &quot;Overusing global variables&quot;, &quot;situation&quot;: &quot;You use global variables because they&#x27;re convenient to share across several functions. As the app grows, it becomes impossible to track which function changes a global and when, and fixing one feature breaks another that seems totally unrelated.&quot;, &quot;action&quot;: &quot;Minimize variable scope. Pass data through function parameters, return values, and dependency injection. When you need state management, use a state management library like Redux or Zustand, or instance variables on a class, so the paths of state changes can be traced clearly.&quot;, &quot;growth&quot;: &quot;You come to understand the principles of state management and scope. You feel the value of a functional programming mindset that minimizes side effects, and of immutability, which is a core skill for keeping complex applications predictable.&quot;, &quot;retro&quot;: &quot;Are there places in your current project where you use global variables? Why did you declare them global?&quot;}, {&quot;n&quot;: 10, &quot;mistake&quot;: &quot;Accessing objects without checking for null/undefined&quot;, &quot;situation&quot;: &quot;You reach deep into objects like user.profile.address.city with no protection. As soon as you hit a user with no profile, or one who never entered an address, the app crashes with a Cannot read property of null error.&quot;, &quot;action&quot;: &quot;Make good use of optional chaining (user?.profile?.address?.city) and default values (nullish coalescing, ?? &#x27;No address&#x27;). Put guard clauses at the top of your functions: if (!user) return null; If you use TypeScript, turn on strictNullChecks to guarantee null safety at compile time.&quot;, &quot;growth&quot;: &quot;You internalize the defensive programming mindset. The habit of always asking first, &#x27;Could this value be missing?&#x27;, dramatically cuts runtime crashes. You also see why language-level null safety, like Swift&#x27;s Optional and Kotlin&#x27;s nullable types, matters.&quot;, &quot;retro&quot;: &quot;Have you run into a null/undefined runtime error recently? How often does it happen?&quot;}]}"></div>
+    </section>
+
+    <section class="problem reveal">
+      <h2>Same comment in code review, again?</h2>
+      <p>Vague variable names, 200-line functions, copy-pasted code. Every senior dev has been there, but you only find out by walking into it. Road to Senior Dev shows you those mistakes first and has you reflect on your own work, so you stop repeating them.</p>
+    </section>
+
+    <section class="feature reveal">
+      <div class="copy">
+        <h2>What happens, what to do, what you learn</h2>
+        <p>Open any mistake and it's broken into three parts: what happens, what to do, and what you'll learn from it.<br>Ten categories, from coding habits to security and performance, covering only the mistakes that keep showing up on real teams.</p>
+      </div>
+      <div class="phone"><img src="img/en/detail.jpg" alt="What happens, what to do, what you learn" width="600" height="1303" loading="lazy" decoding="async"></div>
+    </section>
+
+    <section class="feature reveal">
+      <div class="copy">
+        <h2>Reflection questions, so it sticks</h2>
+        <p>Every mistake comes with 4 reflection questions, 400 in all. Answer them with your own projects in mind and what you read turns into experience.<br>Your answers collect in the reflection journal, sorted by category, ready to revisit.</p>
+      </div>
+      <div class="phone"><img src="img/en/retro.jpg" alt="Reflection questions, so it sticks" width="600" height="1303" loading="lazy" decoding="async"></div>
+    </section>
+
+    <section class="feature reveal">
+      <div class="copy">
+        <h2>See how far you've come</h2>
+        <p>Check off the mistakes you've experienced and your progress builds up by category and overall. Bookmark anything you want to come back to.<br>Everything syncs through iCloud across iPhone, iPad and Mac.</p>
+      </div>
+      <div class="phone"><img src="img/en/progress.jpg" alt="See how far you&#x27;ve come" width="600" height="1303" loading="lazy" decoding="async"></div>
+    </section>
+
+    <section class="reveal">
+      <h2>Three steps to start</h2>
+      <ol class="steps"><li class="card"><span class="n">1</span><h3>Pick a category</h3><p>Coding habits, debugging and version control are open for free.</p></li>
+<li class="card"><span class="n">2</span><h3>Read and check</h3><p>Tap Experienced on the mistakes you've made yourself.</p></li>
+<li class="card"><span class="n">3</span><h3>Reflect</h3><p>Jot down an answer, however short. It lands in your reflection journal.</p></li></ol>
+    </section>
+
+    <section class="reveal" id="commands">
+      <h2>The 10 categories</h2>
+      <div class="card table">
+        <dl><div><dt>Coding Habits</dt><dd>#001–#010 · Free</dd></div><div><dt>Debugging and Problem Solving</dt><dd>#011–#020 · Free</dd></div><div><dt>Version Control and Collaboration</dt><dd>#021–#030 · Free</dd></div><div><dt>Design and Architecture</dt><dd>#031–#040 · PRO</dd></div><div><dt>Testing and Quality</dt><dd>#041–#050 · PRO</dd></div><div><dt>Learning and Growth</dt><dd>#051–#060 · PRO</dd></div><div><dt>Communication and Collaboration</dt><dd>#061–#070 · PRO</dd></div><div><dt>Deployment and Operations</dt><dd>#071–#080 · PRO</dd></div><div><dt>Security and Data</dt><dd>#081–#090 · PRO</dd></div><div><dt>Performance and Optimization</dt><dd>#091–#100 · PRO</dd></div></dl>
+      </div>
+      <p class="muted">Each category has 10 mistakes, and each mistake has 4 reflection questions.</p>
+    </section>
+
+
+    <section class="reveal" id="pricing">
+      <h2>30 free. All 100 with PRO.</h2>
+      <div class="plans">
+        <div class="card plan free">
+          <h3>Free</h3>
+          <ul><li>The first 3 categories, 30 mistakes</li><li>Their 120 reflection questions</li><li>Checklist, reflection journal, progress and bookmarks</li><li>iCloud sync across iPhone, iPad and Mac</li></ul>
+          
+        </div>
+        <div class="card plan pro">
+          <h3>100 Dev Mistakes PRO</h3>
+          <ul><li>The other 7 categories, 70 more mistakes (#031–#100)</li><li>280 more reflection questions</li><li>Every future content update</li></ul>
+          <p class="muted">Monthly, yearly (up to 50% less than monthly) or a one-time lifetime purchase.</p>
+        </div>
+      </div>
+      <p class="muted">No personal data collected. No analytics, no ads.</p>
+    </section>
+
+    <section class="reveal" id="faq">
+      <h2>Questions</h2>
+      <div class="faq"><details><summary>What's free?</summary><p>All 30 mistakes and reflection questions in coding habits, debugging and problem solving, and version control and collaboration. The checklist, reflection journal, progress, bookmarks and iCloud sync are free too.</p></details>
+<details><summary>How do I use PRO on another device?</summary><p>Sign in with the same Apple ID, then tap Restore Purchases on the subscription screen.</p></details>
+<details><summary>How do I cancel my subscription?</summary><p>In Settings › Apple ID › Subscriptions, anytime. Subscriptions renew automatically unless you cancel at least 24 hours before the current period ends. Lifetime is a single charge.</p></details>
+<details><summary>My data isn't syncing between devices.</summary><p>Make sure every device is signed in to iCloud with the same Apple ID and that iCloud is turned on for this app in Settings. Syncing also needs a network connection.</p></details>
+<details><summary>How do I erase everything?</summary><p>Tap Reset All Data in the app's settings. Your checks, reflections and bookmarks are deleted, and this can't be undone.</p></details>
+<details><summary>Which devices does it run on?</summary><p>iPhone, iPad and Mac. PRO unlocks on every device signed in with the same Apple ID.</p></details>
+<details><summary>Is my data sent anywhere?</summary><p>No. Your checks and reflections are stored only on your devices and in your own iCloud. The app collects no personal data and has no analytics or ads.</p></details></div>
+      <p class="contact">Questions or suggestions? Write to <a href="mailto:leeo@kakao.com">leeo@kakao.com</a>.</p>
+    </section>
+
+    <section class="closing reveal">
+      <h2>Be the developer who<br>never makes it twice</h2>
+      <a class="cta" href="https://apps.apple.com/app/id6759643878?pt=121139664&ct=web-landing">Get it free on the App Store</a>
+    </section>
+  </main>
+
+  <footer>
+    <nav id="languages" class="langs" aria-label="Language"><a href="ko/" hreflang="ko" lang="ko">한국어</a>
+<a href="en/" hreflang="en" lang="en" aria-current="page">English</a>
+<a href="en-GB/" hreflang="en-GB" lang="en-GB">English (UK)</a>
+<a href="zh-Hans/" hreflang="zh-Hans" lang="zh-Hans">简体中文</a>
+<a href="zh-Hant/" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a>
+<a href="ja/" hreflang="ja" lang="ja">日本語</a>
+<a href="ru/" hreflang="ru" lang="ru">Русский</a>
+<a href="es/" hreflang="es" lang="es">Español</a>
+<a href="de/" hreflang="de" lang="de">Deutsch</a>
+<a href="fr/" hreflang="fr" lang="fr">Français</a>
+<a href="it/" hreflang="it" lang="it">Italiano</a>
+<a href="pt-BR/" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a>
+<a href="th/" hreflang="th" lang="th">ไทย</a>
+<a href="vi/" hreflang="vi" lang="vi">Tiếng Việt</a>
+<a href="cs/" hreflang="cs" lang="cs">Čeština</a>
+<a href="da/" hreflang="da" lang="da">Dansk</a>
+<a href="el/" hreflang="el" lang="el">Ελληνικά</a>
+<a href="fi/" hreflang="fi" lang="fi">Suomi</a>
+<a href="id/" hreflang="id" lang="id">Bahasa Indonesia</a>
+<a href="nb/" hreflang="nb" lang="nb">Norsk bokmål</a>
+<a href="nl/" hreflang="nl" lang="nl">Nederlands</a>
+<a href="pl/" hreflang="pl" lang="pl">Polski</a>
+<a href="sv/" hreflang="sv" lang="sv">Svenska</a>
+<a href="tr/" hreflang="tr" lang="tr">Türkçe</a>
+<a href="ar/" hreflang="ar" lang="ar">العربية</a></nav>
+    <p><a href="en/privacy.html">Privacy Policy</a> · <a href="mailto:leeo@kakao.com">leeo@kakao.com</a> · © 2026 Hyunho Lee</p>
+  </footer>
+
+  <script>
+    const io = new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target) }
+    }), { rootMargin: "0px 0px -10% 0px" });
+    document.querySelectorAll(".reveal").forEach(el => io.observe(el));
+    document.querySelectorAll(".langs a").forEach(a => a.addEventListener("click", () => {
+      try { localStorage.setItem("sitegen-lang", a.hreflang) } catch (e) {}
+    }));
+  </script>
+  <script src="demo.js"></script>
+</body>
 </html>
