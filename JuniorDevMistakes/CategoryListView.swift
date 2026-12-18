@@ -112,7 +112,8 @@ struct CategoryListView: View {
                     Text(item.mistake)
                         .font(.system(.body, design: .rounded))
                         .foregroundStyle(.primary)
-                        .lineLimit(2)
+                        // 두 줄에서 자르면 큰 글씨 · 긴 언어에서 제목 끝이 잘린다 (접근성 점검 'Text clipped')
+                        .fixedSize(horizontal: false, vertical: true)
                         .multilineTextAlignment(.leading)
                 }
 
