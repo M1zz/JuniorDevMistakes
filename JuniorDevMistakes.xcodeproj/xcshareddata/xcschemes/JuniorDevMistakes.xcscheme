@@ -28,6 +28,16 @@
       selectedLauncherIdentifier = "Xcode.DebuggerFoundation.Launcher.LLDB"
       shouldUseLaunchSchemeArgsEnv = "YES">
       <Testables>
+         <TestableReference
+            skipped = "NO">
+            <BuildableReference
+               BuildableIdentifier = "primary"
+               BlueprintIdentifier = "35E77EF6ADC72289073A98B4"
+               BuildableName = "JuniorDevMistakesTests.xctest"
+               BlueprintName = "JuniorDevMistakesTests"
+               ReferencedContainer = "container:JuniorDevMistakes.xcodeproj">
+            </BuildableReference>
+         </TestableReference>
       </Testables>
    </TestAction>
    <LaunchAction

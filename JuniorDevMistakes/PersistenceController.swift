@@ -44,8 +44,8 @@ class PersistenceController {
         container.viewContext.mergePolicy = NSMergeByPropertyObjectTrumpMergePolicy
     }
 
-    func save() {
-        let context = container.viewContext
+    /// 매니저가 쓰는 그 맥락을 저장한다 (앱에서는 `container.viewContext`, 시험에서는 메모리 저장소).
+    static func save(_ context: NSManagedObjectContext) {
         guard context.hasChanges else { return }
         do {
             try context.save()

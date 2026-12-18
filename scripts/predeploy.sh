@@ -5,7 +5,7 @@
 #   sh scripts/predeploy.sh
 #
 # 다국어(.xcstrings) 검사는 DeployBar 에 내장돼 있으므로 여기서 다시 하지 않는다.
-# 이 앱에는 테스트 타겟이 없어서 테스트 단계는 없다. 대신 버전 단일 소스와 Release 빌드를 본다.
+# 핵심 기능 테스트(JuniorDevMistakesTests)는 DeployBar 가 docs/core-features.json 을 보고 돌린다. 여기서는 버전 단일 소스와 Release 빌드를 본다.
 #
 # ⚠️ CODE_SIGNING_ALLOWED=NO 로 빌드를 빠르게 만들지 말 것.
 #    entitlements 가 빠지면 CloudKit 등 실제 배포 경로에서만 터지는 문제를 놓친다.

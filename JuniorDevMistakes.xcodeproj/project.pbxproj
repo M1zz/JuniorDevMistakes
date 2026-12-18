@@ -32,10 +32,18 @@
 		CD0004 /* JuniorDevMistakes.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = CD0003 /* JuniorDevMistakes.xcdatamodeld */; };
 		CD0006 /* CoreData.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = CD0005 /* CoreData.framework */; };
 		CD0008 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD0009 /* OnboardingView.swift */; };
+		EB79D495D3B1834891CF8B34 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 91C4BF626F5DD5B4372E3153 /* Foundation.framework */; };
 		EBE73A86AC3B4C5F809FEB2C /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = C37F018535764C68AB92A6E5 /* LeeoKit */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		8C3FBE03B1BD4392020974D4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A60002 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A60001;
+			remoteInfo = JuniorDevMistakes;
+		};
 		AD27D3E008C9546229D1D9FE /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = A60002 /* Project object */;
@@ -75,10 +83,18 @@
 		CD0007 /* JuniorDevMistakes.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = JuniorDevMistakes.entitlements; sourceTree = "<group>"; };
 		CD0009 /* OnboardingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = OnboardingView.swift; sourceTree = "<group>"; };
 		CD0010 /* JuniorDevMistakes.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = JuniorDevMistakes.storekit; sourceTree = "<group>"; };
+		E85EB4CF9207420D9C26790E /* JuniorDevMistakesTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = JuniorDevMistakesTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		ED40FE0F02DBA3F763B81F66 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
+		9991448DDBCE3652592793C4 /* JuniorDevMistakesTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+			);
+			path = JuniorDevMistakesTests;
+			sourceTree = "<group>";
+		};
 		FA67EAF2AE1A945D2B7BFA5D /* JuniorDevMistakesUITests */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
 			exceptions = (
@@ -103,6 +119,14 @@
 			files = (
 				EBE73A86AC3B4C5F809FEB2C /* LeeoKit in Frameworks */,
 				CD0006 /* CoreData.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		BC91FDDAFADE908184A5A48A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				EB79D495D3B1834891CF8B34 /* Foundation.framework in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -141,6 +165,7 @@
 				58EB6CB42FEEB82B006D84DF /* Recovered References */,
 				7572742CE5B140C3AB46E599 /* Frameworks */,
 				FA67EAF2AE1A945D2B7BFA5D /* JuniorDevMistakesUITests */,
+				9991448DDBCE3652592793C4 /* JuniorDevMistakesTests */,
 			);
 			sourceTree = "<group>";
 		};
@@ -182,6 +207,7 @@
 			children = (
 				A30001 /* JuniorDevMistakes.app */,
 				16176D53C3AE3D30EF787734 /* JuniorDevMistakesUITests.xctest */,
+				E85EB4CF9207420D9C26790E /* JuniorDevMistakesTests.xctest */,
 			);
 			name = Products;
 			sourceTree = "<group>";
@@ -189,6 +215,27 @@
 /* End PBXGroup section */
 
 /* Begin PBXNativeTarget section */
+		35E77EF6ADC72289073A98B4 /* JuniorDevMistakesTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 6A9ED6041CB09C26E9574304 /* Build configuration list for PBXNativeTarget "JuniorDevMistakesTests" */;
+			buildPhases = (
+				B4D59921DB073E3DB46254AE /* Sources */,
+				BC91FDDAFADE908184A5A48A /* Frameworks */,
+				6892D81BCA86F5DB4C3578D7 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				92EA0900347DE949467B05B6 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				9991448DDBCE3652592793C4 /* JuniorDevMistakesTests */,
+			);
+			name = JuniorDevMistakesTests;
+			productName = JuniorDevMistakesTests;
+			productReference = E85EB4CF9207420D9C26790E /* JuniorDevMistakesTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
 		51E80848333E0C357D139393 /* JuniorDevMistakesUITests */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = 3E03742C4BE52AAD9B872203 /* Build configuration list for PBXNativeTarget "JuniorDevMistakesUITests" */;
@@ -287,12 +334,20 @@
 			targets = (
 				A60001 /* JuniorDevMistakes */,
 				51E80848333E0C357D139393 /* JuniorDevMistakesUITests */,
+				35E77EF6ADC72289073A98B4 /* JuniorDevMistakesTests */,
 			);
 		};
 /* End PBXProject section */
 
 /* Begin PBXResourcesBuildPhase section */
 		2E5657B3981D77D191CB11A0 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		6892D81BCA86F5DB4C3578D7 /* Resources */ = {
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
@@ -346,9 +401,22 @@
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
+		B4D59921DB073E3DB46254AE /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		92EA0900347DE949467B05B6 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = JuniorDevMistakes;
+			target = A60001 /* JuniorDevMistakes */;
+			targetProxy = 8C3FBE03B1BD4392020974D4 /* PBXContainerItemProxy */;
+		};
 		D4442080A112E6AECC9A56A4 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = JuniorDevMistakes;
@@ -532,6 +600,49 @@
 			};
 			name = Release;
 		};
+		C1C175937D3A74CE61E9E81B /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.JuniorDevMistakes.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/JuniorDevMistakes.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/JuniorDevMistakes";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		F0EDAD2216763D389F3195C7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 26.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.JuniorDevMistakes.tests;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = YES;
+				SWIFT_EMIT_LOC_STRINGS = NO;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/JuniorDevMistakes.app/$(BUNDLE_EXECUTABLE_FOLDER_PATH)/JuniorDevMistakes";
+			};
+			name = Debug;
+		};
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
@@ -540,6 +651,15 @@
 			buildConfigurations = (
 				7F54B87710FFE0103C11E75C /* Release */,
 				0C6E69AEC86C5B4FD9F44E1B /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		6A9ED6041CB09C26E9574304 /* Build configuration list for PBXNativeTarget "JuniorDevMistakesTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C1C175937D3A74CE61E9E81B /* Release */,
+				F0EDAD2216763D389F3195C7 /* Debug */,
 			);
 			defaultConfigurationIsVisible = 0;
 			defaultConfigurationName = Release;

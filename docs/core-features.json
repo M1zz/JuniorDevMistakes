@@ -1,0 +1,44 @@
+{
+  "features": [
+    {
+      "id": "read-mistakes",
+      "test": "JuniorDevMistakesTests/MistakeContentTests",
+      "title": "실수 100개를 어느 언어로든 읽기",
+      "steps": [
+        "실수 100 탭에서 카테고리를 열고 실수 하나를 누른다",
+        "기기 언어를 바꿔 같은 실수를 다시 연다"
+      ],
+      "expect": "10개 카테고리에 1~100번이 빠짐없이 있고, 상황 · 할 일 · 성장 · 회고 질문이 그 언어로 보인다"
+    },
+    {
+      "id": "check-experienced",
+      "test": "JuniorDevMistakesTests/ChecklistTests/testCheckedMistakeIsKept",
+      "title": "겪은 실수 체크",
+      "steps": [
+        "실수 화면에서 '이 실수 경험했어요' 를 누른다",
+        "앱을 껐다 다시 연다"
+      ],
+      "expect": "체크가 남아 있고 진행률 숫자가 그만큼 올라 있다. 다시 누르면 풀린다"
+    },
+    {
+      "id": "write-retro",
+      "test": "JuniorDevMistakesTests/ChecklistTests/testRetroEntryIsKeptAndDeleted",
+      "title": "회고 적고 다시 보기",
+      "steps": [
+        "실수 화면의 회고 질문을 눌러 답을 적고 저장한다",
+        "회고 일지 탭을 연다"
+      ],
+      "expect": "적은 답이 일지와 실수 화면에 보이고, 지우면 사라진다"
+    },
+    {
+      "id": "bookmark",
+      "test": "JuniorDevMistakesTests/ChecklistTests/testBookmarkIsKept",
+      "title": "북마크",
+      "steps": [
+        "실수 화면 위의 북마크를 누른다",
+        "북마크 탭을 연다"
+      ],
+      "expect": "그 실수가 북마크 탭에 있다. 다시 누르면 빠진다"
+    }
+  ]
+}

@@ -70,7 +70,7 @@ class ChecklistManager: ObservableObject {
             // 겪은 실수를 하나 체크한 순간 — 리뷰 · 응원 부탁이 이 순간을 기다린다 (LeeoKit)
             LeeoEngagement.shared.registerSignificantEvent()
         }
-        PersistenceController.shared.save()
+        PersistenceController.save(context)
     }
 
     var totalChecked: Int { checkedItems.count }
@@ -95,7 +95,7 @@ class ChecklistManager: ObservableObject {
             obj.mistakeId = Int32(id)
             bookmarkedItems.insert(id)
         }
-        PersistenceController.shared.save()
+        PersistenceController.save(context)
     }
 
     // MARK: - Retro
@@ -111,7 +111,7 @@ class ChecklistManager: ObservableObject {
         obj.questionIndex = Int32(questionIndex)
         obj.answer = answer
         obj.date = Date()
-        PersistenceController.shared.save()
+        PersistenceController.save(context)
         loadAll()
         // 회고를 하나 적은 순간
         LeeoEngagement.shared.registerSignificantEvent()
@@ -121,7 +121,7 @@ class ChecklistManager: ObservableObject {
         let req = NSFetchRequest<CDRetroEntry>(entityName: "CDRetroEntry")
         req.predicate = NSPredicate(format: "id == %@", entry.id as CVarArg)
         if let obj = try? context.fetch(req).first { context.delete(obj) }
-        PersistenceController.shared.save()
+        PersistenceController.save(context)
         retroEntries.removeAll { $0.id == entry.id }
     }
 
@@ -183,7 +183,7 @@ class ChecklistManager: ObservableObject {
             }
         }
 
-        PersistenceController.shared.save()
+        PersistenceController.save(context)
         UserDefaults.standard.set(true, forKey: migrationKey)
     }
 }
