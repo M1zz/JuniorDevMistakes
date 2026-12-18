@@ -239,6 +239,7 @@ struct CategoryCard: View {
     let category: MistakeCategory
     let isLocked: Bool
     @EnvironmentObject var manager: ChecklistManager
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     private var checked: Int { manager.checkedCount(for: category) }
     private var total: Int { category.items.count }
@@ -303,7 +304,7 @@ struct CategoryCard: View {
                                     )
                                 )
                                 .frame(width: max(0, geo.size.width * progress), height: 6)
-                                .animation(.spring(response: 0.5), value: progress)
+                                .animation(reduceMotion ? nil : .spring(response: 0.5), value: progress)
                         }
                     }
                     .frame(height: 6)
@@ -318,6 +319,8 @@ struct CategoryCard: View {
             } else {
                 Text("\(checked)/\(total)")
                     .font(.system(.footnote, design: .rounded, weight: .semibold))
+                    .contentTransition(.numericText(value: Double(checked)))
+                    .animation(reduceMotion ? nil : .default, value: checked)
                     .foregroundStyle(color)
                     .padding(.horizontal, 8)
                     .padding(.vertical, 4)

@@ -59,6 +59,8 @@ struct MistakeListView: View {
 struct MistakeRow: View {
     let item: MistakeItem
     @EnvironmentObject var manager: ChecklistManager
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.colorSchemeContrast) private var contrast
 
     private var isChecked: Bool { manager.isChecked(item.id) }
 
@@ -66,7 +68,7 @@ struct MistakeRow: View {
         HStack(spacing: 6) {
             // Check circle with animation
             Button {
-                withAnimation(.spring(response: 0.3, dampingFraction: 0.6)) {
+                withAnimation(reduceMotion ? nil : .spring(response: 0.3, dampingFraction: 0.6)) {
                     manager.toggle(item.id)
                 }
             } label: {
@@ -94,7 +96,8 @@ struct MistakeRow: View {
             VStack(alignment: .leading, spacing: 5) {
                 Text(item.numberString)
                     .font(.system(.caption2, design: .monospaced, weight: .bold))
-                    .foregroundStyle(AppTheme.primary.opacity(0.5))
+                    // 흐린 번호는 대비 높이기에서 진하게
+                    .foregroundStyle(AppTheme.primary.opacity(contrast == .increased ? 1 : 0.5))
 
                 Text(item.mistake)
                     .font(.system(.subheadline, design: .rounded, weight: .medium))

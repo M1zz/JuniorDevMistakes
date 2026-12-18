@@ -1,6 +1,7 @@
 import Foundation
 import CoreData
 import Combine
+import LeeoKit
 
 @MainActor
 class ChecklistManager: ObservableObject {
@@ -66,6 +67,8 @@ class ChecklistManager: ObservableObject {
             let obj = CDCheckedMistake(context: context)
             obj.mistakeId = Int32(id)
             checkedItems.insert(id)
+            // 겪은 실수를 하나 체크한 순간 — 리뷰 · 응원 부탁이 이 순간을 기다린다 (LeeoKit)
+            LeeoEngagement.shared.registerSignificantEvent()
         }
         PersistenceController.shared.save()
     }
@@ -110,6 +113,8 @@ class ChecklistManager: ObservableObject {
         obj.date = Date()
         PersistenceController.shared.save()
         loadAll()
+        // 회고를 하나 적은 순간
+        LeeoEngagement.shared.registerSignificantEvent()
     }
 
     func deleteRetroEntry(_ entry: RetroEntry) {

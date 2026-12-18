@@ -1,5 +1,8 @@
+import OSLog
 import StoreKit
 import LeeoKit
+
+private let storeLog = Logger(subsystem: "com.leeo.JuniorDevMistakes", category: "store-kit")
 
 @MainActor
 final class StoreKitManager: ObservableObject {
@@ -47,13 +50,13 @@ final class StoreKitManager: ObservableObject {
             // 진단: 요청한 ID 중 실제로 돌아온 것과 누락된 것을 로그로 남김
             let returned = Set(fetched.map(\.id))
             let missing = Self.allIds.filter { !returned.contains($0) }
-            print("[StoreKit] 요청 \(Self.allIds.count)개, 응답 \(fetched.count)개 → \(returned.sorted())")
+            storeLog.info("요청 \(Self.allIds.count)개, 응답 \(fetched.count)개 → \(returned.sorted(), privacy: .public)")
             if !missing.isEmpty {
-                print("[StoreKit] ⚠️ 누락된 상품 ID(ASC에서 조회 불가): \(missing)")
+                storeLog.error("누락된 상품 ID(ASC에서 조회 불가): \(missing, privacy: .public)")
             }
             loadFailed = products.isEmpty
         } catch {
-            print("[StoreKit] loadProducts 오류: \(error)")
+            storeLog.error("loadProducts 오류: \(String(describing: error), privacy: .public)")
             loadFailed = true
         }
     }

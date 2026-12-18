@@ -312,14 +312,8 @@ struct SettingsView: View {
                     Text(LeeoTipText.planSection)
                 }
 
-                // 데이터 섹션
+                // 데이터 섹션 (백업 및 복원은 아래 지원 칸이 단다)
                 Section {
-                    // 백업 및 복원 (LeeoKit 금고)
-                    NavigationLink { LeeoVaultView(appName: JuniorDevMistakesSpec.displayName) } label: {
-                        Label(LeeoVaultText.entry, systemImage: "externaldrive.badge.timemachine")
-                            .font(.system(.subheadline, design: .rounded))
-                    }
-
                     Button(role: .destructive) {
                         showResetAlert = true
                     } label: {
@@ -332,32 +326,15 @@ struct SettingsView: View {
 
                 // 정보 섹션
                 Section {
-                    HStack {
-                        Text("버전")
-                            .font(.system(.subheadline, design: .rounded))
-                        Spacer()
-                        Text(Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "1.0.0")
-                            .font(.system(.subheadline, design: .rounded))
-                            .foregroundStyle(.secondary)
-                    }
-                    // Siri와 단축어 — 무엇을 말하면 되는지 (LeeoKit, 문구 원본은 MistakeIntents.swift)
-                    NavigationLink { LeeoShortcutsView(appName: JuniorDevMistakesSpec.displayName) } label: {
-                        Label(LeeoShortcutsText.entry, systemImage: "square.2.layers.3d")
-                            .font(.system(.subheadline, design: .rounded))
-                    }
                     // 앞으로 만들 기능 — 원본은 StoreKitManager.swift 의 roadmap
                     NavigationLink { LeeoRoadmapView<JuniorDevMistakesSpec>() } label: {
                         Label(LeeoRoadmapText.entry, systemImage: "calendar")
                             .font(.system(.subheadline, design: .rounded))
                     }
-                    // 함께 쓰는 앱 - 같은 사람이 만든 다른 앱 (LeeoKit)
-                    LeeoFamilySettingsRow<JuniorDevMistakesSpec>()
                     LeeoShareAppLink<JuniorDevMistakesSpec>()
-                    // 내 데이터는 어디에 — 무엇이 어디에 있는지, 개발자에게 보내는 것을 끄는 스위치 (LeeoKit)
-                    NavigationLink { LeeoDataPromiseView<JuniorDevMistakesSpec>() } label: {
-                        Label(LeeoDataPromiseText.entry, systemImage: "lock.shield")
-                            .font(.system(.subheadline, design: .rounded))
-                    }
+                    // 피드백 보내기 · 보낸 의견과 답장 · 리뷰 남기기 · Siri와 단축어 · 함께 쓰는 앱 ·
+                    // 내 데이터는 어디에 · 개인정보 · 지원 링크 · 백업 및 복원 · 버전 (LeeoKit)
+                    LeeoSupportSection<JuniorDevMistakesSpec>()
                 } header: {
                     Text("정보")
                 }

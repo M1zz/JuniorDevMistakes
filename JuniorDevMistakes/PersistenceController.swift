@@ -1,5 +1,8 @@
 import CoreData
+import OSLog
 import SwiftUI
+
+private let log = Logger(subsystem: "com.leeo.JuniorDevMistakes", category: "store")
 
 class PersistenceController {
     static let shared = PersistenceController()
@@ -28,7 +31,7 @@ class PersistenceController {
         if let loadError {
             // 예전에는 여기서 죽었다 — 그러면 켤 때마다 죽고 기기에 있는 기록도 못 본다.
             // 디스크의 기록은 그대로 두고 이번 실행만 메모리에서 열고, 사용자에게 알린다.
-            print("⚠️ 저장소를 열지 못해 이번 실행은 메모리에서 엽니다: \(loadError)")
+            log.error("저장소를 열지 못해 이번 실행은 메모리에서 엽니다: \(String(describing: loadError), privacy: .public)")
             container.persistentStoreDescriptions = [NSPersistentStoreDescription(url: URL(fileURLWithPath: "/dev/null"))]
             container.loadPersistentStores { _, error in
                 // 메모리 저장소마저 안 되는 건 모델 자체가 잘못된 것 — 개발 중에 바로 드러난다
@@ -44,7 +47,12 @@ class PersistenceController {
     func save() {
         let context = container.viewContext
         guard context.hasChanges else { return }
-        try? context.save()
+        do {
+            try context.save()
+        } catch {
+            // 화면에는 이미 바뀐 값이 보인다. 다음 저장 때 다시 시도되도록 되돌리지 않고 남긴다.
+            log.error("저장하지 못함: \(String(describing: error), privacy: .public)")
+        }
     }
 }
 

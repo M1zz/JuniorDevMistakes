@@ -4,6 +4,7 @@ import LeeoKit
 struct RetroJournalView: View {
     @EnvironmentObject var manager: ChecklistManager
     @State private var filterCategory: Int? = nil
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     private var filteredEntries: [RetroEntry] {
         let sorted = manager.retroEntries.sorted { $0.date > $1.date }
@@ -28,6 +29,11 @@ struct RetroJournalView: View {
 
                         // Entries
                         List {
+                            // 고른 카테고리에 적은 회고가 없을 때 빈 칸 대신
+                            if filteredEntries.isEmpty {
+                                ContentUnavailableView("회고 기록이 없습니다", systemImage: "book.closed")
+                                    .listRowSeparator(.hidden)
+                            }
                             ForEach(filteredEntries) { entry in
                                 if let mistake = mistakeForEntry(entry) {
                                     RetroEntryCard(entry: entry, mistake: mistake)
@@ -82,7 +88,7 @@ struct RetroJournalView: View {
         ScrollView(.horizontal, showsIndicators: false) {
             HStack(spacing: 8) {
                 FilterChip(title: String(localized: "전체"), isSelected: filterCategory == nil) {
-                    withAnimation(.easeInOut(duration: 0.2)) {
+                    withAnimation(reduceMotion ? nil : .easeInOut(duration: 0.2)) {
                         filterCategory = nil
                     }
                 }
@@ -92,7 +98,7 @@ struct RetroJournalView: View {
                         title: category.title,
                         isSelected: filterCategory == category.id
                     ) {
-                        withAnimation(.easeInOut(duration: 0.2)) {
+                        withAnimation(reduceMotion ? nil : .easeInOut(duration: 0.2)) {
                             filterCategory = filterCategory == category.id ? nil : category.id
                         }
                     }
@@ -214,6 +220,7 @@ struct RetroEntryCard: View {
                     .fixedSize(horizontal: false, vertical: true)
                     .lineSpacing(3)
                     .padding(.top, 2)
+                    .textSelection(.enabled)
             }
         }
         .padding(.vertical, 6)

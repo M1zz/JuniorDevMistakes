@@ -8,6 +8,7 @@ struct MistakeDetailView: View {
     @State private var showRetroSheet = false
     @State private var selectedQuestionIndex = 0
     @State private var entryToDelete: RetroEntry?
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     init(item: MistakeItem) {
         _item = State(initialValue: item)
@@ -48,7 +49,7 @@ struct MistakeDetailView: View {
             }
         }
         .onChange(of: item.id) { _, _ in
-            withAnimation { proxy.scrollTo("top", anchor: .top) }
+            withAnimation(reduceMotion ? nil : .default) { proxy.scrollTo("top", anchor: .top) }
         }
         }
         .background(Color(.systemGroupedBackground))
@@ -70,7 +71,7 @@ struct MistakeDetailView: View {
             ToolbarItem(placement: .topBarTrailing) {
                 HStack(spacing: 16) {
                     Button {
-                        withAnimation(.spring(response: 0.3, dampingFraction: 0.6)) {
+                        withAnimation(reduceMotion ? nil : .spring(response: 0.3, dampingFraction: 0.6)) {
                             manager.toggleBookmark(item.id)
                         }
                     } label: {
@@ -89,6 +90,8 @@ struct MistakeDetailView: View {
                 item: item,
                 questionIndex: selectedQuestionIndex
             )
+            // 쓰던 글이 없으면 끌어내려 닫을 수 있다는 표시
+            .presentationDragIndicator(.visible)
         }
     }
 
@@ -133,6 +136,7 @@ struct MistakeDetailView: View {
                     .accessibilityAddTraits(.isHeader)
                     .fixedSize(horizontal: false, vertical: true)
                     .lineSpacing(2)
+                    .textSelection(.enabled)
             }
             .padding(20)
         }
@@ -260,6 +264,7 @@ struct MistakeDetailView: View {
                         .foregroundStyle(.primary)
                         .fixedSize(horizontal: false, vertical: true)
                         .lineSpacing(3)
+                        .textSelection(.enabled)
                 }
                 .padding(14)
                 .background(
@@ -281,7 +286,7 @@ extension MistakeDetailView {
         let checked = manager.isChecked(item.id)
         return HStack(spacing: 10) {
             Button {
-                withAnimation(.spring(response: 0.3, dampingFraction: 0.6)) {
+                withAnimation(reduceMotion ? nil : .spring(response: 0.3, dampingFraction: 0.6)) {
                     manager.toggle(item.id)
                 }
             } label: {
@@ -300,10 +305,14 @@ extension MistakeDetailView {
             }
             .buttonStyle(.plain)
             .accessibilityAddTraits(checked ? .isSelected : [])
+            // 누르면 글자가 바뀐다. 음성 제어로 방금 부른 이름을 다시 불러도 되돌릴 수 있게 두 이름을 다 받는다.
+            .accessibilityInputLabels([Text("이 실수 경험했어요"), Text("경험 완료")])
 
             if let next = nextItem {
                 Button {
-                    withAnimation(.easeInOut(duration: 0.25)) { item = next }
+                    withAnimation(reduceMotion ? nil : .easeInOut(duration: 0.25)) { item = next }
+                    // 단추에 머문 VoiceOver 에게 화면이 다음 실수로 바뀐 것을 알린다
+                    AccessibilityNotification.Announcement("\(next.numberString) \(next.mistake)").post()
                 } label: {
                     Label {
                         Text("다음 실수")
@@ -362,6 +371,8 @@ struct ContentSection: View {
                 .fixedSize(horizontal: false, vertical: true)
                 .lineSpacing(4)
                 .padding(.leading, 40)
+                // 읽을거리라 한 문장을 골라 메모 · 코드 리뷰에 옮길 수 있게
+                .textSelection(.enabled)
         }
         .padding(20)
         .frame(maxWidth: .infinity, alignment: .leading)

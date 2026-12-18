@@ -3,6 +3,7 @@ import SwiftUI
 struct OnboardingView: View {
     let onFinish: () -> Void
     @State private var currentPage = 0
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     private struct Page {
         let icon: String
@@ -69,7 +70,7 @@ struct OnboardingView: View {
                     }
                 }
                 .tabViewStyle(.page(indexDisplayMode: .never))
-                .animation(.easeInOut, value: currentPage)
+                .animation(reduceMotion ? nil : .easeInOut, value: currentPage)
 
                 // 하단 컨트롤
                 VStack(spacing: 28) {
@@ -79,7 +80,7 @@ struct OnboardingView: View {
                             Capsule()
                                 .fill(.white.opacity(index == currentPage ? 1 : 0.3))
                                 .frame(width: index == currentPage ? 24 : 8, height: 8)
-                                .animation(.spring(response: 0.3, dampingFraction: 0.7), value: currentPage)
+                                .animation(reduceMotion ? nil : .spring(response: 0.3, dampingFraction: 0.7), value: currentPage)
                         }
                     }
                     .accessibilityHidden(true)
@@ -89,7 +90,7 @@ struct OnboardingView: View {
                         if isLastPage {
                             onFinish()
                         } else {
-                            withAnimation(.spring(response: 0.35, dampingFraction: 0.8)) {
+                            withAnimation(reduceMotion ? nil : .spring(response: 0.35, dampingFraction: 0.8)) {
                                 currentPage += 1
                             }
                         }

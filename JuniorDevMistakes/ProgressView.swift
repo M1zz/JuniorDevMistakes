@@ -4,6 +4,8 @@ import LeeoKit
 struct OverallProgressView: View {
     @EnvironmentObject var manager: ChecklistManager
     @EnvironmentObject var storeManager: StoreKitManager
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
+    @Environment(\.accessibilityDifferentiateWithoutColor) private var differentiateWithoutColor
 
     var body: some View {
         NavigationStack {
@@ -57,13 +59,15 @@ struct OverallProgressView: View {
                     )
                     .frame(width: 170, height: 170)
                     .rotationEffect(.degrees(-90))
-                    .animation(.spring(response: 1.0, dampingFraction: 0.7), value: manager.progress)
+                    .animation(reduceMotion ? nil : .spring(response: 1.0, dampingFraction: 0.7), value: manager.progress)
 
                 // Center content
                 VStack(spacing: 4) {
                     Text("\(manager.totalChecked)")
                         .font(.system(size: 52, weight: .bold, design: .rounded))
                         .foregroundStyle(AppTheme.primary)
+                        .contentTransition(.numericText(value: Double(manager.totalChecked)))
+                        .animation(reduceMotion ? nil : .default, value: manager.totalChecked)
                     // 숫자 분수는 아랍어 문장 방향에서도 "/ 100" 그대로 (왼쪽→오른쪽 고립)
                     Text(verbatim: "\u{2066}/ 100\u{2069}")
                         .font(.system(.callout, design: .rounded, weight: .medium))
@@ -151,7 +155,15 @@ struct OverallProgressView: View {
                             RoundedRectangle(cornerRadius: 4)
                                 .strokeBorder(color.opacity(checked ? 0 : 0.15), lineWidth: 1)
                         )
-                        .animation(.spring(response: 0.4), value: checked)
+                        // 찬 칸과 빈 칸이 색의 진하기로만 갈리므로, 색 없이 구별을 켜면 찬 칸에 체크를 얹는다
+                        .overlay {
+                            if checked && differentiateWithoutColor {
+                                Image(systemName: "checkmark")
+                                    .font(.system(size: 8, weight: .heavy))
+                                    .foregroundStyle(.white)
+                            }
+                        }
+                        .animation(reduceMotion ? nil : .spring(response: 0.4), value: checked)
                 }
             }
             .accessibilityHidden(true)  // 칸 100개 대신 맨 위 고리의 "N / 100" 을 읽는다
@@ -170,6 +182,7 @@ struct StatCard: View {
     let color: Color
     let value: String
     let label: String
+    @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     var body: some View {
         VStack(spacing: 10) {
@@ -185,6 +198,8 @@ struct StatCard: View {
             Text(value)
                 .font(.system(.title, design: .rounded, weight: .bold))
                 .foregroundStyle(.primary)
+                .contentTransition(.numericText())
+                .animation(reduceMotion ? nil : .default, value: value)
             Text(label)
                 .font(.system(.caption, design: .rounded, weight: .medium))
                 .foregroundStyle(.secondary)
