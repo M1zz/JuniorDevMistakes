@@ -353,6 +353,11 @@ struct SettingsView: View {
                     // 함께 쓰는 앱 - 같은 사람이 만든 다른 앱 (LeeoKit)
                     LeeoFamilySettingsRow<JuniorDevMistakesSpec>()
                     LeeoShareAppLink<JuniorDevMistakesSpec>()
+                    // 내 데이터는 어디에 — 무엇이 어디에 있는지, 개발자에게 보내는 것을 끄는 스위치 (LeeoKit)
+                    NavigationLink { LeeoDataPromiseView<JuniorDevMistakesSpec>() } label: {
+                        Label(LeeoDataPromiseText.entry, systemImage: "lock.shield")
+                            .font(.system(.subheadline, design: .rounded))
+                    }
                 } header: {
                     Text("정보")
                 }
