@@ -121,7 +121,7 @@ struct MistakeDetailView: View {
                 HStack {
                     Text(item.numberString)
                         .font(.system(.subheadline, design: .monospaced, weight: .bold))
-                        .foregroundStyle(.white.opacity(0.6))
+                        .foregroundStyle(.white)
                         .padding(.horizontal, 10)
                         .padding(.vertical, 4)
                         .background(.white.opacity(0.1))
@@ -233,7 +233,7 @@ struct MistakeDetailView: View {
                             .padding(.vertical, 3)
                             .background(
                                 LinearGradient(
-                                    colors: [AppTheme.retroAmber, AppTheme.accent],
+                                    colors: [AppTheme.retroAmberDeep, AppTheme.accentDeep],
                                     startPoint: .leading,
                                     endPoint: .trailing
                                 )
@@ -244,14 +244,14 @@ struct MistakeDetailView: View {
 
                         Text(entry.date, style: .date)
                             .font(.system(.caption2, design: .rounded))
-                            .foregroundStyle(.tertiary)
+                            .foregroundStyle(Color.subText)
 
                         Button {
                             entryToDelete = entry
                         } label: {
                             Image(systemName: "trash")
                                 .font(.system(size: 15))
-                                .foregroundStyle(.red.opacity(0.6))
+                                .foregroundStyle(AppTheme.accentText)
                                 .frame(width: 44, height: 44)
                                 .contentShape(Rectangle())
                         }
@@ -297,7 +297,7 @@ extension MistakeDetailView {
                 }
                 .font(.system(.body, design: .rounded, weight: .semibold))
                 .frame(maxWidth: .infinity, minHeight: 50)
-                .foregroundStyle(checked ? AppTheme.actionGreen : .white)
+                .foregroundStyle(checked ? AppTheme.actionGreen.readable : .white)
                 .background(
                     RoundedRectangle(cornerRadius: 14)
                         .fill(checked ? AppTheme.actionGreen.opacity(0.15) : AppTheme.brandIndigo)
@@ -361,7 +361,7 @@ struct ContentSection: View {
 
                 Text(title)
                     .font(.system(.callout, design: .rounded, weight: .bold))
-                    .foregroundStyle(color)
+                    .foregroundStyle(color.readable)
                     .accessibilityAddTraits(.isHeader)
             }
 
@@ -399,8 +399,8 @@ struct RetroQuestionCard: View {
                         Circle()
                             .fill(
                                 hasAnswer
-                                    ? LinearGradient(colors: [AppTheme.retroAmber, AppTheme.accent], startPoint: .topLeading, endPoint: .bottomTrailing)
-                                    : LinearGradient(colors: [Color(.systemGray4), Color(.systemGray3)], startPoint: .topLeading, endPoint: .bottomTrailing)
+                                    ? LinearGradient(colors: [AppTheme.retroAmberDeep, AppTheme.accentDeep], startPoint: .topLeading, endPoint: .bottomTrailing)
+                                    : LinearGradient(colors: [Color(white: 0.45), Color(white: 0.4)], startPoint: .topLeading, endPoint: .bottomTrailing)
                             )
                     )
 
@@ -453,11 +453,11 @@ struct RetroAnswerSheet: View {
                 VStack(alignment: .leading, spacing: 8) {
                     Text(item.numberString)
                         .font(.system(.caption2, design: .monospaced, weight: .bold))
-                        .foregroundStyle(AppTheme.primary.opacity(0.5))
+                        .foregroundStyle(Color.subText)
 
                     Text(item.mistake)
                         .font(.system(.subheadline, design: .rounded, weight: .medium))
-                        .foregroundStyle(.secondary)
+                        .foregroundStyle(Color.subText)
                         .lineSpacing(2)
                 }
                 .padding(16)
@@ -495,7 +495,7 @@ struct RetroAnswerSheet: View {
                             if answer.isEmpty {
                                 Text("여기에 답변을 작성하세요...")
                                     .font(.system(.subheadline, design: .rounded))
-                                    .foregroundStyle(.tertiary)
+                                    .foregroundStyle(Color.subText)
                                     .padding(.leading, 14)
                                     .padding(.top, 18)
                             }

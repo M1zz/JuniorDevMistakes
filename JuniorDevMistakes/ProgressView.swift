@@ -71,7 +71,7 @@ struct OverallProgressView: View {
                     // 숫자 분수는 아랍어 문장 방향에서도 "/ 100" 그대로 (왼쪽→오른쪽 고립)
                     Text(verbatim: "\u{2066}/ 100\u{2069}")
                         .font(.system(.callout, design: .rounded, weight: .medium))
-                        .foregroundStyle(.secondary)
+                        .foregroundStyle(Color.subText)
                 }
             }
             // 큰 숫자는 고리 안 장식이라 고정 크기. VoiceOver 는 "N / 100" 으로 읽는다
@@ -82,7 +82,7 @@ struct OverallProgressView: View {
 
             Text(progressMessage)
                 .font(.system(.subheadline, design: .rounded, weight: .medium))
-                .foregroundStyle(.secondary)
+                .foregroundStyle(Color.subText)
                 .multilineTextAlignment(.center)
                 .lineSpacing(3)
         }
@@ -202,7 +202,7 @@ struct StatCard: View {
                 .animation(reduceMotion ? nil : .default, value: value)
             Text(label)
                 .font(.system(.caption, design: .rounded, weight: .medium))
-                .foregroundStyle(.secondary)
+                .foregroundStyle(Color.subText)
         }
         .frame(maxWidth: .infinity)
         .padding(.vertical, 18)

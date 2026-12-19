@@ -76,7 +76,7 @@ struct RetroJournalView: View {
                     .foregroundStyle(.primary)
                 Text("각 실수 항목의 회고 질문에\n답변을 작성해보세요")
                     .font(.system(.subheadline, design: .rounded))
-                    .foregroundStyle(.secondary)
+                    .foregroundStyle(Color.subText)
                     .multilineTextAlignment(.center)
                     .lineSpacing(2)
             }
@@ -195,13 +195,13 @@ struct RetroEntryCard: View {
 
                     Text(entry.date, style: .date)
                         .font(.system(.caption2, design: .rounded))
-                        .foregroundStyle(.tertiary)
+                        .foregroundStyle(Color.subText)
                 }
 
                 // Mistake title
                 Text(mistake.mistake)
                     .font(.system(.caption, design: .rounded, weight: .medium))
-                    .foregroundStyle(.secondary)
+                    .foregroundStyle(Color.subText)
                     .lineLimit(2)
 
                 // Question

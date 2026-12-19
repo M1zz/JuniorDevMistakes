@@ -128,7 +128,7 @@ struct PaywallView: View {
         VStack(alignment: .leading, spacing: 0) {
             Text("PRO 플랜 포함 내용")
                 .font(.system(.footnote, design: .rounded, weight: .semibold))
-                .foregroundStyle(.secondary)
+                .foregroundStyle(Color.subText)
                 .padding(.horizontal, 20)
                 .padding(.top, 28)
                 .padding(.bottom, 12)
@@ -169,7 +169,7 @@ struct PaywallView: View {
         VStack(spacing: 12) {
             Text("플랜 선택")
                 .font(.system(.footnote, design: .rounded, weight: .semibold))
-                .foregroundStyle(.secondary)
+                .foregroundStyle(Color.subText)
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(.horizontal, 20)
                 .padding(.top, 24)
@@ -180,7 +180,7 @@ struct PaywallView: View {
                     VStack(spacing: 12) {
                         Text("상품 정보를 불러오지 못했습니다.\n네트워크 연결을 확인해 주세요.")
                             .font(.system(.footnote, design: .rounded))
-                            .foregroundStyle(.secondary)
+                            .foregroundStyle(Color.subText)
                             .multilineTextAlignment(.center)
                             .lineSpacing(3)
                         Button {
@@ -198,7 +198,7 @@ struct PaywallView: View {
                         ProgressView()
                         Text("상품 정보를 불러오는 중...")
                             .font(.system(.footnote, design: .rounded))
-                            .foregroundStyle(.secondary)
+                            .foregroundStyle(Color.subText)
                     }
                     .frame(maxWidth: .infinity)
                     .padding(.vertical, 32)
@@ -249,7 +249,7 @@ struct PaywallView: View {
             if let terms = selectedTermsLine {
                 Text(terms)
                     .font(.system(.caption, design: .rounded, weight: .medium))
-                    .foregroundStyle(.secondary)
+                    .foregroundStyle(Color.subText)
                     .multilineTextAlignment(.center)
                     .padding(.horizontal, 24)
                     .padding(.top, 2)
@@ -378,7 +378,7 @@ struct ProductOptionCard: View {
                         .foregroundStyle(isSelected ? AppTheme.primary : .primary)
                     Text(periodLabel)
                         .font(.system(.caption2, design: .rounded))
-                        .foregroundStyle(.secondary)
+                        .foregroundStyle(Color.subText)
                 }
             }
             .padding(16)

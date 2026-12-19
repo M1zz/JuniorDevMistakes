@@ -186,7 +186,7 @@ struct CategoryListView: View {
             VStack(alignment: .leading, spacing: 4) {
                 Text(item.mistake)
                     .font(.system(.body, design: .rounded))
-                    .foregroundStyle(.secondary)
+                    .foregroundStyle(Color.subText)
                     .multilineTextAlignment(.leading)
                 Text("구독하여 잠금 해제")
                     .font(.system(.body, design: .rounded))
@@ -223,7 +223,7 @@ struct CategoryListView: View {
                     .foregroundStyle(.white)
                 Text("\(manager.totalChecked) / 100 경험 완료")
                     .font(.system(.subheadline, design: .rounded, weight: .medium))
-                    .foregroundStyle(.white.opacity(0.8))
+                    .foregroundStyle(.white)
             }
             .frame(maxWidth: .infinity, alignment: .leading)
             .padding(20)
@@ -242,10 +242,24 @@ struct CategoryCard: View {
     @EnvironmentObject var manager: ChecklistManager
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
+    @Environment(\.dynamicTypeSize) private var typeSize
+
     private var checked: Int { manager.checkedCount(for: category) }
     private var total: Int { category.items.count }
     private var progress: Double { Double(checked) / Double(total) }
     private var color: Color { AppTheme.categoryColors[category.id % AppTheme.categoryColors.count] }
+
+    private var countBadge: some View {
+        Text("\(checked)/\(total)")
+            .font(.system(.footnote, design: .rounded, weight: .semibold))
+            .contentTransition(.numericText(value: Double(checked)))
+            .animation(reduceMotion ? nil : .default, value: checked)
+            .foregroundStyle(color.readable)
+            .padding(.horizontal, 8)
+            .padding(.vertical, 4)
+            .background(color.opacity(0.1))
+            .clipShape(Capsule())
+    }
 
     var body: some View {
         HStack(spacing: 14) {
@@ -284,10 +298,10 @@ struct CategoryCard: View {
                 HStack(spacing: 6) {
                     Text("\(category.id + 1).")
                         .font(.system(.caption, design: .rounded, weight: .semibold))
-                        .foregroundStyle(color.opacity(0.7))
+                        .foregroundStyle(color.readable)
                     Text(category.title)
                         .font(.system(.callout, design: .rounded, weight: .bold))
-                        .foregroundStyle(isLocked ? .secondary : .primary)
+                        .foregroundStyle(isLocked ? Color.subText : .primary)
                 }
 
                 if !isLocked {
@@ -309,24 +323,21 @@ struct CategoryCard: View {
                         }
                     }
                     .frame(height: 6)
-                    .accessibilityHidden(true)  // 오른쪽 "3/10" 이 같은 내용을 읽어 준다
+                    .accessibilityHidden(true)  // 남은 자리의 "3/10" 이 같은 내용을 읽어 준다
+
+                    // 큰 글씨에서는 제목이 줄 폭을 다 쓰도록 개수를 아래로 내린다
+                    if typeSize.isAccessibilitySize { countBadge }
                 }
             }
+            // 잠긴 칸에는 폭을 채우는 진행 막대가 없어 글자 길이만큼 줄어든다
+            .frame(maxWidth: .infinity, alignment: .leading)
 
             if isLocked {
                 Image(systemName: "chevron.forward")
                     .font(.system(size: 12, weight: .semibold))
                     .foregroundStyle(.quaternary)
             } else {
-                Text("\(checked)/\(total)")
-                    .font(.system(.footnote, design: .rounded, weight: .semibold))
-                    .contentTransition(.numericText(value: Double(checked)))
-                    .animation(reduceMotion ? nil : .default, value: checked)
-                    .foregroundStyle(color)
-                    .padding(.horizontal, 8)
-                    .padding(.vertical, 4)
-                    .background(color.opacity(0.1))
-                    .clipShape(Capsule())
+                if !typeSize.isAccessibilitySize { countBadge }
 
                 Image(systemName: "chevron.forward")
                     .font(.system(size: 12, weight: .semibold))

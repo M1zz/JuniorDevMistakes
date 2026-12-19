@@ -20,7 +20,7 @@ struct MistakeListView: View {
 
                     Text(category.intro)
                         .font(.system(.subheadline, design: .rounded))
-                        .foregroundStyle(.secondary)
+                        .foregroundStyle(Color.subText)
                         .lineSpacing(3)
                         .padding(.vertical, 4)
                 }
@@ -38,6 +38,7 @@ struct MistakeListView: View {
                 HStack {
                     Text("\(category.items.count)개 항목")
                         .font(.system(.caption, design: .rounded, weight: .medium))
+                        .foregroundStyle(Color.subText)
                     Spacer()
                     HStack(spacing: 4) {
                         Image(systemName: "checkmark.circle.fill")
@@ -46,7 +47,7 @@ struct MistakeListView: View {
                             .accessibilityHidden(true)
                         Text("\(manager.checkedCount(for: category))개 완료")
                             .font(.system(.caption, design: .rounded, weight: .medium))
-                            .foregroundStyle(AppTheme.actionGreen)
+                            .foregroundStyle(AppTheme.actionGreen.readable)
                     }
                 }
             }
@@ -60,7 +61,6 @@ struct MistakeRow: View {
     let item: MistakeItem
     @EnvironmentObject var manager: ChecklistManager
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
-    @Environment(\.colorSchemeContrast) private var contrast
 
     private var isChecked: Bool { manager.isChecked(item.id) }
 
@@ -96,12 +96,11 @@ struct MistakeRow: View {
             VStack(alignment: .leading, spacing: 5) {
                 Text(item.numberString)
                     .font(.system(.caption2, design: .monospaced, weight: .bold))
-                    // 흐린 번호는 대비 높이기에서 진하게
-                    .foregroundStyle(AppTheme.primary.opacity(contrast == .increased ? 1 : 0.5))
+                    .foregroundStyle(Color.subText)
 
                 Text(item.mistake)
                     .font(.system(.subheadline, design: .rounded, weight: .medium))
-                    .foregroundStyle(isChecked ? .secondary : .primary)
+                    .foregroundStyle(isChecked ? Color.subText : .primary)
                     .strikethrough(isChecked, color: .secondary.opacity(0.5))
 
                 // Status badges

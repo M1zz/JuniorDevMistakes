@@ -26,6 +26,8 @@ enum AppTheme {
     // 같은 색조를 진하게 눌러 4.5:1 을 넘긴다(어두운 화면은 원래 색이 이미 7:1 이상).
     /// 산호색 면 위에 흰 글자를 얹을 때 — 화면 모드와 상관없이 흰 글자 5.4:1
     static let accentDeep = Color(red: 0.75, green: 0.23, blue: 0.23)
+    /// 흰 글자를 얹는 호박색 면 (흰 글자 5.6:1)
+    static let retroAmberDeep = Color(red: 0.56, green: 0.37, blue: 0.0)
     /// 산호색 글자 (밝은 화면 흰 바탕 5.4:1)
     static let accentText = Color(uiColor: UIColor { traits in
         traits.userInterfaceStyle == .dark
@@ -70,6 +72,40 @@ enum AppTheme {
     static func cardShadow(_ color: Color = .black) -> some View {
         EmptyView()
     }
+}
+
+extension Color {
+    /// 글자로 쓸 때의 색: 같은 색조를 밝은 화면에서는 진하게, 어두운 화면에서는 밝게 옮겨 바탕과 4.5:1 을 넘긴다.
+    /// 면 · 그림에는 원래 색을 그대로 쓴다.
+    var readable: Color {
+        let base = UIColor(self)
+        return Color(uiColor: UIColor { traits in
+            let dark = traits.userInterfaceStyle == .dark
+            var r: CGFloat = 0, g: CGFloat = 0, b: CGFloat = 0, a: CGFloat = 0
+            base.resolvedColor(with: traits).getRed(&r, green: &g, blue: &b, alpha: &a)
+            func luminance(_ c: [CGFloat]) -> CGFloat {
+                let l = c.map { $0 <= 0.04045 ? $0 / 12.92 : pow(($0 + 0.055) / 1.055, 2.4) }
+                return 0.2126 * l[0] + 0.7152 * l[1] + 0.0722 * l[2]
+            }
+            // 옅은 색을 깐 칸(알약 · 회색 바탕) 위에서도 넘도록 조금 넉넉히 잡는다.
+            let target: CGFloat = dark ? 0.31 : 0.125
+            let end: CGFloat = dark ? 1 : 0
+            var c = [r, g, b]
+            for _ in 0..<40 {
+                let l = luminance(c)
+                if dark ? l >= target : l <= target { break }
+                c = c.map { $0 + (end - $0) * 0.05 }
+            }
+            return UIColor(red: c[0], green: c[1], blue: c[2], alpha: 1)
+        })
+    }
+
+    /// 덧붙이는 글자의 회색. 시스템 `.secondary` 는 흰 바탕과 3.4:1 이라 작은 글자에 모자란다.
+    static let subText = Color(uiColor: UIColor { traits in
+        traits.userInterfaceStyle == .dark
+            ? UIColor(red: 0.72, green: 0.72, blue: 0.75, alpha: 1)
+            : UIColor(red: 0.35, green: 0.35, blue: 0.38, alpha: 1)
+    })
 }
 
 struct ContentView: View {
@@ -197,7 +233,7 @@ struct BookmarkListView: View {
                                 .foregroundStyle(.primary)
                             Text("상세 화면에서 북마크 버튼을 눌러\n나중에 볼 항목을 저장하세요")
                                 .font(.system(.subheadline, design: .rounded))
-                                .foregroundStyle(.secondary)
+                                .foregroundStyle(Color.subText)
                                 .multilineTextAlignment(.center)
                                 .lineSpacing(2)
                         }
@@ -247,7 +283,7 @@ struct SettingsView: View {
                                     .font(.system(.body, design: .rounded, weight: .bold))
                                 Text("100개 실수 전체 이용 가능")
                                     .font(.system(.body, design: .rounded))
-                                    .foregroundStyle(.secondary)
+                                    .foregroundStyle(Color.subText)
                             }
                         }
                         .padding(.vertical, 4)
@@ -271,7 +307,7 @@ struct SettingsView: View {
                                         .foregroundStyle(.primary)
                                     Text("나머지 70개 실수를 잠금 해제하세요")
                                         .font(.system(.body, design: .rounded))
-                                        .foregroundStyle(.secondary)
+                                        .foregroundStyle(Color.subText)
                                 }
                                 Spacer()
                                 Image(systemName: "chevron.forward")
