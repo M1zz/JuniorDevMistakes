@@ -312,6 +312,11 @@ struct SettingsView: View {
                     Text(LeeoTipText.planSection)
                 }
 
+                // 평일 아침 실수 하나 — 무료 (→ ComebackReminder.swift)
+                Section {
+                    ComebackReminderRows(title: "평일 아침 실수 알림")
+                }
+
                 // 데이터 섹션 (백업 및 복원은 아래 지원 칸이 단다)
                 Section {
                     Button(role: .destructive) {

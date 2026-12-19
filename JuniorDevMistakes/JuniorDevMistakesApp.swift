@@ -1,5 +1,6 @@
 import SwiftUI
 import AppIntents
+import UserNotifications
 import LeeoKit
 
 @main
@@ -18,6 +19,9 @@ struct JuniorDevMistakesApp: App {
         _checklistManager = StateObject(wrappedValue: manager)
         // Siri 가 남긴 체크 · 회고가 화면과 같은 매니저를 거쳐 바로 보이게 한다 (→ MistakeIntents.swift)
         AppDependencyManager.shared.add(dependency: manager)
+        // 평일 아침 실수 하나 알림이 읽은 것을 건너뛰고, 누르면 그 실수를 연다 (→ ComebackReminder.swift).
+        ComebackReminder.checklist = manager
+        UNUserNotificationCenter.current().delegate = ComebackReminderDelegate.shared
     }
 
     var body: some Scene {
@@ -56,6 +60,8 @@ struct JuniorDevMistakesApp: App {
                 // 앱을 열 때와 뒤로 보낼 때 회고를 Spotlight 에 다시 싣는다 (MistakeIntents).
                 .onChange(of: scenePhase) { _, phase in
                     if phase != .inactive { Task { await RetroLibrary.reindex() } }
+                    // 평일 아침 알림을 아직 안 읽은 실수로 다시 채운다.
+                    if phase == .background { ComebackReminder.refresh() }
                 }
                 // 아랍어는 숫자를 0-9, 날짜를 양력으로 맞춘다 (기기 설정에 따라 ١٢٣ · 히즈라력이 섞이지 않게).
                 .environment(\.locale, AppLocale.display)

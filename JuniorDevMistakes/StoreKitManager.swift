@@ -235,7 +235,7 @@ enum JuniorDevMistakesTipMoments {
 // 내보내면 `.shipped("버전")`. id 는 한 번 정하면 바꾸지 않는다. 문구는 사용자 말로, 앱의 모든 언어로 채운다.
 extension JuniorDevMistakesSpec {
     static var roadmap: [LeeoRoadmapItem] {[
-        .init(id: "notify.daily", status: .planned,
+        .init(id: "notify.daily", status: .building,
               title: String(localized: "오늘의 실수 알림", comment: "Roadmap item: notify.daily"),
               detail: String(localized: "하루에 하나씩, 정한 시간에 실수를 알려 줘요.", comment: "Roadmap item detail: notify.daily")),
         .init(id: "widget.home", status: .planned,
