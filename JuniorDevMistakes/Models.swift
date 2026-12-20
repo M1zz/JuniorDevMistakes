@@ -42,7 +42,9 @@ enum DailyMistake {
 
     static func item(on date: Date, calendar: Calendar = .current) -> MistakeItem {
         let open = allCategories.prefix(freeCategoryCount).flatMap(\.items)
-        let day = calendar.ordinality(of: .day, in: .era, for: date) ?? 0
+        // era 로 세면 옛 시간대 차이 때문에 자정 직후가 어제로 나온다 — 2001년 첫날부터 센다.
+        let day = calendar.dateComponents([.day], from: calendar.startOfDay(for: Date(timeIntervalSinceReferenceDate: 0)),
+                                          to: calendar.startOfDay(for: date)).day ?? 0
         return open[day % open.count]
     }
 
