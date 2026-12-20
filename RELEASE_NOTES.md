@@ -1,5 +1,182 @@
 # 실수 100 릴리즈 노트
 
+## 2026.52.1
+
+### 앱스토어 (한국어)
+
+오늘의 실수 하나를 위젯으로 볼 수 있어요
+정한 시각에 아직 안 읽은 실수를 알려 드려요
+설정에서 친구에게 앱을 소개할 수 있어요
+더 안정적이고 매끄럽게 다듬었어요
+
+### App Store (en)
+
+See one mistake a day in a widget
+Get a reminder with a mistake you have not read yet
+Tell a friend about the app from Settings
+Smoother and more reliable overall
+
+### App Store (en-GB)
+
+See one mistake a day in a widget
+Get a reminder with a mistake you have not read yet
+Tell a friend about the app from Settings
+Smoother and more reliable overall
+
+### App Store (zh-Hans)
+
+在小组件里每天看一个常见错误
+在设定的时间提醒你还没读过的内容
+可以在设置里把应用推荐给朋友
+整体更稳定、更流畅
+
+### App Store (zh-Hant)
+
+在小工具裡每天看一個常見錯誤
+在設定的時間提醒你還沒讀過的內容
+可以在設定裡把 App 推薦給朋友
+整體更穩定、更流暢
+
+### App Store (ja)
+
+今日の失敗をひとつウィジェットで見られます
+決めた時刻にまだ読んでいない失敗をお知らせ
+設定から友だちにアプリを紹介できます
+全体の安定性と動きを改善しました
+
+### App Store (ru)
+
+Одна ошибка в день в виджете
+Напоминание об ошибке, которую вы ещё не прочли
+Расскажите другу о приложении в настройках
+Приложение стало стабильнее и плавнее
+
+### App Store (es)
+
+Un error al día en el widget
+Un aviso con un error que aún no has leído
+Recomienda la app a un amigo desde Ajustes
+Más estable y fluida en general
+
+### App Store (de)
+
+Jeden Tag ein Fehler im Widget
+Erinnerung mit einem noch ungelesenen Fehler
+Empfiehl die App in den Einstellungen weiter
+Insgesamt stabiler und flüssiger
+
+### App Store (fr)
+
+Une erreur par jour dans le widget
+Un rappel avec une erreur pas encore lue
+Recommandez l'app à un ami depuis les réglages
+Plus stable et plus fluide
+
+### App Store (it)
+
+Un errore al giorno nel widget
+Un promemoria con un errore non ancora letto
+Consiglia l'app a un amico dalle impostazioni
+Più stabile e fluida in generale
+
+### App Store (pt-BR)
+
+Um erro por dia no widget
+Um lembrete com um erro que você ainda não leu
+Indique o app a um amigo nos Ajustes
+Mais estável e fluido no geral
+
+### App Store (th)
+
+ดูข้อผิดพลาดวันละหนึ่งเรื่องในวิดเจ็ต
+เตือนเรื่องที่ยังไม่ได้อ่านตามเวลาที่ตั้ง
+แนะนำแอปให้เพื่อนได้จากการตั้งค่า
+ทำงานเสถียรและลื่นไหลขึ้น
+
+### App Store (vi)
+
+Mỗi ngày một lỗi sai trên tiện ích
+Nhắc bạn về lỗi sai chưa đọc vào giờ đã chọn
+Giới thiệu ứng dụng cho bạn bè trong Cài đặt
+Ổn định và mượt mà hơn
+
+### App Store (cs)
+
+Jedna chyba denně ve widgetu
+Připomínka s chybou, kterou jste ještě nečetli
+Doporučte aplikaci příteli v nastavení
+Celkově stabilnější a plynulejší
+
+### App Store (da)
+
+Én fejl om dagen i widgetten
+En påmindelse med en fejl du ikke har læst
+Anbefal appen til en ven i indstillingerne
+Generelt mere stabil og smidig
+
+### App Store (el)
+
+Ένα λάθος τη μέρα στο widget
+Υπενθύμιση με ένα λάθος που δεν έχετε διαβάσει
+Προτείνετε την εφαρμογή σε φίλο από τις ρυθμίσεις
+Πιο σταθερή και ομαλή λειτουργία
+
+### App Store (fi)
+
+Yksi virhe päivässä widgetissä
+Muistutus virheestä, jota et ole vielä lukenut
+Suosittele sovellusta ystävälle asetuksista
+Vakaampi ja sujuvampi kokonaisuus
+
+### App Store (id)
+
+Satu kesalahan per hari di widget
+Pengingat berisi kesalahan yang belum dibaca
+Kenalkan aplikasi ke teman lewat Pengaturan
+Lebih stabil dan lancar
+
+### App Store (nb)
+
+Én feil om dagen i widgeten
+En påminnelse med en feil du ikke har lest
+Tips en venn om appen i innstillingene
+Mer stabil og jevnere i bruk
+
+### App Store (nl)
+
+Elke dag één fout in een widget
+Een herinnering met een fout die je nog niet las
+Raad de app aan bij een vriend via Instellingen
+Stabieler en soepeler in gebruik
+
+### App Store (pl)
+
+Jeden błąd dziennie w widżecie
+Przypomnienie z błędem, którego jeszcze nie znasz
+Poleć aplikację znajomemu w ustawieniach
+Stabilniejsze i płynniejsze działanie
+
+### App Store (sv)
+
+Ett misstag om dagen i widgeten
+En påminnelse med ett misstag du inte läst
+Tipsa en vän om appen i inställningarna
+Stabilare och smidigare överlag
+
+### App Store (tr)
+
+Widget'ta her gün bir hata
+Henüz okumadığınız bir hatayı hatırlatır
+Ayarlardan uygulamayı bir arkadaşınıza önerin
+Daha kararlı ve akıcı çalışma
+
+### App Store (ar)
+
+خطأ واحد كل يوم في الأداة
+تذكير بخطأ لم تقرأه بعد في الوقت الذي تختاره
+أخبر صديقًا عن التطبيق من الإعدادات
+أداء أكثر استقرارًا وسلاسة
+
 ## 2026.50.2
 
 ### 앱스토어 (한국어)
