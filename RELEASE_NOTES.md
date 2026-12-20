@@ -44,35 +44,35 @@ Smoother and more reliable overall
 設定から友だちにアプリを紹介できます
 全体の安定性と動きを改善しました
 
-### App Store (ru)
+### App Store (Russian)
 
 Одна ошибка в день в виджете
 Напоминание об ошибке, которую вы ещё не прочли
 Расскажите другу о приложении в настройках
 Приложение стало стабильнее и плавнее
 
-### App Store (es)
+### App Store (Spanish)
 
 Un error al día en el widget
 Un aviso con un error que aún no has leído
 Recomienda la app a un amigo desde Ajustes
 Más estable y fluida en general
 
-### App Store (de)
+### App Store (German)
 
 Jeden Tag ein Fehler im Widget
 Erinnerung mit einem noch ungelesenen Fehler
 Empfiehl die App in den Einstellungen weiter
 Insgesamt stabiler und flüssiger
 
-### App Store (fr)
+### App Store (French)
 
 Une erreur par jour dans le widget
 Un rappel avec une erreur pas encore lue
 Recommandez l'app à un ami depuis les réglages
 Plus stable et plus fluide
 
-### App Store (it)
+### App Store (Italian)
 
 Un errore al giorno nel widget
 Un promemoria con un errore non ancora letto
@@ -86,91 +86,91 @@ Um lembrete com um erro que você ainda não leu
 Indique o app a um amigo nos Ajustes
 Mais estável e fluido no geral
 
-### App Store (th)
+### App Store (Thai)
 
 ดูข้อผิดพลาดวันละหนึ่งเรื่องในวิดเจ็ต
 เตือนเรื่องที่ยังไม่ได้อ่านตามเวลาที่ตั้ง
 แนะนำแอปให้เพื่อนได้จากการตั้งค่า
 ทำงานเสถียรและลื่นไหลขึ้น
 
-### App Store (vi)
+### App Store (Vietnamese)
 
 Mỗi ngày một lỗi sai trên tiện ích
 Nhắc bạn về lỗi sai chưa đọc vào giờ đã chọn
 Giới thiệu ứng dụng cho bạn bè trong Cài đặt
 Ổn định và mượt mà hơn
 
-### App Store (cs)
+### App Store (Czech)
 
 Jedna chyba denně ve widgetu
 Připomínka s chybou, kterou jste ještě nečetli
 Doporučte aplikaci příteli v nastavení
 Celkově stabilnější a plynulejší
 
-### App Store (da)
+### App Store (Danish)
 
 Én fejl om dagen i widgetten
 En påmindelse med en fejl du ikke har læst
 Anbefal appen til en ven i indstillingerne
 Generelt mere stabil og smidig
 
-### App Store (el)
+### App Store (Greek)
 
 Ένα λάθος τη μέρα στο widget
 Υπενθύμιση με ένα λάθος που δεν έχετε διαβάσει
 Προτείνετε την εφαρμογή σε φίλο από τις ρυθμίσεις
 Πιο σταθερή και ομαλή λειτουργία
 
-### App Store (fi)
+### App Store (Finnish)
 
 Yksi virhe päivässä widgetissä
 Muistutus virheestä, jota et ole vielä lukenut
 Suosittele sovellusta ystävälle asetuksista
 Vakaampi ja sujuvampi kokonaisuus
 
-### App Store (id)
+### App Store (Indonesian)
 
 Satu kesalahan per hari di widget
 Pengingat berisi kesalahan yang belum dibaca
 Kenalkan aplikasi ke teman lewat Pengaturan
 Lebih stabil dan lancar
 
-### App Store (nb)
+### App Store (Norwegian Bokmål)
 
 Én feil om dagen i widgeten
 En påminnelse med en feil du ikke har lest
 Tips en venn om appen i innstillingene
 Mer stabil og jevnere i bruk
 
-### App Store (nl)
+### App Store (Dutch)
 
 Elke dag één fout in een widget
 Een herinnering met een fout die je nog niet las
 Raad de app aan bij een vriend via Instellingen
 Stabieler en soepeler in gebruik
 
-### App Store (pl)
+### App Store (Polish)
 
 Jeden błąd dziennie w widżecie
 Przypomnienie z błędem, którego jeszcze nie znasz
 Poleć aplikację znajomemu w ustawieniach
 Stabilniejsze i płynniejsze działanie
 
-### App Store (sv)
+### App Store (Swedish)
 
 Ett misstag om dagen i widgeten
 En påminnelse med ett misstag du inte läst
 Tipsa en vän om appen i inställningarna
 Stabilare och smidigare överlag
 
-### App Store (tr)
+### App Store (Turkish)
 
 Widget'ta her gün bir hata
 Henüz okumadığınız bir hatayı hatırlatır
 Ayarlardan uygulamayı bir arkadaşınıza önerin
 Daha kararlı ve akıcı çalışma
 
-### App Store (ar)
+### App Store (Arabic)
 
 خطأ واحد كل يوم في الأداة
 تذكير بخطأ لم تقرأه بعد في الوقت الذي تختاره
