@@ -14,7 +14,7 @@ final class StoreKitManager: ObservableObject {
     static let allIds     = [monthlyId, yearlyId, lifetimeId]
 
     /// 첫 N개 카테고리(0-indexed)는 무료
-    static let freeCategoryLimit = 3
+    static let freeCategoryLimit = DailyMistake.freeCategoryCount
 
     // MARK: - Published State
     @Published var products: [Product] = []
@@ -238,9 +238,9 @@ extension JuniorDevMistakesSpec {
         .init(id: "notify.daily", status: .building,
               title: String(localized: "오늘의 실수 알림", comment: "Roadmap item: notify.daily"),
               detail: String(localized: "하루에 하나씩, 정한 시간에 실수를 알려 줘요.", comment: "Roadmap item detail: notify.daily")),
-        .init(id: "widget.home", status: .planned,
+        .init(id: "widget.home", status: .building,
               title: String(localized: "홈 화면 위젯", comment: "Roadmap item: widget.home"),
-              detail: String(localized: "오늘의 실수와 진행 상황을 홈 화면에서 바로 봐요.", comment: "Roadmap item detail: widget.home")),
+              detail: String(localized: "실수 하나와 대신 할 일을 날마다 홈 화면에서 봐요.", comment: "Roadmap item detail: widget.home")),
         .init(id: "mistake.custom", status: .planned,
               title: String(localized: "내 실수 직접 적기", comment: "Roadmap item: mistake.custom"),
               detail: String(localized: "목록에 없는 내 실수를 적고 회고해요.", comment: "Roadmap item detail: mistake.custom")),

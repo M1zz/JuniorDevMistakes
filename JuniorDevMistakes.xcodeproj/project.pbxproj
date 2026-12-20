@@ -9,7 +9,13 @@
 /* Begin PBXBuildFile section */
 		0DC2AEF035B5474F8795D4CA /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = ED40FE0F02DBA3F763B81F66 /* PrivacyInfo.xcprivacy */; };
 		0EE2DA83707A1BF6A806AE72 /* MistakeIntents.swift in Sources */ = {isa = PBXBuildFile; fileRef = 488770FB4ADF0B41A7D4CCAB /* MistakeIntents.swift */; };
+		1AEC7C3C7F279EBCB42C6239 /* MistakeData.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20004 /* MistakeData.swift */; };
+		2231E4F9E6309D483FD1211B /* ComebackReminder.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE6E167282872BE86177588E /* ComebackReminder.swift */; };
+		3D6A957A997F624AFFE984B0 /* Mistakes.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A20102 /* Mistakes.xcstrings */; };
+		68DA9005886CF6834BB45C01 /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 64BC124E907B9D7485263AB0 /* Localizable.xcstrings */; };
 		6FD73AF405627DD2A236555A /* AppShortcuts.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = 86414C32D02062F66E6DFD13 /* AppShortcuts.xcstrings */; };
+		709F94ED75F373C31467AA27 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20005 /* Models.swift */; };
+		83BA00359931948C280F8FD7 /* MistakeWidget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 292FF2038E180AE4F6FA8B15 /* MistakeWidget.swift */; };
 		9C53980C2F4EBE5800905CF0 /* PaywallView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C53980A2F4EBE5800905CF0 /* PaywallView.swift */; };
 		9C53980D2F4EBE5800905CF0 /* StoreKitManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C53980B2F4EBE5800905CF0 /* StoreKitManager.swift */; };
 		A10001 /* JuniorDevMistakesApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20001 /* JuniorDevMistakesApp.swift */; };
@@ -17,7 +23,6 @@
 		A10003 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = A20003 /* Assets.xcassets */; };
 		A10004 /* MistakeData.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20004 /* MistakeData.swift */; };
 		A10005 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20005 /* Models.swift */; };
-		2231E4F9E6309D483FD1211B /* ComebackReminder.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE6E167282872BE86177588E /* ComebackReminder.swift */; };
 		A10006 /* CategoryListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20006 /* CategoryListView.swift */; };
 		A10007 /* MistakeListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20007 /* MistakeListView.swift */; };
 		A10008 /* MistakeDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A20008 /* MistakeDetailView.swift */; };
@@ -35,9 +40,17 @@
 		CD0008 /* OnboardingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CD0009 /* OnboardingView.swift */; };
 		EB79D495D3B1834891CF8B34 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = 91C4BF626F5DD5B4372E3153 /* Foundation.framework */; };
 		EBE73A86AC3B4C5F809FEB2C /* LeeoKit in Frameworks */ = {isa = PBXBuildFile; productRef = C37F018535764C68AB92A6E5 /* LeeoKit */; };
+		FEF753FE59394BD74242D62D /* MistakeWidget.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 02963CA9B940FE6ADF0ADBDC /* MistakeWidget.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
 /* End PBXBuildFile section */
 
 /* Begin PBXContainerItemProxy section */
+		7F06E8E401B2DE4112ED24F4 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = A60002 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 81BC8BBB61C3481E327EFBEF;
+			remoteInfo = MistakeWidget;
+		};
 		8C3FBE03B1BD4392020974D4 /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
 			containerPortal = A60002 /* Project object */;
@@ -54,9 +67,27 @@
 		};
 /* End PBXContainerItemProxy section */
 
+/* Begin PBXCopyFilesBuildPhase section */
+		5941FC31195659F60F60CCD0 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				FEF753FE59394BD74242D62D /* MistakeWidget.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
 /* Begin PBXFileReference section */
+		02963CA9B940FE6ADF0ADBDC /* MistakeWidget.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = MistakeWidget.appex; sourceTree = BUILT_PRODUCTS_DIR; };
 		16176D53C3AE3D30EF787734 /* JuniorDevMistakesUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = JuniorDevMistakesUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		292FF2038E180AE4F6FA8B15 /* MistakeWidget.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MistakeWidget.swift; sourceTree = "<group>"; };
 		488770FB4ADF0B41A7D4CCAB /* MistakeIntents.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = MistakeIntents.swift; sourceTree = "<group>"; };
+		5F7E042B1739BE29D14664F7 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		64BC124E907B9D7485263AB0 /* Localizable.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; path = Localizable.xcstrings; sourceTree = "<group>"; };
 		86414C32D02062F66E6DFD13 /* AppShortcuts.xcstrings */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.json.xcstrings; path = AppShortcuts.xcstrings; sourceTree = "<group>"; };
 		91C4BF626F5DD5B4372E3153 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
 		9C53980A2F4EBE5800905CF0 /* PaywallView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PaywallView.swift; sourceTree = "<group>"; };
@@ -66,7 +97,6 @@
 		A20003 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
 		A20004 /* MistakeData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MistakeData.swift; sourceTree = "<group>"; };
 		A20005 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
-		EE6E167282872BE86177588E /* ComebackReminder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComebackReminder.swift; sourceTree = "<group>"; };
 		A20006 /* CategoryListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CategoryListView.swift; sourceTree = "<group>"; };
 		A20007 /* MistakeListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MistakeListView.swift; sourceTree = "<group>"; };
 		A20008 /* MistakeDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MistakeDetailView.swift; sourceTree = "<group>"; };
@@ -87,6 +117,7 @@
 		CD0010 /* JuniorDevMistakes.storekit */ = {isa = PBXFileReference; lastKnownFileType = text; path = JuniorDevMistakes.storekit; sourceTree = "<group>"; };
 		E85EB4CF9207420D9C26790E /* JuniorDevMistakesTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = JuniorDevMistakesTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
 		ED40FE0F02DBA3F763B81F66 /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; includeInIndex = 1; path = PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		EE6E167282872BE86177588E /* ComebackReminder.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComebackReminder.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
 /* Begin PBXFileSystemSynchronizedRootGroup section */
@@ -107,6 +138,13 @@
 /* End PBXFileSystemSynchronizedRootGroup section */
 
 /* Begin PBXFrameworksBuildPhase section */
+		011E691305D95F5D186750FC /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		795671779C06720CA7C3A99C /* Frameworks */ = {
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
@@ -168,6 +206,7 @@
 				7572742CE5B140C3AB46E599 /* Frameworks */,
 				FA67EAF2AE1A945D2B7BFA5D /* JuniorDevMistakesUITests */,
 				9991448DDBCE3652592793C4 /* JuniorDevMistakesTests */,
+				E6B999CADE0C14356F6A9880 /* MistakeWidget */,
 			);
 			sourceTree = "<group>";
 		};
@@ -211,8 +250,20 @@
 				A30001 /* JuniorDevMistakes.app */,
 				16176D53C3AE3D30EF787734 /* JuniorDevMistakesUITests.xctest */,
 				E85EB4CF9207420D9C26790E /* JuniorDevMistakesTests.xctest */,
+				02963CA9B940FE6ADF0ADBDC /* MistakeWidget.appex */,
 			);
 			name = Products;
+			sourceTree = "<group>";
+		};
+		E6B999CADE0C14356F6A9880 /* MistakeWidget */ = {
+			isa = PBXGroup;
+			children = (
+				5F7E042B1739BE29D14664F7 /* Info.plist */,
+				64BC124E907B9D7485263AB0 /* Localizable.xcstrings */,
+				292FF2038E180AE4F6FA8B15 /* MistakeWidget.swift */,
+			);
+			name = MistakeWidget;
+			path = MistakeWidget;
 			sourceTree = "<group>";
 		};
 /* End PBXGroup section */
@@ -260,6 +311,23 @@
 			productReference = 16176D53C3AE3D30EF787734 /* JuniorDevMistakesUITests.xctest */;
 			productType = "com.apple.product-type.bundle.ui-testing";
 		};
+		81BC8BBB61C3481E327EFBEF /* MistakeWidget */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 1D07F8C6F6590B30A604CA86 /* Build configuration list for PBXNativeTarget "MistakeWidget" */;
+			buildPhases = (
+				5F18BF5989A98C5C853DF1E0 /* Sources */,
+				011E691305D95F5D186750FC /* Frameworks */,
+				33FF869C6423714FB49E71FD /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MistakeWidget;
+			productName = MistakeWidget;
+			productReference = 02963CA9B940FE6ADF0ADBDC /* MistakeWidget.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
 		A60001 /* JuniorDevMistakes */ = {
 			isa = PBXNativeTarget;
 			buildConfigurationList = A80001 /* Build configuration list for PBXNativeTarget "JuniorDevMistakes" */;
@@ -267,10 +335,12 @@
 				A70001 /* Sources */,
 				A40001 /* Frameworks */,
 				A70002 /* Resources */,
+				5941FC31195659F60F60CCD0 /* Embed Foundation Extensions */,
 			);
 			buildRules = (
 			);
 			dependencies = (
+				8F0821770EF5DAA6662AF8E7 /* PBXTargetDependency */,
 			);
 			name = JuniorDevMistakes;
 			packageProductDependencies = (
@@ -290,6 +360,9 @@
 				LastSwiftUpdateCheck = 1500;
 				LastUpgradeCheck = 1500;
 				TargetAttributes = {
+					81BC8BBB61C3481E327EFBEF = {
+						CreatedOnToolsVersion = 26.0;
+					};
 					A60001 = {
 						CreatedOnToolsVersion = 15.0;
 					};
@@ -338,6 +411,7 @@
 				A60001 /* JuniorDevMistakes */,
 				51E80848333E0C357D139393 /* JuniorDevMistakesUITests */,
 				35E77EF6ADC72289073A98B4 /* JuniorDevMistakesTests */,
+				81BC8BBB61C3481E327EFBEF /* MistakeWidget */,
 			);
 		};
 /* End PBXProject section */
@@ -347,6 +421,15 @@
 			isa = PBXResourcesBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		33FF869C6423714FB49E71FD /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				68DA9005886CF6834BB45C01 /* Localizable.xcstrings in Resources */,
+				3D6A957A997F624AFFE984B0 /* Mistakes.xcstrings in Resources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -374,6 +457,16 @@
 /* End PBXResourcesBuildPhase section */
 
 /* Begin PBXSourcesBuildPhase section */
+		5F18BF5989A98C5C853DF1E0 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				83BA00359931948C280F8FD7 /* MistakeWidget.swift in Sources */,
+				709F94ED75F373C31467AA27 /* Models.swift in Sources */,
+				1AEC7C3C7F279EBCB42C6239 /* MistakeData.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
 		A42EC52BEBE72418456FDC93 /* Sources */ = {
 			isa = PBXSourcesBuildPhase;
 			buildActionMask = 2147483647;
@@ -415,6 +508,12 @@
 /* End PBXSourcesBuildPhase section */
 
 /* Begin PBXTargetDependency section */
+		8F0821770EF5DAA6662AF8E7 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = MistakeWidget;
+			target = 81BC8BBB61C3481E327EFBEF /* MistakeWidget */;
+			targetProxy = 7F06E8E401B2DE4112ED24F4 /* PBXContainerItemProxy */;
+		};
 		92EA0900347DE949467B05B6 /* PBXTargetDependency */ = {
 			isa = PBXTargetDependency;
 			name = JuniorDevMistakes;
@@ -464,6 +563,34 @@
 				TARGETED_DEVICE_FAMILY = "1,2";
 				TEST_TARGET_NAME = JuniorDevMistakes;
 				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		A379475059EF4198C33FCB3C /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A20104 /* Version.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MistakeWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "시니어 개발자로";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.JuniorDevMistakes.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
 			};
 			name = Release;
 		};
@@ -604,6 +731,34 @@
 			};
 			name = Release;
 		};
+		B310A1A07CA9F3849EF226FE /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = A20104 /* Version.xcconfig */;
+			buildSettings = {
+				APPLICATION_EXTENSION_API_ONLY = YES;
+				CODE_SIGN_STYLE = Automatic;
+				DEVELOPMENT_TEAM = QGAQ3AY3R3;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_FILE = MistakeWidget/Info.plist;
+				INFOPLIST_KEY_CFBundleDisplayName = "시니어 개발자로";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.leeo.JuniorDevMistakes.widget;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator macosx";
+				SUPPORTS_MACCATALYST = YES;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
 		C1C175937D3A74CE61E9E81B /* Release */ = {
 			isa = XCBuildConfiguration;
 			buildSettings = {
@@ -650,6 +805,15 @@
 /* End XCBuildConfiguration section */
 
 /* Begin XCConfigurationList section */
+		1D07F8C6F6590B30A604CA86 /* Build configuration list for PBXNativeTarget "MistakeWidget" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A379475059EF4198C33FCB3C /* Release */,
+				B310A1A07CA9F3849EF226FE /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
 		3E03742C4BE52AAD9B872203 /* Build configuration list for PBXNativeTarget "JuniorDevMistakesUITests" */ = {
 			isa = XCConfigurationList;
 			buildConfigurations = (
@@ -694,7 +858,7 @@
 			repositoryURL = "https://github.com/M1zz/LeeoKit.git";
 			requirement = {
 				kind = upToNextMajorVersion;
-				minimumVersion = 3.91.0;
+				minimumVersion = 3.92.3;
 			};
 		};
 /* End XCRemoteSwiftPackageReference section */

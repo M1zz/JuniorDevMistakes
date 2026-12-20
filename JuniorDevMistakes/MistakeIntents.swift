@@ -25,10 +25,8 @@ struct DailyMistakeIntent: AppIntent {
     )
 
     func perform() async throws -> some IntentResult & ReturnsValue<MistakeEntity> & ProvidesDialog {
-        // 날마다 같은 실수가 나오게 날짜로 고른다. 하루 동안 여러 번 물어도 같은 것을 다시 읽어 준다.
-        let open = allCategories.prefix(StoreKitManager.freeCategoryLimit).flatMap(\.items)
-        let day = Calendar.current.ordinality(of: .day, in: .era, for: .now) ?? 0
-        let item = open[day % open.count]
+        // 하루 동안 여러 번 물어도, 홈 화면 위젯에서도 같은 실수다.
+        let item = DailyMistake.item(on: .now)
         return .result(value: MistakeEntity(item),
                        dialog: IntentDialog(LocalizedStringResource("\(item.numberString) \(item.mistake)\n대신 이렇게: \(item.action)", comment: "Siri: a mistake and what to do instead. Arguments: number, mistake, action")))
     }

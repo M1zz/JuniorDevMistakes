@@ -22666,155 +22666,6 @@
         }
       }
     },
-    "오늘의 실수와 진행 상황을 홈 화면에서 바로 봐요." : {
-      "comment" : "Roadmap item detail: widget.home",
-      "localizations" : {
-        "en" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "See today's mistake and your progress right on your Home Screen."
-          }
-        },
-        "ja" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "今日のミスと進み具合をホーム画面で確認できます。"
-          }
-        },
-        "zh-Hans" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在主屏幕上直接查看今日错误和进度。"
-          }
-        },
-        "zh-Hant" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "在主畫面上直接查看今日錯誤和進度。"
-          }
-        },
-        "de" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Sieh den Fehler des Tages und deinen Fortschritt direkt auf dem Home-Bildschirm."
-          }
-        },
-        "fr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Retrouvez l’erreur du jour et votre progression sur l’écran d’accueil."
-          }
-        },
-        "es" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Consulta el error del día y tu progreso en la pantalla de inicio."
-          }
-        },
-        "it" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Vedi l’errore del giorno e i tuoi progressi direttamente nella schermata Home."
-          }
-        },
-        "pt-BR" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Veja o erro do dia e seu progresso direto na Tela de Início."
-          }
-        },
-        "ru" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Ошибка дня и ваш прогресс прямо на экране «Домой»."
-          }
-        },
-        "nl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Bekijk de fout van de dag en je voortgang op je beginscherm."
-          }
-        },
-        "sv" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Se dagens misstag och dina framsteg direkt på hemskärmen."
-          }
-        },
-        "nb" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Se dagens feil og fremdriften din rett på Hjem-skjermen."
-          }
-        },
-        "da" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Se dagens fejl og dine fremskridt direkte på hjemmeskærmen."
-          }
-        },
-        "fi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Näe päivän virhe ja edistymisesi suoraan Koti-valikossa."
-          }
-        },
-        "pl" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Zobacz błąd dnia i swoje postępy od razu na ekranie początkowym."
-          }
-        },
-        "cs" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Chybu dne a svůj pokrok uvidíte přímo na ploše."
-          }
-        },
-        "el" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Δείτε το λάθος της ημέρας και την πρόοδό σας στην οθόνη Αφετηρίας."
-          }
-        },
-        "tr" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Günün hatasını ve ilerlemenizi doğrudan Ana Ekranda görün."
-          }
-        },
-        "id" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Lihat kesalahan hari ini dan kemajuan Anda langsung di Layar Utama."
-          }
-        },
-        "vi" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "Xem lỗi của ngày và tiến độ ngay trên Màn hình chính."
-          }
-        },
-        "th" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "ดูข้อผิดพลาดประจำวันและความคืบหน้าได้จากหน้าจอโฮม"
-          }
-        },
-        "ar" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "شاهد خطأ اليوم وتقدّمك مباشرة على الشاشة الرئيسية."
-          }
-        },
-        "en-GB" : {
-          "stringUnit" : {
-            "state" : "translated",
-            "value" : "See today's mistake and your progress right on your Home Screen."
-          }
-        }
-      }
-    },
     "내 실수 직접 적기" : {
       "comment" : "Roadmap item: mistake.custom",
       "localizations" : {
@@ -23729,6 +23580,155 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "今日錯誤 %@"
+          }
+        }
+      }
+    },
+    "실수 하나와 대신 할 일을 날마다 홈 화면에서 봐요." : {
+      "comment" : "Roadmap item detail: widget.home",
+      "localizations" : {
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "See one mistake and what to do instead on your Home Screen every day."
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ミスをひとつと、代わりにやることを毎日ホーム画面で確認できます。"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "每天在主屏幕上看一个错误，以及该怎么做。"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "每天在主畫面上看一個錯誤，以及該怎麼做。"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Sieh jeden Tag einen Fehler und was du stattdessen tun kannst – direkt auf dem Home-Bildschirm."
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Voyez chaque jour une erreur et quoi faire à la place, sur l’écran d’accueil."
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ve cada día un error y qué hacer en su lugar en la pantalla de inicio."
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ogni giorno un errore e cosa fare al suo posto, nella schermata Home."
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Veja todo dia um erro e o que fazer no lugar dele, na Tela de Início."
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Каждый день — одна ошибка и что делать вместо неё, прямо на экране «Домой»."
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Zie elke dag één fout en wat je beter kunt doen op je beginscherm."
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se varje dag ett misstag och vad du kan göra i stället på hemskärmen."
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se én feil og hva du kan gjøre i stedet på Hjem-skjermen hver dag."
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Se hver dag en fejl, og hvad du kan gøre i stedet, på hjemmeskærmen."
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Näe joka päivä yksi virhe ja mitä tehdä sen sijaan Koti-valikossa."
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Codziennie jeden błąd i co zrobić zamiast niego, na ekranie początkowym."
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Každý den jedna chyba a co udělat místo ní, přímo na ploše."
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Δες κάθε μέρα ένα λάθος και τι να κάνεις αντί γι’ αυτό, στην οθόνη Αφετηρίας."
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Her gün bir hatayı ve yerine ne yapacağını Ana Ekran’da gör."
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lihat satu kesalahan dan apa yang sebaiknya dilakukan setiap hari di Layar Utama."
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Mỗi ngày xem một lỗi và cách làm đúng ngay trên Màn hình chính."
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ดูข้อผิดพลาดวันละหนึ่งข้อพร้อมวิธีที่ควรทำแทนบนหน้าจอโฮม"
+          }
+        },
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "شاهد كل يوم خطأً واحدًا وما يمكنك فعله بدلًا منه على الشاشة الرئيسية."
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "See one mistake and what to do instead on your Home Screen every day."
           }
         }
       }

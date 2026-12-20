@@ -36,6 +36,23 @@ struct MistakeItem: Identifiable, Hashable {
     static func == (lhs: MistakeItem, rhs: MistakeItem) -> Bool { lhs.id == rhs.id }
 }
 
+/// 날마다 하나 — 같은 날에는 위젯 · Siri 가 같은 실수를 고른다. 무료로 열린 카테고리 안에서만.
+enum DailyMistake {
+    static let freeCategoryCount = 3
+
+    static func item(on date: Date, calendar: Calendar = .current) -> MistakeItem {
+        let open = allCategories.prefix(freeCategoryCount).flatMap(\.items)
+        let day = calendar.ordinality(of: .day, in: .era, for: date) ?? 0
+        return open[day % open.count]
+    }
+
+    /// 위젯을 누르면 여는 주소와, 그 주소가 가리키는 실수 번호.
+    static func url(_ id: Int) -> URL { URL(string: "com.leeo.juniordevmistakes://mistake/\(id)")! }
+    static func id(from url: URL) -> Int? {
+        url.host() == "mistake" ? Int(url.lastPathComponent) : nil
+    }
+}
+
 struct RetroEntry: Codable, Identifiable {
     let id: UUID
     let mistakeId: Int

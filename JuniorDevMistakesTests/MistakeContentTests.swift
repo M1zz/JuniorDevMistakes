@@ -54,3 +54,22 @@ final class MistakeContentTests: XCTestCase {
         XCTAssertTrue(LeeoPreflight.audit(JuniorDevMistakesSpec.self).isReleasable)
     }
 }
+
+// MARK: - 오늘의 실수 (위젯 · Siri)
+
+final class DailyMistakeTests: XCTestCase {
+    /// 무료 카테고리 안에서 하루에 하나, 날마다 바뀐다.
+    func testOneFreeMistakePerDay() {
+        let start = Calendar.current.startOfDay(for: .now)
+        let ids = (0..<30).map { DailyMistake.item(on: Calendar.current.date(byAdding: .day, value: $0, to: start)!).id }
+        XCTAssertEqual(Set(ids).count, 30)
+        XCTAssertTrue(ids.allSatisfy { $0 <= 30 })
+        XCTAssertEqual(DailyMistake.item(on: start).id, DailyMistake.item(on: start.addingTimeInterval(3600 * 20)).id)
+    }
+
+    /// 위젯 주소는 그 실수를 가리키고, 요금제 주소는 건드리지 않는다.
+    func testWidgetLink() {
+        XCTAssertEqual(DailyMistake.id(from: DailyMistake.url(12)), 12)
+        XCTAssertNil(DailyMistake.id(from: URL(string: "com.leeo.juniordevmistakes://paywall")!))
+    }
+}

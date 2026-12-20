@@ -36,6 +36,10 @@ struct JuniorDevMistakesApp: App {
                 .environmentObject(storeManager)
                 // App Store 이벤트 링크(<번들 ID>://paywall)로 열리면 요금제를 띄운다 (LeeoKit).
                 .leeoPaywallLink { PaywallView().environmentObject(storeManager).environmentObject(checklistManager) }
+                // 홈 화면 위젯을 누르면 그 실수를 연다.
+                .onOpenURL { url in
+                    if let id = DailyMistake.id(from: url) { MistakeRouter.shared.mistakeID = id }
+                }
                 // 팁 상품을 불러오고 끝나지 않은 팁을 마저 센다 (LeeoStore 없이 혼자)
                 .task { await JuniorDevMistakesSpec.tipJar.startStandalone() }
                 // 선물 상품을 불러오고, 결제는 됐는데 코드를 못 받은 선물을 마저 처리한다.
