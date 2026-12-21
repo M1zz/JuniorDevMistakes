@@ -109,7 +109,26 @@ final class StoreKitManager: ObservableObject {
 
     // MARK: - Status Refresh
     func refreshStatus() async {
-        setPremium(await Self.hasActiveEntitlement())
+        let owned = await Self.hasActiveEntitlement()
+        setPremium(owned)
+        noteMembership(owned)
+    }
+
+    // MARK: - 축하 · 회원 카드 (LeeoKit)
+
+    /// 이 실행에서 마지막으로 읽은 권한. nil 이면 아직 한 번도 안 읽었다.
+    private var notedPremium: Bool?
+
+    /// 권한을 읽은 뒤 LeeoKit 에 알린다 — PRO 면 축하 · 감사와 회원 카드(골드), 아니면 카드의 요금제를 지운다.
+    /// 이 실행에서 막 PRO 가 됐을 때만 콘페티로 축하한다. 스크린샷 장면은 산 게 아니라서 건너뛴다.
+    private func noteMembership(_ owned: Bool) {
+        defer { notedPremium = owned }
+        guard ScreenshotScene.current == nil else { return }
+        if owned {
+            LeeoCelebration.shared.noteOwned(tierID: "pro", tierName: "Pro", justNow: notedPremium == false)
+        } else {
+            LeeoMembership.shared.notePlan(id: nil, name: nil)
+        }
     }
 
     /// 지금 PRO 인가 — 영수증에서 바로 읽는다. 화면과 Siri(MistakeIntents)가 같은 기준을 쓴다.

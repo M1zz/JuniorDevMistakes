@@ -265,7 +265,7 @@ struct SettingsView: View {
     var body: some View {
         NavigationStack {
             List {
-                // 요금제와 응원: 지금 상태 · 업그레이드 · 응원 · 선물 · 구매 복원
+                // 요금제와 응원: 지금 상태 · 업그레이드 · 회원 카드 · 응원 · 선물 · 구매 복원
                 Section {
                     if storeManager.isPremium {
                         HStack(spacing: 14) {
@@ -320,6 +320,8 @@ struct SettingsView: View {
                         .buttonStyle(.plain)
                     }
 
+                    // 내 회원 카드 — 등급(요금제 · 응원)이 있을 때만 선다
+                    LeeoMemberCardRow<JuniorDevMistakesSpec>()
                     // 개발자 응원하기 - 판매 중인 팁이 있어야 선다.
                     LeeoTipJarLink<JuniorDevMistakesSpec>(tipJar: JuniorDevMistakesSpec.tipJar)
 
