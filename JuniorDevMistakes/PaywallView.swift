@@ -1,5 +1,6 @@
 import SwiftUI
 import StoreKit
+import LeeoKit
 
 struct PaywallView: View {
     @EnvironmentObject var storeManager: StoreKitManager
@@ -29,7 +30,7 @@ struct PaywallView: View {
         }
     }
 
-    private let featureItems: [(String, String)] = [
+    fileprivate static let featureItems: [(String, String)] = [
         ("number.circle.fill",      String(localized: "실수 #031-100 전체 학습")),
         ("questionmark.bubble.fill",String(localized: "280개 추가 회고 질문")),
         ("sparkles",                String(localized: "향후 모든 콘텐츠 업데이트")),
@@ -41,7 +42,7 @@ struct PaywallView: View {
                 VStack(spacing: 0) {
                     headerView
                     featuresView
-                    plansView
+                    if !storeManager.isPremium { plansView }   // 회원 카드에서 다시 열었으면 더 팔 것이 없다
                     footerView
                 }
                 .padding(.bottom, 48)
@@ -134,7 +135,7 @@ struct PaywallView: View {
                 .padding(.bottom, 12)
 
             VStack(spacing: 0) {
-                ForEach(Array(featureItems.enumerated()), id: \.offset) { index, item in
+                ForEach(Array(Self.featureItems.enumerated()), id: \.offset) { index, item in
                     HStack(spacing: 14) {
                         ZStack {
                             RoundedRectangle(cornerRadius: 8)
@@ -152,7 +153,7 @@ struct PaywallView: View {
                     .padding(.horizontal, 16)
                     .padding(.vertical, 13)
 
-                    if index < featureItems.count - 1 {
+                    if index < Self.featureItems.count - 1 {
                         Divider().padding(.leading, 64)
                     }
                 }
@@ -395,5 +396,13 @@ struct ProductOptionCard: View {
             )
         }
         .buttonStyle(.plain)
+    }
+}
+
+// MARK: - 회원 카드 화면에 넘길 지금 요금제 (→ LeeoPlanLink)
+
+extension LeeoPlan {
+    static var juniorDevPro: LeeoPlan {
+        LeeoPlan(id: "pro", name: "PRO", features: PaywallView.featureItems.map { .init(icon: $0.0, title: $0.1) })
     }
 }
