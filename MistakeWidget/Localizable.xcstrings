@@ -37,7 +37,7 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Today’s Mistake"
+            "value": "Today's Mistake"
           }
         },
         "en-GB": {
@@ -121,7 +121,7 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ข้อผิดพลาดวันนี้"
+            "value": "ข้อพลาดวันนี้"
           }
         },
         "tr": {
@@ -133,7 +133,7 @@
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Lỗi hôm nay"
+            "value": "Sai lầm hôm nay"
           }
         },
         "zh-Hans": {
@@ -180,7 +180,7 @@
         "el": {
           "stringUnit": {
             "state": "translated",
-            "value": "Δες κάθε μέρα ένα λάθος και τι να κάνεις αντί γι’ αυτό, στην οθόνη Αφετηρίας."
+            "value": "Δείτε κάθε μέρα ένα λάθος και τι να κάνετε αντί γι’ αυτό, στην οθόνη Αφετηρίας."
           }
         },
         "en": {
@@ -210,7 +210,7 @@
         "fr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Voyez chaque jour une erreur et quoi faire à la place, sur l’écran d’accueil."
+            "value": "Voyez chaque jour une erreur et ce qu'il faut faire à la place, sur l'écran d'accueil."
           }
         },
         "id": {
@@ -270,19 +270,19 @@
         "th": {
           "stringUnit": {
             "state": "translated",
-            "value": "ดูข้อผิดพลาดวันละหนึ่งข้อพร้อมวิธีที่ควรทำแทนบนหน้าจอโฮม"
+            "value": "ดูข้อพลาดวันละหนึ่งข้อพร้อมวิธีที่ควรทำแทนบนหน้าจอโฮม"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Her gün bir hatayı ve yerine ne yapacağını Ana Ekran’da gör."
+            "value": "Her gün bir hatayı ve yerine ne yapacağınızı Ana Ekran'da görün."
           }
         },
         "vi": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mỗi ngày xem một lỗi và cách làm đúng ngay trên Màn hình chính."
+            "value": "Mỗi ngày xem một sai lầm và việc nên làm thay thế ngay trên Màn hình chính."
           }
         },
         "zh-Hans": {

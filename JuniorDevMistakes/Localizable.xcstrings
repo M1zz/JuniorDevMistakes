@@ -703,7 +703,7 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ %2$@\nNo lugar: %3$@"
+            "value" : "%1$@ %2$@\nEm vez disso: %3$@"
           }
         },
         "ru" : {
@@ -851,7 +851,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld / 100 doświadczonych"
+            "value" : "%lld / 100 popełnionych"
           }
         },
         "pt-BR" : {
@@ -1348,7 +1348,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%lld Kategorien sind gesperrt"
+            "value" : "Gesperrte Kategorien: %lld"
           }
         },
         "el" : {
@@ -1752,7 +1752,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "10 kategorii, 100 błędów\nUcz się, zanim sam je popełnisz"
+            "value" : "10 kategorii, 100 błędów\nUcz się, zanim je popełnisz"
           }
         },
         "pt-BR" : {
@@ -2142,7 +2142,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Track your progress across all 100"
+            "value" : "Track your growth across all 100"
           }
         },
         "es" : {
@@ -2260,7 +2260,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "280 dalších reflexních otázek"
+            "value" : "280 dalších otázek k reflexi"
           }
         },
         "da" : {
@@ -2734,7 +2734,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "PRO active"
+            "value" : "PRO Active"
           }
         },
         "es" : {
@@ -2882,7 +2882,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "What PRO includes"
+            "value" : "What PRO Includes"
           }
         },
         "es" : {
@@ -3468,7 +3468,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Today’s Mistake"
+            "value" : "Today's Mistake"
           }
         },
         "en-GB" : {
@@ -3558,7 +3558,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ข้อผิดพลาดวันนี้"
+            "value" : "ข้อพลาดวันนี้"
           }
         },
         "tr" : {
@@ -3570,7 +3570,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lỗi hôm nay"
+            "value" : "Sai lầm hôm nay"
           }
         },
         "zh-Hans" : {
@@ -3598,7 +3598,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Odpovězte na reflexní otázky\nu každé chyby"
+            "value" : "Odpovězte na otázky k reflexi\nu každé chyby"
           }
         },
         "da" : {
@@ -3746,7 +3746,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Odpovídáním na reflexní otázky\nse stejné chyby nedopustíte dvakrát"
+            "value" : "Odpovídáním na otázky k reflexi\nse stejné chyby nedopustíte dvakrát"
           }
         },
         "da" : {
@@ -4422,7 +4422,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Doświadczone"
+            "value" : "Popełnione"
           }
         },
         "pt-BR" : {
@@ -4516,7 +4516,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mistakes experienced"
+            "value" : "Mistakes Experienced"
           }
         },
         "es" : {
@@ -4570,7 +4570,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Doświadczone błędy"
+            "value" : "Popełnione błędy"
           }
         },
         "pt-BR" : {
@@ -4812,7 +4812,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Subscribe"
+            "value" : "Subscription"
           }
         },
         "es" : {
@@ -4960,7 +4960,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Subscribe to unlock"
+            "value" : "Subscribe to Unlock"
           }
         },
         "es" : {
@@ -5090,7 +5090,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Der Kauf konnte nicht wiederhergestellt werden."
+            "value" : "Die Käufe konnten nicht wiederhergestellt werden."
           }
         },
         "el" : {
@@ -5256,7 +5256,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Restore purchases"
+            "value" : "Restore Purchases"
           }
         },
         "es" : {
@@ -5564,7 +5564,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Oston aikana tapahtui virhe."
+            "value" : "Ostossa meni jokin vikaan."
           }
         },
         "fr" : {
@@ -5636,7 +5636,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Satın alma sırasında bir hata oluştu."
+            "value" : "Satın alma sırasında bir sorun oluştu."
           }
         },
         "vi" : {
@@ -5866,13 +5866,13 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Impossible d’ouvrir vos données"
+            "value" : "Impossible d'ouvrir vos données"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tidak dapat membuka catatan Anda"
+            "value" : "Tidak dapat membuka catatanmu"
           }
         },
         "it" : {
@@ -5902,7 +5902,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Nie udało się otworzyć Twoich danych"
+            "value" : "Nie udało się otworzyć twoich danych"
           }
         },
         "pt-BR" : {
@@ -5932,7 +5932,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kayıtların açılamadı"
+            "value" : "Kayıtlarınız açılamadı"
           }
         },
         "vi" : {
@@ -5984,7 +5984,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Εξελίσσεστε σταθερά!\nΟσο μαζεύονται τα λάθη, τόσο μαζεύεται και η πείρα"
+            "value" : "Εξελίσσεστε σταθερά!\nΌσο μαζεύονται τα λάθη, τόσο μαζεύεται και η πείρα"
           }
         },
         "en" : {
@@ -6292,7 +6292,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "My progress"
+            "value" : "My Growth Journey"
           }
         },
         "es" : {
@@ -6588,7 +6588,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "My reflections"
+            "value" : "My Reflections"
           }
         },
         "es" : {
@@ -6736,7 +6736,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Try again"
+            "value" : "Try Again"
           }
         },
         "es" : {
@@ -7002,13 +7002,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Další"
+            "value" : "Další chyba"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Næste"
+            "value" : "Næste fejl"
           }
         },
         "de" : {
@@ -7020,7 +7020,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Επόμενο"
+            "value" : "Επόμενο λάθος"
           }
         },
         "en" : {
@@ -7038,19 +7038,19 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Siguiente"
+            "value" : "Siguiente error"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Seuraava"
+            "value" : "Seuraava virhe"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Suivant"
+            "value" : "Erreur suivante"
           }
         },
         "id" : {
@@ -7062,19 +7062,19 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avanti"
+            "value" : "Prossimo errore"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "次へ"
+            "value" : "次のミス"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Neste"
+            "value" : "Neste feil"
           }
         },
         "nl" : {
@@ -7086,19 +7086,19 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dalej"
+            "value" : "Następny błąd"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Próximo"
+            "value" : "Próximo erro"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Далее"
+            "value" : "Следующая ошибка"
           }
         },
         "sv" : {
@@ -7110,13 +7110,13 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ถัดไป"
+            "value" : "ข้อถัดไป"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sonraki"
+            "value" : "Sonraki hata"
           }
         },
         "vi" : {
@@ -7773,7 +7773,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Reset all data"
+            "value" : "Reset All Data"
           }
         },
         "es" : {
@@ -8673,7 +8673,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ei kirjanmerkittyjä kohteita"
+            "value" : "Ei kirjanmerkkejä"
           }
         },
         "fr" : {
@@ -9081,7 +9081,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Henter produktoplysninger..."
+            "value" : "Henter produktoplysninger…"
           }
         },
         "de" : {
@@ -9099,13 +9099,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Loading product info..."
+            "value" : "Loading product info…"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Loading product information..."
+            "value" : "Loading product information…"
           }
         },
         "es" : {
@@ -9123,7 +9123,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chargement des offres..."
+            "value" : "Chargement des offres…"
           }
         },
         "id" : {
@@ -9135,13 +9135,13 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Caricamento dei prodotti..."
+            "value" : "Caricamento dei prodotti…"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "商品情報を読み込み中..."
+            "value" : "商品情報を読み込み中…"
           }
         },
         "nb" : {
@@ -9165,13 +9165,13 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Carregando produtos..."
+            "value" : "Carregando produtos…"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Загрузка информации о товаре..."
+            "value" : "Загрузка информации о товаре…"
           }
         },
         "sv" : {
@@ -9189,13 +9189,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ürün bilgileri yükleniyor..."
+            "value" : "Ürün bilgileri yükleniyor…"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đang tải thông tin sản phẩm..."
+            "value" : "Đang tải thông tin sản phẩm…"
           }
         },
         "zh-Hans" : {
@@ -9549,7 +9549,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Get started"
+            "value" : "Get Started"
           }
         },
         "es" : {
@@ -9709,7 +9709,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Opi kaikki virheet #031-100"
+            "value" : "Opi kaikki virheet #031–100"
           }
         },
         "fr" : {
@@ -10219,7 +10219,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ค้นหาข้อผิดพลาด"
+            "value" : "ค้นหาข้อพลาด"
           }
         },
         "tr" : {
@@ -10237,7 +10237,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "搜索错误"
+            "value" : "搜索常见错误"
           }
         },
         "zh-Hant" : {
@@ -10308,7 +10308,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lit une erreur et ce qu’il faut faire à la place."
+            "value" : "Lit une erreur et ce qu'il faut faire à la place."
           }
         },
         "id" : {
@@ -10368,7 +10368,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "อ่านข้อผิดพลาดหนึ่งข้อและสิ่งที่ควรทำแทน"
+            "value" : "อ่านข้อพลาดหนึ่งข้อและสิ่งที่ควรทำแทน"
           }
         },
         "tr" : {
@@ -10380,7 +10380,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đọc một lỗi và việc nên làm thay thế."
+            "value" : "Đọc một sai lầm và việc nên làm thay thế."
           }
         },
         "zh-Hans" : {
@@ -10800,7 +10800,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Уведомление"
+            "value" : "Информация"
           }
         },
         "sv" : {
@@ -10812,7 +10812,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "แจ้งเตือน"
+            "value" : "แจ้งให้ทราบ"
           }
         },
         "tr" : {
@@ -10858,7 +10858,7 @@
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Skriv dit svar her..."
+            "value" : "Skriv dit svar her…"
           }
         },
         "de" : {
@@ -10876,13 +10876,13 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Write your answer here..."
+            "value" : "Write your answer here…"
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Write your answer here..."
+            "value" : "Write your answer here…"
           }
         },
         "es" : {
@@ -10900,7 +10900,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Écrivez votre réponse ici..."
+            "value" : "Écrivez votre réponse ici…"
           }
         },
         "id" : {
@@ -10912,13 +10912,13 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scrivi qui la tua risposta..."
+            "value" : "Scrivi qui la tua risposta…"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ここに答えを書いてください..."
+            "value" : "ここに答えを書いてください…"
           }
         },
         "nb" : {
@@ -10942,13 +10942,13 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Escreva sua resposta aqui..."
+            "value" : "Escreva sua resposta aqui…"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Напишите ответ здесь..."
+            "value" : "Напишите ответ здесь…"
           }
         },
         "sv" : {
@@ -10966,13 +10966,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Yanıtınızı buraya yazın..."
+            "value" : "Yanıtınızı buraya yazın…"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Viết câu trả lời của bạn ở đây..."
+            "value" : "Viết câu trả lời của bạn ở đây…"
           }
         },
         "zh-Hans" : {
@@ -11042,7 +11042,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Matka on alkanut!\nJokainen senior aloitti juuri täältä"
+            "value" : "Matka on alkanut!\nJokainen seniori aloitti juuri täältä"
           }
         },
         "fr" : {
@@ -11178,7 +11178,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Yearly subscription"
+            "value" : "Yearly Subscription"
           }
         },
         "es" : {
@@ -11475,7 +11475,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "The reflection journal answer to open"
+            "value" : "The Reflection Journal answer to open"
           }
         },
         "es" : {
@@ -11618,7 +11618,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Today’s Mistake"
+            "value" : "Today's Mistake"
           }
         },
         "en-GB" : {
@@ -11702,7 +11702,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ข้อผิดพลาดวันนี้"
+            "value" : "ข้อพลาดวันนี้"
           }
         },
         "tr" : {
@@ -11714,7 +11714,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lỗi hôm nay"
+            "value" : "Sai lầm hôm nay"
           }
         },
         "zh-Hans" : {
@@ -11784,7 +11784,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Virhe"
+            "value" : "Jokin meni vikaan"
           }
         },
         "fr" : {
@@ -11814,25 +11814,25 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Feil"
+            "value" : "Noe gikk galt"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fout"
+            "value" : "Er ging iets mis"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Błąd"
+            "value" : "Coś poszło nie tak"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Erro"
+            "value" : "Algo deu errado"
           }
         },
         "ru" : {
@@ -11856,7 +11856,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hata"
+            "value" : "Bir sorun oluştu"
           }
         },
         "vi" : {
@@ -11920,7 +11920,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Monthly subscription"
+            "value" : "Monthly Subscription"
           }
         },
         "es" : {
@@ -12022,7 +12022,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "月度訂閱"
+            "value" : "月訂閱"
           }
         }
       }
@@ -12170,7 +12170,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "月度訂閱 · %@/月 · 每月自動續訂"
+            "value" : "月訂閱 · %@/月 · 每月自動續訂"
           }
         }
       }
@@ -12318,7 +12318,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "比月度訂閱最多省 50%"
+            "value" : "比月訂閱最多省 50%"
           }
         }
       }
@@ -12328,145 +12328,145 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "يتجدد الاشتراكان الشهري والسنوي تلقائيًا ما لم تلغِهما قبل 24 ساعة على الأقل من نهاية الفترة الحالية. يمكنك إدارة اشتراكك أو إلغاؤه في أي وقت من إعدادات Apple ID."
+            "value" : "يتجدد الاشتراكان الشهري والسنوي تلقائيًا ما لم تلغِهما قبل 24 ساعة على الأقل من نهاية الفترة الحالية. يمكنك إدارة اشتراكك أو إلغاؤه في أي وقت من إعدادات حساب Apple."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Měsíční a roční předplatné se automaticky obnovuje a platba proběhne, pokud ho nezrušíte nejpozději 24 hodin před koncem aktuálního období. Předplatné můžete kdykoli spravovat a zrušit v nastavení Apple ID."
+            "value" : "Měsíční a roční předplatné se automaticky obnovuje a platba proběhne, pokud ho nezrušíte nejpozději 24 hodin před koncem aktuálního období. Předplatné můžete kdykoli spravovat a zrušit v nastavení účtu Apple."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Månedlige og årlige abonnementer fornyes automatisk og debiteres, medmindre du opsiger dem senest 24 timer før udløbet af den aktuelle periode. Du kan til enhver tid administrere og opsige dit abonnement i indstillingerne for dit Apple-id."
+            "value" : "Månedlige og årlige abonnementer fornyes automatisk og debiteres, medmindre du opsiger dem senest 24 timer før udløbet af den aktuelle periode. Du kan til enhver tid administrere og opsige dit abonnement i indstillingerne for dit Apple-konto."
           }
         },
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Monats- und Jahresabos verlängern sich automatisch, sofern du sie nicht mindestens 24 Stunden vor Ende des laufenden Zeitraums kündigst. Du kannst dein Abo jederzeit in den Einstellungen deiner Apple-ID verwalten und kündigen."
+            "value" : "Monats- und Jahresabos verlängern sich automatisch, sofern du sie nicht mindestens 24 Stunden vor Ende des laufenden Zeitraums kündigst. Du kannst dein Abo jederzeit in den Einstellungen deines Apple Accounts verwalten und kündigen."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Οι μηνιαίες και οι ετήσιες συνδρομές ανανεώνονται αυτόματα και χρεώνονται, εκτός αν ακυρωθούν τουλάχιστον 24 ώρες πριν από τη λήξη της τρέχουσας περιόδου. Μπορείτε να διαχειριστείτε ή να ακυρώσετε τη συνδρομή σας ανά πάσα στιγμή από τις ρυθμίσεις του Apple ID."
+            "value" : "Οι μηνιαίες και οι ετήσιες συνδρομές ανανεώνονται αυτόματα και χρεώνονται, εκτός αν ακυρωθούν τουλάχιστον 24 ώρες πριν από τη λήξη της τρέχουσας περιόδου. Μπορείτε να διαχειριστείτε ή να ακυρώσετε τη συνδρομή σας ανά πάσα στιγμή από τις ρυθμίσεις του Λογαριασμού Apple."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Monthly and yearly subscriptions renew automatically unless canceled at least 24 hours before the end of the current period. You can manage or cancel your subscription anytime in your Apple ID settings."
+            "value" : "Monthly and yearly subscriptions renew automatically unless canceled at least 24 hours before the end of the current period. You can manage or cancel your subscription anytime in your Apple Account settings."
           }
         },
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Monthly and yearly subscriptions renew automatically unless you cancel at least 24 hours before the end of the current period. You can manage or cancel your subscription at any time in your Apple ID settings."
+            "value" : "Monthly and yearly subscriptions renew automatically unless you cancel at least 24 hours before the end of the current period. You can manage or cancel your subscription at any time in your Apple Account settings."
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Las suscripciones mensual y anual se renuevan automáticamente y se cobran si no las cancelas al menos 24 horas antes de que termine el periodo actual. Puedes administrar o cancelar tu suscripción en cualquier momento en los ajustes de tu ID de Apple."
+            "value" : "Las suscripciones mensual y anual se renuevan automáticamente y se cobran si no las cancelas al menos 24 horas antes de que termine el periodo actual. Puedes administrar o cancelar tu suscripción en cualquier momento en los ajustes de tu cuenta de Apple."
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kuukausi- ja vuositilaukset uusiutuvat automaattisesti, ellet peruuta niitä vähintään 24 tuntia ennen nykyisen jakson päättymistä. Voit hallita ja peruuttaa tilauksen milloin tahansa Apple ID:n asetuksissa."
+            "value" : "Kuukausi- ja vuositilaukset uusiutuvat automaattisesti, ellet peruuta niitä vähintään 24 tuntia ennen nykyisen jakson päättymistä. Voit hallita ja peruuttaa tilauksen milloin tahansa Apple-tilin asetuksissa."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Les abonnements mensuel et annuel se renouvellent automatiquement, sauf annulation au moins 24 heures avant la fin de la période en cours. Vous pouvez les gérer ou les annuler à tout moment dans les réglages de votre identifiant Apple."
+            "value" : "Les abonnements mensuel et annuel se renouvellent automatiquement, sauf annulation au moins 24 heures avant la fin de la période en cours. Vous pouvez les gérer ou les annuler à tout moment dans les réglages de votre compte Apple."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Langganan bulanan dan tahunan diperpanjang otomatis dan akan ditagih jika tidak dibatalkan paling lambat 24 jam sebelum periode saat ini berakhir. Kamu bisa mengelola atau membatalkan langganan kapan saja di pengaturan Apple ID."
+            "value" : "Langganan bulanan dan tahunan diperpanjang otomatis dan akan ditagih jika tidak dibatalkan paling lambat 24 jam sebelum periode saat ini berakhir. Kamu bisa mengelola atau membatalkan langganan kapan saja di pengaturan Akun Apple."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gli abbonamenti mensile e annuale si rinnovano automaticamente, a meno che non vengano annullati almeno 24 ore prima della fine del periodo in corso. Puoi gestirli o annullarli in qualsiasi momento nelle impostazioni del tuo ID Apple."
+            "value" : "Gli abbonamenti mensile e annuale si rinnovano automaticamente, a meno che non vengano annullati almeno 24 ore prima della fine del periodo in corso. Puoi gestirli o annullarli in qualsiasi momento nelle impostazioni del tuo Apple Account."
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "月間・年間サブスクリプションは自動的に更新され、現在の期間が終了する24時間前までに解約しない限り、料金が請求されます。サブスクリプションは、Apple IDの設定からいつでも管理・解約できます。"
+            "value" : "月間・年間サブスクリプションは自動的に更新され、現在の期間が終了する24時間前までに解約しない限り、料金が請求されます。サブスクリプションは、Apple Accountの設定からいつでも管理・解約できます。"
           }
         },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Månedlige og årlige abonnement fornyes automatisk, og du belastes med mindre du sier opp senest 24 timer før gjeldende periode utløper. Du kan administrere og si opp abonnementet når som helst i Apple ID-innstillingene."
+            "value" : "Månedlige og årlige abonnement fornyes automatisk, og du belastes med mindre du sier opp senest 24 timer før gjeldende periode utløper. Du kan administrere og si opp abonnementet når som helst i innstillingene for Apple-kontoen."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Maand- en jaarabonnementen worden automatisch verlengd, tenzij je minstens 24 uur voor het einde van de huidige periode opzegt. Je kunt je abonnement op elk moment beheren of opzeggen in de instellingen van je Apple ID."
+            "value" : "Maand- en jaarabonnementen worden automatisch verlengd, tenzij je minstens 24 uur voor het einde van de huidige periode opzegt. Je kunt je abonnement op elk moment beheren of opzeggen in de instellingen van je Apple Account."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Subskrypcje miesięczna i roczna odnawiają się automatycznie, o ile nie anulujesz ich co najmniej 24 godziny przed końcem bieżącego okresu. Subskrypcjami możesz zarządzać i anulować je w dowolnej chwili w ustawieniach Apple ID."
+            "value" : "Subskrypcje miesięczna i roczna odnawiają się automatycznie, o ile nie anulujesz ich co najmniej 24 godziny przed końcem bieżącego okresu. Subskrypcjami możesz zarządzać i anulować je w dowolnej chwili w ustawieniach konta Apple."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "As assinaturas mensal e anual são renovadas automaticamente, a menos que sejam canceladas pelo menos 24 horas antes do fim do período atual. Você pode gerenciar ou cancelar a assinatura a qualquer momento nos ajustes do ID Apple."
+            "value" : "As assinaturas mensal e anual são renovadas automaticamente, a menos que sejam canceladas pelo menos 24 horas antes do fim do período atual. Você pode gerenciar ou cancelar a assinatura a qualquer momento nos ajustes da Conta Apple."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Месячная и годовая подписки продлеваются автоматически, если не отменить их минимум за 24 часа до окончания текущего периода. Управлять подпиской и отменить её можно в любой момент в настройках Apple ID."
+            "value" : "Месячная и годовая подписки продлеваются автоматически, если не отменить их минимум за 24 часа до окончания текущего периода. Управлять подпиской и отменить её можно в любой момент в настройках Аккаунта Apple."
           }
         },
         "sv" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Månads- och årsprenumerationer förnyas automatiskt och debiteras om du inte avslutar dem senast 24 timmar före slutet av den aktuella perioden. Du kan när som helst hantera eller avsluta din prenumeration i inställningarna för ditt Apple-ID."
+            "value" : "Månads- och årsprenumerationer förnyas automatiskt och debiteras om du inte avslutar dem senast 24 timmar före slutet av den aktuella perioden. Du kan när som helst hantera eller avsluta din prenumeration i inställningarna för ditt Apple-konto."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "การสมัครสมาชิกรายเดือนและรายปีจะต่ออายุอัตโนมัติ และจะมีการเรียกเก็บเงิน หากไม่ยกเลิกก่อนสิ้นสุดรอบปัจจุบันอย่างน้อย 24 ชั่วโมง คุณจัดการหรือยกเลิกได้ทุกเมื่อในการตั้งค่า Apple ID"
+            "value" : "การสมัครสมาชิกรายเดือนและรายปีจะต่ออายุอัตโนมัติ และจะมีการเรียกเก็บเงิน หากไม่ยกเลิกก่อนสิ้นสุดรอบปัจจุบันอย่างน้อย 24 ชั่วโมง คุณจัดการหรือยกเลิกได้ทุกเมื่อในการตั้งค่า บัญชี Apple"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aylık ve yıllık abonelikler otomatik olarak yenilenir; mevcut dönemin bitiminden en az 24 saat önce iptal etmezseniz ödeme alınır. Aboneliğinizi istediğiniz zaman Apple ID ayarlarından yönetebilir ve iptal edebilirsiniz."
+            "value" : "Aylık ve yıllık abonelikler otomatik olarak yenilenir; mevcut dönemin bitiminden en az 24 saat önce iptal etmezseniz ödeme alınır. Aboneliğinizi istediğiniz zaman Apple Hesabı ayarlarından yönetebilir ve iptal edebilirsiniz."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Gói đăng ký tháng và năm tự động gia hạn, và sẽ bị tính phí nếu bạn không hủy ít nhất 24 giờ trước khi kết thúc kỳ hiện tại. Bạn có thể quản lý hoặc hủy đăng ký bất cứ lúc nào trong cài đặt Apple ID."
+            "value" : "Gói đăng ký tháng và năm tự động gia hạn, và sẽ bị tính phí nếu bạn không hủy ít nhất 24 giờ trước khi kết thúc kỳ hiện tại. Bạn có thể quản lý hoặc hủy đăng ký bất cứ lúc nào trong cài đặt Tài khoản Apple."
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "月度和年度订阅会自动续订。如未在当前订阅期结束前至少 24 小时取消，将自动扣费。你可以随时在 Apple ID 设置中管理或取消订阅。"
+            "value" : "月度和年度订阅会自动续订。如未在当前订阅期结束前至少 24 小时取消，将自动扣费。你可以随时在 Apple 账户设置中管理或取消订阅。"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "月度與年度訂閱會自動續訂，若未在目前訂閱期間結束前至少 24 小時取消，就會自動扣款。你可以隨時在 Apple ID 設定中管理或取消訂閱。"
+            "value" : "月訂閱與年度訂閱會自動續訂，若未在目前訂閱期間結束前至少 24 小時取消，就會自動扣款。你可以隨時在 Apple 帳號設定中管理或取消訂閱。"
           }
         }
       }
@@ -12482,7 +12482,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tohle jsem udělal"
+            "value" : "Tohle se mi stalo"
           }
         },
         "da" : {
@@ -12536,7 +12536,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pernah saya alami"
+            "value" : "Pernah kualami"
           }
         },
         "it" : {
@@ -12602,7 +12602,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tôi từng mắc lỗi này"
+            "value" : "Tôi từng mắc sai lầm này"
           }
         },
         "zh-Hans" : {
@@ -12642,13 +12642,13 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Diese Reflexion löschen?"
+            "value" : "Diesen Rückblick löschen?"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Διαγραφή αυτού του αναστοχασμού;"
+            "value" : "Διαγραφή αυτής της ανασκόπησης;"
           }
         },
         "en" : {
@@ -12678,7 +12678,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Supprimer cette réflexion ?"
+            "value" : "Supprimer cette rétro ?"
           }
         },
         "id" : {
@@ -12696,7 +12696,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "この振り返りを削除しますか？"
+            "value" : "このふりかえりを削除しますか？"
           }
         },
         "nb" : {
@@ -12708,19 +12708,19 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Deze reflectie verwijderen?"
+            "value" : "Deze terugblik verwijderen?"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Usunąć tę refleksję?"
+            "value" : "Usunąć tę retrospektywę?"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Excluir esta reflexão?"
+            "value" : "Excluir esta retrospectiva?"
           }
         },
         "ru" : {
@@ -12744,19 +12744,19 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bu değerlendirme silinsin mi?"
+            "value" : "Bu geri bakış silinsin mi?"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Xóa ghi chép suy ngẫm này?"
+            "value" : "Xóa ghi chép nhìn lại này?"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "删除这条回顾？"
+            "value" : "删除这条复盘？"
           }
         },
         "zh-Hant" : {
@@ -12808,7 +12808,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "What you learn"
+            "value" : "What You Learn"
           }
         },
         "es" : {
@@ -12956,7 +12956,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "What happens"
+            "value" : "What Happens"
           }
         },
         "es" : {
@@ -13104,7 +13104,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "What to do"
+            "value" : "What to Do"
           }
         },
         "es" : {
@@ -13496,7 +13496,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "使用条款 (EULA)"
+            "value" : "使用条款（EULA）"
           }
         },
         "zh-Hant" : {
@@ -13518,7 +13518,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Oblíbené"
+            "value" : "Populární"
           }
         },
         "da" : {
@@ -13684,7 +13684,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Απόρριψη του κειμένου;"
+            "value" : "Απόρριψη της ανασκόπησης που γράφετε;"
           }
         },
         "en" : {
@@ -13714,7 +13714,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Abandonner cette réflexion ?"
+            "value" : "Abandonner cette rétro ?"
           }
         },
         "id" : {
@@ -13732,7 +13732,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "書きかけの振り返りを破棄しますか？"
+            "value" : "書きかけのふりかえりを破棄しますか？"
           }
         },
         "nb" : {
@@ -13756,13 +13756,13 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Descartar esta reflexão?"
+            "value" : "Descartar esta retrospectiva?"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Отменить запись?"
+            "value" : "Удалить черновик ретроспективы?"
           }
         },
         "sv" : {
@@ -13780,7 +13780,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Yazdığın değerlendirme silinsin mi?"
+            "value" : "Yazdığınız geri bakış silinsin mi?"
           }
         },
         "vi" : {
@@ -13792,7 +13792,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "放弃正在写的回顾？"
+            "value" : "放弃正在写的复盘？"
           }
         },
         "zh-Hant" : {
@@ -14010,19 +14010,19 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vos données enregistrées n’ont pas été supprimées. Ce que vous ajoutez maintenant ne sera pas enregistré : fermez l’app, puis rouvrez-la."
+            "value" : "Vos données enregistrées n'ont pas été supprimées. Ce que vous ajoutez maintenant ne sera pas enregistré : fermez l'app, puis rouvrez-la."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Catatan yang tersimpan tidak terhapus. Namun, yang Anda tambahkan sekarang tidak akan disimpan, jadi tutup aplikasi lalu buka lagi."
+            "value" : "Catatan yang tersimpan tidak terhapus. Namun, yang kamu tambahkan sekarang tidak akan disimpan, jadi tutup aplikasi lalu buka lagi."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "I dati salvati non sono stati eliminati. Quello che aggiungi ora però non verrà salvato: chiudi l’app e riaprila."
+            "value" : "I dati salvati non sono stati eliminati. Quello che aggiungi ora però non verrà salvato: chiudi l'app e riaprila."
           }
         },
         "ja" : {
@@ -14076,7 +14076,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kayıtlı verilerin silinmedi. Ancak şimdi eklediklerin kaydedilmeyecek; uygulamayı kapatıp yeniden aç."
+            "value" : "Kayıtlı verileriniz silinmedi. Ancak şimdi ekledikleriniz kaydedilmeyecek; uygulamayı kapatıp yeniden açın."
           }
         },
         "vi" : {
@@ -14088,7 +14088,7 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已保存的记录没有被删除。但现在输入的内容不会被保存，请关闭应用后重新打开。"
+            "value" : "已保存的记录没有被删除。但现在输入的内容不会被保存，请关闭 App 后重新打开。"
           }
         },
         "zh-Hant" : {
@@ -14288,7 +14288,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Reset everything"
+            "value" : "Reset Everything"
           }
         },
         "es" : {
@@ -14448,7 +14448,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Puolet alkaa olla koossa!\nTällä vauhdilla olet pian senior"
+            "value" : "Puolet alkaa olla koossa!\nTällä vauhdilla olet pian seniori"
           }
         },
         "fr" : {
@@ -15326,7 +15326,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Start now"
+            "value" : "Start Now"
           }
         },
         "es" : {
@@ -15550,13 +15550,13 @@
               "one" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Έχεις ήδη αναλογιστεί %lld λάθος"
+                  "value" : "Έχετε ήδη αναλογιστεί %lld λάθος"
                 }
               },
               "other" : {
                 "stringUnit" : {
                   "state" : "translated",
-                  "value" : "Έχεις ήδη αναλογιστεί %lld λάθη"
+                  "value" : "Έχετε ήδη αναλογιστεί %lld λάθη"
                 }
               }
             }
@@ -15823,31 +15823,31 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "จนถึงตอนนี้คุณทบทวนความผิดพลาดไปแล้ว %lld ข้อ"
+            "value" : "จนถึงตอนนี้คุณทบทวนข้อพลาดไปแล้ว %lld ข้อ"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Şimdiye kadar %lld hatayı gözden geçirdin"
+            "value" : "Şimdiye kadar %lld hatayı gözden geçirdiniz"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bạn đã nhìn lại %lld lỗi sai"
+            "value" : "Bạn đã nhìn lại %lld sai lầm"
           }
         },
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你已经回顾了 %lld 个失误"
+            "value" : "你已经回顾了 %lld 个错误"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "你已經回顧了 %lld 個失誤"
+            "value" : "你已經回顧了 %lld 個錯誤"
           }
         }
       }
@@ -16485,7 +16485,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Confirm reset"
+            "value" : "Confirm Reset"
           }
         },
         "es" : {
@@ -16941,7 +16941,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Avaa kategoriat 4-10 kokonaan"
+            "value" : "Avaa kategoriat 4–10 kokonaan"
           }
         },
         "fr" : {
@@ -17065,7 +17065,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Εφ' όρου ζωής"
+            "value" : "Εφ’ όρου ζωής"
           }
         },
         "en" : {
@@ -17077,7 +17077,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lifetime pass"
+            "value" : "Lifetime Pass"
           }
         },
         "es" : {
@@ -17213,7 +17213,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Εφ' όρου ζωής · %@ · Εφάπαξ πληρωμή, χωρίς ανανέωση"
+            "value" : "Εφ’ όρου ζωής · %@ · Εφάπαξ πληρωμή, χωρίς ανανέωση"
           }
         },
         "en" : {
@@ -17343,7 +17343,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vyberte plán"
+            "value" : "Vyberte tarif"
           }
         },
         "da" : {
@@ -17373,7 +17373,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choose a plan"
+            "value" : "Choose a Plan"
           }
         },
         "es" : {
@@ -18559,7 +18559,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Open reflection"
+            "value" : "Open Reflection"
           }
         },
         "es" : {
@@ -18583,7 +18583,7 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Buka Refleksi"
+            "value" : "Buka refleksi"
           }
         },
         "it" : {
@@ -18855,7 +18855,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Reflection journal"
+            "value" : "Reflection Journal"
           }
         },
         "es" : {
@@ -19004,7 +19004,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Opens an answer from your reflection journal along with its mistake."
+            "value" : "Opens an answer from your Reflection Journal along with its mistake."
           }
         },
         "es" : {
@@ -19022,7 +19022,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ouvre une réponse de ton journal de rétro avec l’erreur concernée."
+            "value" : "Ouvre une réponse de votre journal de rétro avec l'erreur concernée."
           }
         },
         "id" : {
@@ -19040,7 +19040,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ふりかえり日誌に書いた答えと、その失敗の画面を開きます。"
+            "value" : "ふりかえり日誌に書いた答えと、そのミスの画面を開きます。"
           }
         },
         "nb" : {
@@ -19082,7 +19082,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เปิดคำตอบในสมุดทบทวนพร้อมหน้าความผิดพลาดข้อนั้น"
+            "value" : "เปิดคำตอบในสมุดทบทวนพร้อมหน้าข้อพลาดข้อนั้น"
           }
         },
         "tr" : {
@@ -19094,7 +19094,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mở câu trả lời trong nhật ký nhìn lại cùng lỗi sai đi kèm."
+            "value" : "Mở câu trả lời trong nhật ký nhìn lại cùng sai lầm tương ứng."
           }
         },
         "zh-Hans" : {
@@ -19152,7 +19152,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Write a reflection"
+            "value" : "Write a Reflection"
           }
         },
         "es" : {
@@ -19242,7 +19242,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Viết nhìn lại"
+            "value" : "Viết bài nhìn lại"
           }
         },
         "zh-Hans" : {
@@ -19270,7 +19270,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Reflexní otázky"
+            "value" : "Otázky k reflexi"
           }
         },
         "da" : {
@@ -19300,7 +19300,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Reflection questions"
+            "value" : "Reflection Questions"
           }
         },
         "es" : {
@@ -19596,7 +19596,7 @@
         "en-GB" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Items reflected on"
+            "value" : "Items Reflected On"
           }
         },
         "es" : {
@@ -19822,7 +19822,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ข้อผิดพลาด"
+            "value" : "ข้อพลาด"
           }
         },
         "tr" : {
@@ -19862,7 +19862,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Napsat ohlédnutí"
+            "value" : "Napsat reflexi"
           }
         },
         "da" : {
@@ -19880,7 +19880,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Γράψε αναστοχασμό"
+            "value" : "Καταγραφή ανασκόπησης"
           }
         },
         "en" : {
@@ -19940,19 +19940,19 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Reflectie schrijven"
+            "value" : "Terugblik schrijven"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Napisz refleksję"
+            "value" : "Napisz retrospektywę"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Escrever uma reflexão"
+            "value" : "Escrever uma retrospectiva"
           }
         },
         "ru" : {
@@ -19976,13 +19976,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Değerlendirme yaz"
+            "value" : "Geri bakış yaz"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Viết nhìn lại"
+            "value" : "Viết bài nhìn lại"
           }
         },
         "zh-Hans" : {
@@ -19994,7 +19994,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "寫復盤"
+            "value" : "寫回顧"
           }
         }
       }
@@ -20010,13 +20010,13 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vyber chybu a napiš ohlédnutí. Uloží se do deníku jako odpověď na otázku, kterou jsi ještě nezodpověděl."
+            "value" : "Vyberte chybu a napište reflexi. Uloží se do deníku reflexí jako odpověď na otázku, na kterou jste ještě neodpověděli."
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vælg en fejl og skriv en refleksion. Den gemmes i journalen som svar på et spørgsmål, du ikke har besvaret endnu."
+            "value" : "Vælg en fejl og skriv en refleksion. Den gemmes i refleksionsdagbogen som svar på et spørgsmål, du ikke har besvaret endnu."
           }
         },
         "de" : {
@@ -20028,13 +20028,13 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Διάλεξε ένα λάθος και γράψε αναστοχασμό. Αποθηκεύεται στο ημερολόγιο ως απάντηση σε ερώτηση που δεν έχεις απαντήσει."
+            "value" : "Επιλέγετε ένα λάθος και γράφετε ανασκόπηση. Αποθηκεύεται στο ημερολόγιο ανασκόπησης ως απάντηση σε ερώτηση ανασκόπησης που δεν έχετε απαντήσει ακόμη."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Pick a mistake and write a reflection. It’s saved to your journal as the answer to a question you haven’t answered yet."
+            "value" : "Pick a mistake and write a reflection. It's saved to your journal as the answer to a question you haven't answered yet."
           }
         },
         "en-GB" : {
@@ -20058,7 +20058,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Choisissez une erreur et écrivez une rétro. Elle s’ajoute au journal comme réponse à une question encore sans réponse."
+            "value" : "Choisissez une erreur et écrivez une rétro. Elle s'ajoute au journal comme réponse à une question encore sans réponse."
           }
         },
         "id" : {
@@ -20082,25 +20082,25 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Velg en feil og skriv en refleksjon. Den lagres i journalen som svar på et spørsmål du ikke har svart på ennå."
+            "value" : "Velg en feil og skriv en refleksjon. Den lagres i refleksjonsloggen som svar på et spørsmål du ikke har svart på ennå."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kies een fout en schrijf een reflectie. Die komt in je dagboek als antwoord op een vraag die je nog niet hebt beantwoord."
+            "value" : "Kies een fout en schrijf een terugblik. Die komt in je terugblikdagboek als antwoord op een vraag die je nog niet hebt beantwoord."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Wybierz błąd i napisz refleksję. Trafi do dziennika jako odpowiedź na pytanie, na które jeszcze nie odpowiedziałeś."
+            "value" : "Wybierz błąd i napisz retrospektywę. Trafi do dziennika jako odpowiedź na pytanie, które jeszcze na nią czeka."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Escolha um erro e escreva uma reflexão. Ela vai para o diário como resposta a uma pergunta ainda sem resposta."
+            "value" : "Escolha um erro e escreva uma retrospectiva. Ela vai para o diário como resposta a uma pergunta ainda sem resposta."
           }
         },
         "ru" : {
@@ -20118,19 +20118,19 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เลือกข้อผิดพลาดหนึ่งข้อแล้วเขียนบันทึกทบทวน จะถูกเก็บในสมุดเป็นคำตอบของคำถามที่ยังไม่ได้ตอบ"
+            "value" : "เลือกข้อพลาดหนึ่งข้อแล้วเขียนบันทึกทบทวน จะถูกเก็บในสมุดเป็นคำตอบของคำถามที่ยังไม่ได้ตอบ"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bir hata seç ve değerlendirme yaz. Henüz yanıtlamadığın bir sorunun cevabı olarak günlüğe kaydedilir."
+            "value" : "Bir hata seçip geri bakış yazar. Henüz yanıtlanmamış bir geri bakış sorusunun yanıtı olarak Geri Bakış Günlüğü'ne eklenir."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chọn một sai lầm và viết phần nhìn lại. Nó được lưu vào nhật ký như câu trả lời cho câu hỏi bạn chưa trả lời."
+            "value" : "Chọn một sai lầm và viết bài nhìn lại. Bài này được lưu vào nhật ký nhìn lại như câu trả lời cho câu hỏi nhìn lại bạn chưa trả lời."
           }
         },
         "zh-Hans" : {
@@ -20142,7 +20142,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "選一個錯誤寫下復盤，它會作為尚未回答的問題的答案存進復盤日誌。"
+            "value" : "選一個錯誤寫下回顧，它會作為尚未回答的回顧問題的答案存進回顧日誌。"
           }
         }
       }
@@ -20158,7 +20158,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ke které chybě? Můžeš říct číslo."
+            "value" : "Ke které chybě reflexe patří? Můžete říct i číslo."
           }
         },
         "da" : {
@@ -20176,7 +20176,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Για ποιο λάθος; Μπορείς να πεις τον αριθμό."
+            "value" : "Για ποιο λάθος είναι η ανασκόπηση; Μπορείτε να πείτε και τον αριθμό."
           }
         },
         "en" : {
@@ -20266,19 +20266,19 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เป็นบันทึกของข้อผิดพลาดข้อไหน บอกเป็นหมายเลขก็ได้"
+            "value" : "เป็นบันทึกของข้อพลาดข้อไหน บอกเป็นหมายเลขก็ได้"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hangi hata için? Numarasını da söyleyebilirsin."
+            "value" : "Hangi hatanın geri bakışı? Numarasını da söyleyebilirsiniz."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đây là cho sai lầm nào? Bạn có thể nói số."
+            "value" : "Bài nhìn lại này dành cho sai lầm nào? Bạn có thể nói số thứ tự."
           }
         },
         "zh-Hans" : {
@@ -20290,7 +20290,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "這是哪個錯誤的復盤？說編號也可以。"
+            "value" : "這是哪個錯誤的回顧？說編號也可以。"
           }
         }
       }
@@ -20306,7 +20306,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Co chceš napsat?"
+            "value" : "Co chcete napsat?"
           }
         },
         "da" : {
@@ -20324,7 +20324,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Τι θέλεις να γράψεις;"
+            "value" : "Τι θέλετε να γράψετε;"
           }
         },
         "en" : {
@@ -20420,7 +20420,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ne yazmak istersin?"
+            "value" : "Ne yazmak istersiniz?"
           }
         },
         "vi" : {
@@ -20454,7 +20454,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Napsat ohlédnutí ${answer} k ${mistake}"
+            "value" : "Napsat reflexi ${answer} k ${mistake}"
           }
         },
         "da" : {
@@ -20472,7 +20472,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Γράψε τον αναστοχασμό ${answer} για ${mistake}"
+            "value" : "Καταγραφή ανασκόπησης ${answer} για το λάθος ${mistake}"
           }
         },
         "en" : {
@@ -20532,19 +20532,19 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Schrijf reflectie ${answer} bij ${mistake}"
+            "value" : "Schrijf terugblik ${answer} bij ${mistake}"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Napisz refleksję ${answer} do ${mistake}"
+            "value" : "Zapisz ${answer} jako retrospektywę do ${mistake}"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Escrever a reflexão ${answer} sobre ${mistake}"
+            "value" : "Escrever a retrospectiva ${answer} sobre ${mistake}"
           }
         },
         "ru" : {
@@ -20568,13 +20568,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "${mistake} için ${answer} değerlendirmesini yaz"
+            "value" : "${mistake} için ${answer} geri bakışını yaz"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Viết nhìn lại ${answer} cho ${mistake}"
+            "value" : "Viết bài nhìn lại ${answer} cho ${mistake}"
           }
         },
         "zh-Hans" : {
@@ -20586,7 +20586,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "為${mistake}寫復盤：${answer}"
+            "value" : "為${mistake}寫回顧：${answer}"
           }
         }
       }
@@ -20602,7 +20602,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Není co uložit."
+            "value" : "Reflexe je prázdná."
           }
         },
         "da" : {
@@ -20620,13 +20620,13 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Δεν υπάρχει κάτι για αποθήκευση."
+            "value" : "Η ανασκόπηση είναι κενή."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "There’s nothing to save yet."
+            "value" : "There's nothing to save yet."
           }
         },
         "en-GB" : {
@@ -20650,7 +20650,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Il n’y a rien à enregistrer."
+            "value" : "Il n'y a rien à enregistrer."
           }
         },
         "id" : {
@@ -20662,7 +20662,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Non c’è niente da salvare."
+            "value" : "La riflessione è vuota."
           }
         },
         "ja" : {
@@ -20692,13 +20692,13 @@
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Não há nada para salvar."
+            "value" : "A retrospectiva está vazia."
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Текст пустой."
+            "value" : "Текст ретроспективы пустой."
           }
         },
         "sv" : {
@@ -20734,7 +20734,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "復盤內容是空的。"
+            "value" : "回顧內容是空的。"
           }
         }
       }
@@ -20750,7 +20750,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tahle chyba patří do PRO. Podívej se na PRO v aplikaci."
+            "value" : "Tahle chyba patří do PRO. Podívejte se na PRO v aplikaci."
           }
         },
         "da" : {
@@ -20768,7 +20768,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Αυτό το λάθος ανήκει στο PRO. Ρίξε μια ματιά στο PRO στην εφαρμογή."
+            "value" : "Αυτό το λάθος ανήκει στο PRO. Ρίξτε μια ματιά στο PRO μέσα στην εφαρμογή."
           }
         },
         "en" : {
@@ -20792,25 +20792,25 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tämä virhe kuuluu PRO-versioon. Katso PRO sovelluksessa."
+            "value" : "Tämä virhe kuuluu PRO-versioon. Tutustu PRO:hon sovelluksessa."
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cette erreur fait partie de PRO. Jetez un œil à PRO dans l’app."
+            "value" : "Cette erreur fait partie de PRO. Jetez un œil à PRO dans l'app."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kesalahan ini termasuk PRO. Lihat PRO di app."
+            "value" : "Kesalahan ini termasuk PRO. Lihat PRO di aplikasi."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Questo errore fa parte di PRO. Dai un’occhiata a PRO nell’app."
+            "value" : "Questo errore fa parte di PRO. Dai un'occhiata a PRO nell'app."
           }
         },
         "ja" : {
@@ -20858,13 +20858,13 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ข้อผิดพลาดนี้เปิดใน PRO ลองดู PRO ในแอปนะ"
+            "value" : "ข้อพลาดนี้ปลดล็อกได้ใน PRO ลองดู PRO ในแอปนะ"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bu hata PRO’da açılır. Uygulamada PRO’ya göz at."
+            "value" : "Bu hata PRO'da açılır. Uygulamada PRO'ya göz atın."
           }
         },
         "vi" : {
@@ -20898,7 +20898,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ohlédnutí k %@ uloženo."
+            "value" : "Reflexe k %@ uložena."
           }
         },
         "da" : {
@@ -20916,7 +20916,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ο αναστοχασμός για %@ αποθηκεύτηκε."
+            "value" : "Η ανασκόπηση για %@ αποθηκεύτηκε."
           }
         },
         "en" : {
@@ -20976,19 +20976,19 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Reflectie bij %@ bewaard."
+            "value" : "Terugblik bij %@ bewaard."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zapisano refleksję do %@."
+            "value" : "Zapisano retrospektywę do %@."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Reflexão sobre %@ salva."
+            "value" : "Retrospectiva sobre %@ salva."
           }
         },
         "ru" : {
@@ -21012,13 +21012,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%@ için değerlendirme kaydedildi."
+            "value" : "%@ için geri bakış kaydedildi."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đã lưu nhìn lại cho %@."
+            "value" : "Đã lưu bài nhìn lại cho %@."
           }
         },
         "zh-Hans" : {
@@ -21030,7 +21030,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已儲存%@的復盤。"
+            "value" : "已儲存%@的回顧。"
           }
         }
       }
@@ -21064,7 +21064,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Σημείωσε ένα λάθος"
+            "value" : "Σημείωση λάθους που έζησα"
           }
         },
         "en" : {
@@ -21130,7 +21130,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Odhacz przeżyty błąd"
+            "value" : "Odhacz popełniony błąd"
           }
         },
         "pt-BR" : {
@@ -21154,13 +21154,13 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ติ๊กข้อผิดพลาดที่เคยทำ"
+            "value" : "ติ๊กข้อพลาดที่เคยเจอ"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Yaşadığın hatayı işaretle"
+            "value" : "Yapılan hatayı işaretle"
           }
         },
         "vi" : {
@@ -21172,13 +21172,13 @@
         "zh-Hans" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "勾选经历过的错误"
+            "value" : "勾选犯过的错误"
           }
         },
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "勾選經歷過的錯誤"
+            "value" : "勾選犯過的錯誤"
           }
         }
       }
@@ -21188,13 +21188,13 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "يحدد خطأً ارتكبته ويضيفه إلى تقدّمك."
+            "value" : "يحدد خطأً مررت به ويضيفه إلى تقدّمك."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Odškrtne chybu, kterou jsi už udělal, a přičte ji k pokroku."
+            "value" : "Odškrtne chybu, kterou jste už zažili, a přičte ji k pokroku."
           }
         },
         "da" : {
@@ -21212,13 +21212,13 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Σημειώνει ένα λάθος που έχεις κάνει και το προσθέτει στην πρόοδο."
+            "value" : "Σημειώνει ένα λάθος που έχετε ζήσει και το προσθέτει στην πρόοδο."
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Checks off a mistake you’ve made and adds it to your progress."
+            "value" : "Checks off a mistake you've made and adds it to your progress."
           }
         },
         "en-GB" : {
@@ -21242,19 +21242,19 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Coche une erreur déjà commise et l’ajoute à votre progression."
+            "value" : "Coche une erreur déjà vécue et l'ajoute à votre progression."
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mencentang kesalahan yang pernah kamu lakukan dan menambahkannya ke progres."
+            "value" : "Mencentang kesalahan yang pernah kamu alami dan menambahkannya ke progres."
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Spunta un errore che hai già fatto e lo aggiunge ai progressi."
+            "value" : "Spunta un errore che hai già fatto e lo aggiunge all'avanzamento."
           }
         },
         "ja" : {
@@ -21266,19 +21266,19 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Krysser av en feil du har gjort og legger den til fremdriften."
+            "value" : "Krysser av en feil du har gjort og legger den til fremgangen."
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vinkt een fout af die je hebt gemaakt en telt die mee in je voortgang."
+            "value" : "Vinkt een fout af die je hebt meegemaakt en telt die mee in je voortgang."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Odhacza błąd, który już popełniłeś, i dolicza go do postępu."
+            "value" : "Odhacza błąd, który masz już za sobą, i dolicza go do postępu."
           }
         },
         "pt-BR" : {
@@ -21302,13 +21302,13 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ติ๊กข้อผิดพลาดที่เคยทำและนับรวมในความคืบหน้า"
+            "value" : "ติ๊กข้อพลาดที่เคยเจอและนับรวมในความคืบหน้า"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Yaptığın bir hatayı işaretler ve ilerlemene ekler."
+            "value" : "Yaptığınız bir hatayı işaretler ve ilerlemenize ekler."
           }
         },
         "vi" : {
@@ -21336,13 +21336,13 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "أي خطأ ارتكبت؟ يمكنك ذكر رقمه."
+            "value" : "أي خطأ مررت به؟ يمكنك ذكر رقمه."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kterou chybu jsi udělal? Můžeš říct číslo."
+            "value" : "Kterou chybu jste zažili? Můžete říct i číslo."
           }
         },
         "da" : {
@@ -21360,7 +21360,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ποιο λάθος έκανες; Μπορείς να πεις τον αριθμό."
+            "value" : "Ποιο λάθος ζήσατε; Μπορείτε να πείτε και τον αριθμό."
           }
         },
         "en" : {
@@ -21390,7 +21390,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quelle erreur avez-vous faite ? Vous pouvez dire son numéro."
+            "value" : "Quelle erreur avez-vous vécue ? Vous pouvez dire son numéro."
           }
         },
         "id" : {
@@ -21420,13 +21420,13 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Welke fout heb je gemaakt? Je mag het nummer zeggen."
+            "value" : "Welke fout heb je meegemaakt? Je mag het nummer zeggen."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jaki błąd popełniłeś? Możesz podać numer."
+            "value" : "Jaki błąd ci się przydarzył? Możesz podać numer."
           }
         },
         "pt-BR" : {
@@ -21450,19 +21450,19 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เคยทำข้อผิดพลาดข้อไหน บอกเป็นหมายเลขก็ได้"
+            "value" : "เคยเจอข้อพลาดข้อไหน บอกเป็นหมายเลขก็ได้"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hangi hatayı yaptın? Numarasını da söyleyebilirsin."
+            "value" : "Hangi hatayı yaptınız? Numarasını da söyleyebilirsiniz."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bạn đã mắc sai lầm nào? Có thể nói số."
+            "value" : "Bạn đã mắc sai lầm nào? Bạn có thể nói số thứ tự."
           }
         },
         "zh-Hans" : {
@@ -21508,7 +21508,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Σημείωσε ${mistake}"
+            "value" : "Σημείωση του λάθους ${mistake}"
           }
         },
         "en" : {
@@ -21632,13 +21632,13 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "تم تحديد %1$@. هذا %2$lld من 100."
+            "value" : "تم تحديد %1$@. وصلت إلى %2$lld من 100."
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ odškrtnuto. Máš %2$lld ze 100."
+            "value" : "%1$@ odškrtnuto. Máte %2$lld ze 100."
           }
         },
         "da" : {
@@ -21662,7 +21662,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Checked off %1$@. That’s %2$lld of 100."
+            "value" : "Checked off %1$@. That's %2$lld of 100."
           }
         },
         "en-GB" : {
@@ -21734,7 +21734,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "%1$@ отмечена. Это %2$lld из 100."
+            "value" : "Отмечено: %1$@. Это %2$lld из 100."
           }
         },
         "sv" : {
@@ -21758,7 +21758,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đã đánh dấu %1$@. Đây là %2$lld trên 100."
+            "value" : "Đã đánh dấu %1$@. Đây là sai lầm thứ %2$lld trên 100."
           }
         },
         "zh-Hans" : {
@@ -21770,7 +21770,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "已勾選%1$@，這是100個中的第%2$lld個。"
+            "value" : "已勾選%1$@，這是 100 個中的第 %2$lld 個。"
           }
         }
       }
@@ -21786,7 +21786,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ohlédnutí tento týden"
+            "value" : "Reflexe tento týden"
           }
         },
         "da" : {
@@ -21804,13 +21804,13 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Αναστοχασμοί της εβδομάδας"
+            "value" : "Ανασκοπήσεις της εβδομάδας"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "This Week’s Reflections"
+            "value" : "This Week's Reflections"
           }
         },
         "en-GB" : {
@@ -21864,19 +21864,19 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Reflecties van deze week"
+            "value" : "Terugblikken van deze week"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Refleksje z tego tygodnia"
+            "value" : "Retrospektywy z tego tygodnia"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Reflexões da semana"
+            "value" : "Retrospectivas da semana"
           }
         },
         "ru" : {
@@ -21900,7 +21900,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bu haftanın değerlendirmeleri"
+            "value" : "Bu haftanın geri bakışları"
           }
         },
         "vi" : {
@@ -21918,7 +21918,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "本週復盤"
+            "value" : "本週回顧"
           }
         }
       }
@@ -21934,7 +21934,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Řekne ti, kolik ohlédnutí jsi tento týden napsal."
+            "value" : "Řekne vám, kolik reflexí jste tento týden napsali."
           }
         },
         "da" : {
@@ -21952,7 +21952,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Σου λέει πόσους αναστοχασμούς έγραψες αυτή την εβδομάδα."
+            "value" : "Σας λέει πόσες ανασκοπήσεις γράψατε αυτή την εβδομάδα."
           }
         },
         "en" : {
@@ -22012,19 +22012,19 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Vertelt hoeveel reflecties je deze week hebt geschreven."
+            "value" : "Vertelt hoeveel terugblikken je deze week hebt geschreven."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mówi, ile refleksji napisałeś w tym tygodniu."
+            "value" : "Mówi, ile retrospektyw masz z tego tygodnia."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mostra quantas reflexões você escreveu nesta semana."
+            "value" : "Mostra quantas retrospectivas você escreveu nesta semana."
           }
         },
         "ru" : {
@@ -22048,13 +22048,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bu hafta kaç değerlendirme yazdığını söyler."
+            "value" : "Bu hafta kaç geri bakış yazdığınızı söyler."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Cho biết tuần này bạn đã viết bao nhiêu phần nhìn lại."
+            "value" : "Cho biết tuần này bạn đã viết bao nhiêu bài nhìn lại."
           }
         },
         "zh-Hans" : {
@@ -22066,7 +22066,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "告訴你本週寫了多少則復盤。"
+            "value" : "告訴你本週寫了多少則回顧。"
           }
         }
       }
@@ -22082,7 +22082,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ohlédnutí tento týden: %lld."
+            "value" : "Reflexe tento týden: %lld."
           }
         },
         "da" : {
@@ -22100,7 +22100,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Αναστοχασμοί αυτή την εβδομάδα: %lld."
+            "value" : "Ανασκοπήσεις αυτή την εβδομάδα: %lld."
           }
         },
         "en" : {
@@ -22160,19 +22160,19 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Reflecties deze week: %lld."
+            "value" : "Terugblikken deze week: %lld."
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Refleksje w tym tygodniu: %lld."
+            "value" : "Retrospektywy w tym tygodniu: %lld."
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Reflexões nesta semana: %lld."
+            "value" : "Retrospectivas nesta semana: %lld."
           }
         },
         "ru" : {
@@ -22196,13 +22196,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bu haftaki değerlendirmeler: %lld."
+            "value" : "Bu haftaki geri bakışlar: %lld."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tuần này bạn đã viết %lld phần nhìn lại."
+            "value" : "Tuần này bạn đã viết %lld bài nhìn lại."
           }
         },
         "zh-Hans" : {
@@ -22214,7 +22214,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "本週寫了%lld則復盤。"
+            "value" : "本週寫了 %lld 則回顧。"
           }
         }
       }
@@ -22225,7 +22225,7 @@
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mistake of the day"
+            "value" : "Today's Mistake notifications"
           }
         },
         "ja" : {
@@ -22243,7 +22243,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "每日錯誤提醒"
+            "value" : "今日錯誤通知"
           }
         },
         "de" : {
@@ -22255,37 +22255,37 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Erreur du jour"
+            "value" : "Notification de l'erreur du jour"
           }
         },
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Error del día"
+            "value" : "Notificación del error del día"
           }
         },
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Errore del giorno"
+            "value" : "Notifica dell'errore del giorno"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Erro do dia"
+            "value" : "Notificação do erro do dia"
           }
         },
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ошибка дня"
+            "value" : "Уведомление «Ошибка дня»"
           }
         },
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Fout van de dag"
+            "value" : "Melding met de fout van de dag"
           }
         },
         "sv" : {
@@ -22297,67 +22297,67 @@
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dagens feil"
+            "value" : "Varsel om dagens feil"
           }
         },
         "da" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dagens fejl"
+            "value" : "Notifikation om dagens fejl"
           }
         },
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Päivän virhe"
+            "value" : "Ilmoitus päivän virheestä"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Błąd dnia"
+            "value" : "Powiadomienia z błędem dnia"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chyba dne"
+            "value" : "Oznámení s chybou dne"
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Λάθος της ημέρας"
+            "value" : "Ειδοποίηση για το λάθος της ημέρας"
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Günün hatası"
+            "value" : "Günün hatası bildirimi"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kesalahan hari ini"
+            "value" : "Notifikasi kesalahan hari ini"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lỗi của ngày"
+            "value" : "Thông báo sai lầm hôm nay"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ข้อผิดพลาดประจำวัน"
+            "value" : "แจ้งเตือนข้อพลาดวันนี้"
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "خطأ اليوم"
+            "value" : "إشعار «خطأ اليوم»"
           }
         },
         "en-GB" : {
@@ -22404,7 +22404,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Une erreur par jour, à l’heure de votre choix."
+            "value" : "Une erreur par jour, à l'heure de votre choix."
           }
         },
         "es" : {
@@ -22416,7 +22416,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Un errore al giorno, all’ora che scegli tu."
+            "value" : "Un errore al giorno, all'ora che scegli tu."
           }
         },
         "pt-BR" : {
@@ -22464,7 +22464,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Jeden błąd dziennie, o wybranej przez Ciebie porze."
+            "value" : "Jeden błąd dziennie, o wybranej przez ciebie porze."
           }
         },
         "cs" : {
@@ -22488,19 +22488,19 @@
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Satu kesalahan sehari, pada waktu yang Anda pilih."
+            "value" : "Satu kesalahan sehari, pada waktu yang kamu pilih."
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mỗi ngày một lỗi, vào giờ bạn chọn."
+            "value" : "Mỗi ngày nhắc bạn một sai lầm vào giờ đã chọn."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "วันละหนึ่งข้อ ในเวลาที่คุณเลือก"
+            "value" : "แจ้งเตือนข้อพลาดวันละหนึ่งข้อ ตามเวลาที่ตั้งไว้"
           }
         },
         "ar" : {
@@ -22553,7 +22553,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widget d’écran d’accueil"
+            "value" : "Widget d'écran d'accueil"
           }
         },
         "es" : {
@@ -22792,13 +22792,13 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Thêm lỗi của riêng bạn"
+            "value" : "Tự ghi sai lầm của bạn"
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "เพิ่มข้อผิดพลาดของคุณเอง"
+            "value" : "เพิ่มข้อพลาดของคุณเอง"
           }
         },
         "ar" : {
@@ -22851,7 +22851,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Notez une erreur absente de la liste et faites-en le bilan."
+            "value" : "Notez une erreur absente de la liste et faites-en la rétro."
           }
         },
         "es" : {
@@ -22863,7 +22863,7 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Scrivi un errore che non è nell’elenco e riflettici su."
+            "value" : "Scrivi un errore che non è nell'elenco e riflettici su."
           }
         },
         "pt-BR" : {
@@ -22881,7 +22881,7 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Noteer een fout die niet in de lijst staat en reflecteer erop."
+            "value" : "Noteer een fout die niet in de lijst staat en blik erop terug."
           }
         },
         "sv" : {
@@ -22917,19 +22917,19 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Zapište si chybu, která v seznamu není, a zamyslete se nad ní."
+            "value" : "Zapište si chybu, která v seznamu není, a napište k ní reflexi."
           }
         },
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Γράψτε ένα λάθος που δεν υπάρχει στη λίστα και αναλογιστείτε το."
+            "value" : "Γράψτε ένα λάθος που δεν υπάρχει στη λίστα και κάντε την ανασκόπησή του."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Listede olmayan bir hatayı yazın ve üzerine düşünün."
+            "value" : "Listede olmayan bir hatayı yazın ve geri bakış yapın."
           }
         },
         "id" : {
@@ -22941,19 +22941,19 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ghi lại một lỗi không có trong danh sách và suy ngẫm về nó."
+            "value" : "Ghi lại sai lầm của bạn không có trong danh sách và nhìn lại nó."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "จดข้อผิดพลาดที่ไม่มีในรายการแล้วทบทวน"
+            "value" : "จดข้อพลาดที่ไม่มีในรายการแล้วทบทวน"
           }
         },
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "اكتب خطأً غير موجود في القائمة وتأمّل فيه."
+            "value" : "اكتب خطأً غير موجود في القائمة واكتب مراجعتك له."
           }
         },
         "en-GB" : {
@@ -23251,7 +23251,7 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Bildirimler kapalı. Ayarlar’dan açın."
+            "value" : "Bildirimler kapalı. Ayarlar'dan açın."
           }
         },
         "vi" : {
@@ -23280,13 +23280,13 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "خطأ واحد كل صباح يوم عمل"
+            "value" : "إشعار بخطأ كل صباح في أيام العمل"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chyba na každé všední ráno"
+            "value" : "Oznámení s chybou každé všední ráno"
           }
         },
         "da" : {
@@ -23352,7 +23352,7 @@
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "平日の朝に失敗談を1つ"
+            "value" : "平日の朝のミス通知"
           }
         },
         "ko" : {
@@ -23388,7 +23388,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ошибка дня по будням"
+            "value" : "Ошибка дня утром по будням"
           }
         },
         "sv" : {
@@ -23400,7 +23400,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ข้อผิดพลาดยามเช้าวันทำงาน"
+            "value" : "แจ้งเตือนข้อพลาดเช้าวันทำงาน"
           }
         },
         "tr" : {
@@ -23424,7 +23424,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "平日早晨推送一個錯誤"
+            "value" : "平日早晨的錯誤通知"
           }
         }
       }
@@ -23441,7 +23441,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dnešní chyba %@"
+            "value" : "Chyba dne %@"
           }
         },
         "da" : {
@@ -23459,13 +23459,13 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Το σημερινό λάθος %@"
+            "value" : "Το λάθος της ημέρας %@"
           }
         },
         "en" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Today’s mistake %@"
+            "value" : "Today's Mistake %@"
           }
         },
         "en-GB" : {
@@ -23477,7 +23477,7 @@
         "es" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "El error de hoy %@"
+            "value" : "Error del día %@"
           }
         },
         "fi" : {
@@ -23489,7 +23489,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L’erreur du jour %@"
+            "value" : "L'erreur du jour %@"
           }
         },
         "id" : {
@@ -23501,13 +23501,13 @@
         "it" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "L’errore di oggi %@"
+            "value" : "Errore del giorno %@"
           }
         },
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "今日の失敗 %@"
+            "value" : "今日のミス %@"
           }
         },
         "ko" : {
@@ -23525,19 +23525,19 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "De fout van vandaag %@"
+            "value" : "Fout van de dag %@"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dzisiejszy błąd %@"
+            "value" : "Błąd dnia %@"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "O erro de hoje %@"
+            "value" : "Erro do dia %@"
           }
         },
         "ru" : {
@@ -23555,7 +23555,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ข้อผิดพลาดวันนี้ %@"
+            "value" : "ข้อพลาดวันนี้ %@"
           }
         },
         "tr" : {
@@ -23620,7 +23620,7 @@
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voyez chaque jour une erreur et quoi faire à la place, sur l’écran d’accueil."
+            "value" : "Voyez chaque jour une erreur et ce qu'il faut faire à la place, sur l'écran d'accueil."
           }
         },
         "es" : {
@@ -23692,13 +23692,13 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Δες κάθε μέρα ένα λάθος και τι να κάνεις αντί γι’ αυτό, στην οθόνη Αφετηρίας."
+            "value" : "Δείτε κάθε μέρα ένα λάθος και τι να κάνετε αντί γι’ αυτό, στην οθόνη Αφετηρίας."
           }
         },
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Her gün bir hatayı ve yerine ne yapacağını Ana Ekran’da gör."
+            "value" : "Her gün bir hatayı ve yerine ne yapacağınızı Ana Ekran'da görün."
           }
         },
         "id" : {
@@ -23710,13 +23710,13 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Mỗi ngày xem một lỗi và cách làm đúng ngay trên Màn hình chính."
+            "value" : "Mỗi ngày xem một sai lầm và việc nên làm thay thế ngay trên Màn hình chính."
           }
         },
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ดูข้อผิดพลาดวันละหนึ่งข้อพร้อมวิธีที่ควรทำแทนบนหน้าจอโฮม"
+            "value" : "ดูข้อพลาดวันละหนึ่งข้อพร้อมวิธีที่ควรทำแทนบนหน้าจอโฮม"
           }
         },
         "ar" : {

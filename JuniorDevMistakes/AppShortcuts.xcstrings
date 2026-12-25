@@ -12,7 +12,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Chyba dne v ${applicationName}"
+            "value" : "Chyba dne v aplikaci ${applicationName}"
           }
         },
         "da" : {
@@ -48,7 +48,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Päivän virhe ${applicationName}issa"
+            "value" : "Päivän virhe sovelluksessa ${applicationName}"
           }
         },
         "fr" : {
@@ -120,7 +120,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ข้อผิดพลาดวันนี้ใน ${applicationName}"
+            "value" : "ข้อพลาดวันนี้ใน ${applicationName}"
           }
         },
         "tr" : {
@@ -132,7 +132,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lỗi hôm nay trong ${applicationName}"
+            "value" : "Sai lầm hôm nay trong ${applicationName}"
           }
         },
         "zh-Hans" : {
@@ -160,7 +160,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Přečti mi chybu z ${applicationName}"
+            "value" : "Přečti mi chybu z aplikace ${applicationName}"
           }
         },
         "da" : {
@@ -196,7 +196,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lue minulle virhe ${applicationName}ista"
+            "value" : "Lue minulle virhe sovelluksesta ${applicationName}"
           }
         },
         "fr" : {
@@ -268,7 +268,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "อ่านข้อผิดพลาดจาก ${applicationName} ให้ฟัง"
+            "value" : "อ่านข้อพลาดจาก ${applicationName} ให้ฟัง"
           }
         },
         "tr" : {
@@ -280,7 +280,7 @@
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Đọc cho tôi một lỗi từ ${applicationName}"
+            "value" : "Đọc cho tôi một sai lầm từ ${applicationName}"
           }
         },
         "zh-Hans" : {
@@ -308,7 +308,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Napiš ohlédnutí v ${applicationName}"
+            "value" : "Napiš reflexi v aplikaci ${applicationName}"
           }
         },
         "da" : {
@@ -326,7 +326,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Γράψε αναστοχασμό στο ${applicationName}"
+            "value" : "Γράψε ανασκόπηση στο ${applicationName}"
           }
         },
         "en-GB" : {
@@ -344,7 +344,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kirjoita pohdinta ${applicationName}ssa"
+            "value" : "Kirjoita pohdinta sovelluksessa ${applicationName}"
           }
         },
         "fr" : {
@@ -386,19 +386,19 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Schrijf een reflectie in ${applicationName}"
+            "value" : "Schrijf een terugblik in ${applicationName}"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Napisz refleksję w ${applicationName}"
+            "value" : "Napisz retrospektywę w ${applicationName}"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Escreva uma reflexão no ${applicationName}"
+            "value" : "Escreva uma retrospectiva no ${applicationName}"
           }
         },
         "ru" : {
@@ -422,13 +422,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "${applicationName} ile değerlendirme yaz"
+            "value" : "${applicationName} ile geri bakış yaz"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Viết nhìn lại trong ${applicationName}"
+            "value" : "Viết bài nhìn lại trong ${applicationName}"
           }
         },
         "zh-Hans" : {
@@ -440,7 +440,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在${applicationName}寫復盤"
+            "value" : "在${applicationName}寫回顧"
           }
         }
       }
@@ -456,7 +456,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Přidej ohlédnutí k ${mistake} v ${applicationName}"
+            "value" : "Přidej reflexi k ${mistake} v aplikaci ${applicationName}"
           }
         },
         "da" : {
@@ -474,7 +474,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Πρόσθεσε αναστοχασμό για ${mistake} στο ${applicationName}"
+            "value" : "Πρόσθεσε ανασκόπηση για ${mistake} στο ${applicationName}"
           }
         },
         "en-GB" : {
@@ -492,7 +492,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Lisää pohdinta virheestä ${mistake} ${applicationName}ssa"
+            "value" : "Lisää pohdinta virheestä ${mistake} sovelluksessa ${applicationName}"
           }
         },
         "fr" : {
@@ -534,19 +534,19 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Voeg een reflectie toe bij ${mistake} in ${applicationName}"
+            "value" : "Voeg een terugblik toe bij ${mistake} in ${applicationName}"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Dodaj refleksję do ${mistake} w ${applicationName}"
+            "value" : "Dodaj retrospektywę do ${mistake} w ${applicationName}"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Adicione uma reflexão sobre ${mistake} no ${applicationName}"
+            "value" : "Adicione uma retrospectiva sobre ${mistake} no ${applicationName}"
           }
         },
         "ru" : {
@@ -570,13 +570,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "${applicationName} içinde ${mistake} için değerlendirme ekle"
+            "value" : "${applicationName} içinde ${mistake} için geri bakış ekle"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Thêm nhìn lại cho ${mistake} trong ${applicationName}"
+            "value" : "Thêm bài nhìn lại cho ${mistake} trong ${applicationName}"
           }
         },
         "zh-Hans" : {
@@ -588,7 +588,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "在${applicationName}為${mistake}寫復盤"
+            "value" : "在${applicationName}為${mistake}寫回顧"
           }
         }
       }
@@ -598,13 +598,13 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "حدّد خطأً في ${applicationName}"
+            "value" : "حدّد خطأً مررت به في ${applicationName}"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Odškrtni chybu v ${applicationName}"
+            "value" : "Odškrtni zažitou chybu v aplikaci ${applicationName}"
           }
         },
         "da" : {
@@ -622,7 +622,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Σημείωσε ένα λάθος στο ${applicationName}"
+            "value" : "Σημείωσε ένα λάθος που έζησα στο ${applicationName}"
           }
         },
         "en-GB" : {
@@ -640,13 +640,13 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Merkitse virhe ${applicationName}ssa"
+            "value" : "Merkitse koettu virhe sovelluksessa ${applicationName}"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Coche une erreur dans ${applicationName}"
+            "value" : "Coche une erreur vécue dans ${applicationName}"
           }
         },
         "id" : {
@@ -712,7 +712,7 @@
         "th" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ติ๊กข้อผิดพลาดใน ${applicationName}"
+            "value" : "ติ๊กข้อพลาดใน ${applicationName}"
           }
         },
         "tr" : {
@@ -746,13 +746,13 @@
         "ar" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "ارتكبت ${mistake} في ${applicationName}"
+            "value" : "مررت بخطأ ${mistake} في ${applicationName}"
           }
         },
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Udělal jsem ${mistake} v ${applicationName}"
+            "value" : "Stalo se mi ${mistake} v aplikaci ${applicationName}"
           }
         },
         "da" : {
@@ -770,7 +770,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Έκανα ${mistake} στο ${applicationName}"
+            "value" : "Έζησα το λάθος ${mistake} στο ${applicationName}"
           }
         },
         "en-GB" : {
@@ -788,19 +788,19 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tein virheen ${mistake} ${applicationName}ssa"
+            "value" : "Tein virheen ${mistake} sovelluksessa ${applicationName}"
           }
         },
         "fr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "J’ai fait ${mistake} dans ${applicationName}"
+            "value" : "J'ai vécu ${mistake} dans ${applicationName}"
           }
         },
         "id" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Aku melakukan ${mistake} di ${applicationName}"
+            "value" : "Aku mengalami ${mistake} di ${applicationName}"
           }
         },
         "it" : {
@@ -830,13 +830,13 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ik maakte ${mistake} in ${applicationName}"
+            "value" : "Ik heb ${mistake} meegemaakt in ${applicationName}"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Popełniłem ${mistake} w ${applicationName}"
+            "value" : "Zdarzyło mi się ${mistake} w ${applicationName}"
           }
         },
         "pt-BR" : {
@@ -848,7 +848,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Я совершил ${mistake} в ${applicationName}"
+            "value" : "Со мной было ${mistake} в ${applicationName}"
           }
         },
         "sv" : {
@@ -900,7 +900,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Kolik ohlédnutí tento týden v ${applicationName}"
+            "value" : "Kolik reflexí tento týden v aplikaci ${applicationName}"
           }
         },
         "da" : {
@@ -918,7 +918,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Πόσοι αναστοχασμοί αυτή την εβδομάδα στο ${applicationName}"
+            "value" : "Πόσες ανασκοπήσεις αυτή την εβδομάδα στο ${applicationName}"
           }
         },
         "en-GB" : {
@@ -936,7 +936,7 @@
         "fi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Montako pohdintaa tällä viikolla ${applicationName}ssa"
+            "value" : "Montako pohdintaa tällä viikolla sovelluksessa ${applicationName}"
           }
         },
         "fr" : {
@@ -978,19 +978,19 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Hoeveel reflecties deze week in ${applicationName}"
+            "value" : "Hoeveel terugblikken deze week in ${applicationName}"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ile refleksji w tym tygodniu w ${applicationName}"
+            "value" : "Ile retrospektyw w tym tygodniu w ${applicationName}"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Quantas reflexões nesta semana no ${applicationName}"
+            "value" : "Quantas retrospectivas nesta semana no ${applicationName}"
           }
         },
         "ru" : {
@@ -1014,13 +1014,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "${applicationName} bu hafta kaç değerlendirme"
+            "value" : "${applicationName} bu hafta kaç geri bakış"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Tuần này có bao nhiêu nhìn lại trong ${applicationName}"
+            "value" : "Tuần này có bao nhiêu bài nhìn lại trong ${applicationName}"
           }
         },
         "zh-Hans" : {
@@ -1032,7 +1032,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "${applicationName}本週寫了幾則復盤"
+            "value" : "${applicationName}本週寫了幾則回顧"
           }
         }
       }
@@ -1048,7 +1048,7 @@
         "cs" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "${applicationName}, ohlédnutí tento týden"
+            "value" : "${applicationName}, reflexe tento týden"
           }
         },
         "da" : {
@@ -1066,7 +1066,7 @@
         "el" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "${applicationName}, αναστοχασμοί εβδομάδας"
+            "value" : "${applicationName}, ανασκοπήσεις εβδομάδας"
           }
         },
         "en-GB" : {
@@ -1126,19 +1126,19 @@
         "nl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "${applicationName}, reflecties van deze week"
+            "value" : "${applicationName}, terugblikken van deze week"
           }
         },
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "${applicationName}, refleksje z tygodnia"
+            "value" : "${applicationName}, retrospektywy z tego tygodnia"
           }
         },
         "pt-BR" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "${applicationName}, reflexões da semana"
+            "value" : "${applicationName}, retrospectivas da semana"
           }
         },
         "ru" : {
@@ -1162,13 +1162,13 @@
         "tr" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "${applicationName} bu haftanın değerlendirmeleri"
+            "value" : "${applicationName} bu haftanın geri bakışları"
           }
         },
         "vi" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "${applicationName} nhìn lại tuần này"
+            "value" : "Bài nhìn lại tuần này trong ${applicationName}"
           }
         },
         "zh-Hans" : {
@@ -1180,7 +1180,7 @@
         "zh-Hant" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "${applicationName}本週復盤"
+            "value" : "${applicationName}本週回顧"
           }
         }
       }
