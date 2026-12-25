@@ -22613,7 +22613,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Widżet na ekranie początkowym"
+            "value" : "Widżet na ekranie głównym"
           }
         },
         "cs" : {
@@ -23680,7 +23680,7 @@
         "pl" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Codziennie jeden błąd i co zrobić zamiast niego, na ekranie początkowym."
+            "value" : "Codziennie jeden błąd i co zrobić zamiast niego, na ekranie głównym."
           }
         },
         "cs" : {
