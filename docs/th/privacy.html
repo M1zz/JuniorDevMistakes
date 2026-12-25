@@ -75,11 +75,27 @@
 
 <div class="container">
   <h1>นโยบายความเป็นส่วนตัว</h1>
-  <p class="updated">อัปเดตล่าสุด: กุมภาพันธ์ 2569</p>
+  <p class="updated">อัปเดตล่าสุด: 2026-12-25</p>
 
   <p>แอป 100 ข้อพลาด (ต่อไปนี้เรียกว่า &quot;แอป&quot;) ให้ความสำคัญกับข้อมูลส่วนบุคคลของผู้ใช้ นโยบายนี้อธิบายว่าแอปเก็บข้อมูลอะไรบ้างและใช้อย่างไร</p>
 
-  <h2>ข้อมูลที่เก็บรวบรวม</h2>
+  <!--leeokit:privacy mode=kit updated=2026-12-25-->
+<h2>ข้อมูลที่ส่งถึงผู้พัฒนา</h2>
+<p>เพื่อให้ทราบว่ามีคนใช้แอปกี่คนและเพื่อแก้ไขข้อผิดพลาด แอปจะส่งข้อมูลด้านล่างไปยังพื้นที่จัดเก็บ Apple iCloud (CloudKit) ของผู้พัฒนา โดยส่งเฉพาะเมื่ออุปกรณ์ลงชื่อเข้าใช้ iCloud อยู่ และมีเพียงผู้พัฒนาเท่านั้นที่อ่าน</p>
+<ul>
+  <li><strong>บันทึกการเปิดแอป</strong> (วันละครั้ง): เวลาที่เปิดแอป เวอร์ชันแอป ประเภทอุปกรณ์ และหมายเลขสุ่มที่สร้างขึ้นตอนติดตั้ง</li>
+  <li><strong>บันทึกการใช้งาน</strong>: วันที่ติดตั้ง จำนวนครั้งที่เปิดแอป ฟีเจอร์และหน้าจอที่ใช้ (รวมถึงหน้าซื้อ) และจำนวนครั้ง เวอร์ชันระบบ การตั้งค่าภาษาและภูมิภาค</li>
+  <li><strong>บันทึกข้อผิดพลาด</strong>: ข้อมูลทางเทคนิคเมื่อแอปค้างหรือปิดตัว ประเภทอุปกรณ์ เวอร์ชันแอปและระบบ</li>
+  <li><strong>ความคิดเห็นที่คุณส่งเอง</strong>: ข้อความที่เขียน รูปที่แนบ ชื่อและอีเมลสำหรับตอบกลับ (เฉพาะเมื่อกรอก) เวอร์ชันแอปและระบบ ประเภทอุปกรณ์ และภาษา จะส่งเมื่อคุณแตะส่งเท่านั้น</li>
+  <li><strong>ของขวัญและคูปอง</strong> (เฉพาะเมื่อแอปมีฟีเจอร์นี้และคุณใช้): รหัสของขวัญหรือคูปอง และหมายเลขธุรกรรมของ App Store</li>
+</ul>
+<p>ในเวอร์ชันที่มีหน้า “ข้อมูลของฉันอยู่ที่ไหน” ในการตั้งค่าของแอป คุณหยุดการส่งบันทึกการใช้งานและบันทึกข้อผิดพลาดได้โดยปิด “ส่งข้อมูลเพื่อช่วยปรับปรุงแอป” ส่วนบันทึกการเปิดแอปจะยังคงส่งต่อไป</p>
+<p>หมายเลขสุ่มจะเปลี่ยนเมื่อติดตั้งแอปใหม่ หมายเลขนิรนามที่ Apple ใส่เมื่อบันทึกลง iCloud ก็จะถูกเก็บไว้ด้วย จึงเชื่อมโยงความคิดเห็นจากคนเดียวกันได้ แต่ไม่ทำให้ทราบชื่อหรือบัญชี Apple ของคุณ</p>
+<p>สิ่งที่คุณสร้างในแอปไม่รวมอยู่ในบันทึกที่ส่งโดยอัตโนมัติ ข้อมูลเหล่านี้ไม่ถูกใช้เพื่อการโฆษณาหรือการติดตาม และไม่ถูกขายหรือส่งต่อให้บริษัทอื่น</p>
+<p>หากต้องการให้ลบความคิดเห็นที่ส่งไปแล้ว โปรดแจ้งตามช่องทางติดต่อในนโยบายนี้</p>
+<!--/leeokit:privacy-->
+
+<h2>ข้อมูลที่เก็บรวบรวม</h2>
   <p>แอปจัดเก็บข้อมูลต่อไปนี้ไว้ในอุปกรณ์ของผู้ใช้เท่านั้น:</p>
   <ul>
     <li>สถานะการทำเช็กลิสต์ (ข้อพลาดข้อใดที่ติ๊กไว้แล้ว)</li>
@@ -91,10 +107,10 @@
 
   <h2>ข้อมูลที่ไม่เก็บรวบรวม</h2>
   <ul>
-    <li>ข้อมูลที่ระบุตัวบุคคลได้ เช่น ชื่อ อีเมล และหมายเลขโทรศัพท์</li>
+    <li>ข้อมูลที่ระบุตัวบุคคลได้ เช่น ชื่อ อีเมล และหมายเลขโทรศัพท์ (ยกเว้นที่คุณกรอกเองในความคิดเห็น)</li>
     <li>ข้อมูลตำแหน่งที่ตั้ง</li>
     <li>สิทธิ์เข้าถึงอุปกรณ์ เช่น รายชื่อติดต่อ กล้อง และไมโครโฟน</li>
-    <li>ข้อมูลวิเคราะห์การใช้งานหรือการติดตามเพื่อโฆษณา</li>
+    <li>ข้อมูลการติดตามเพื่อโฆษณา</li>
   </ul>
 
   <h2>การแบ่งปันกับบุคคลที่สาม</h2>
@@ -116,7 +132,7 @@
   <p>หากนโยบายความเป็นส่วนตัวมีการเปลี่ยนแปลง เราจะอัปเดตในหน้านี้ ส่วนการเปลี่ยนแปลงที่สำคัญจะแจ้งผ่านการอัปเดตแอป</p>
 
   <h2>ติดต่อสอบถาม</h2>
-  <p>หากมีข้อสงสัยเกี่ยวกับข้อมูลส่วนบุคคล โปรดติดต่อผ่านช่องทางติดต่อในหน้าผู้พัฒนาบน App Store</p>
+  <p>leeo@kakao.com</p>
 </div>
 <div class="doc-langs"><div class="langs"><a href="../ko/privacy.html" hreflang="ko" lang="ko">한국어</a> <a href="../en/privacy.html" hreflang="en" lang="en">English</a> <a href="../en-GB/privacy.html" hreflang="en-GB" lang="en-GB">English (UK)</a> <a href="../zh-Hans/privacy.html" hreflang="zh-Hans" lang="zh-Hans">简体中文</a> <a href="../zh-Hant/privacy.html" hreflang="zh-Hant" lang="zh-Hant">繁體中文</a> <a href="../ja/privacy.html" hreflang="ja" lang="ja">日本語</a> <a href="../ru/privacy.html" hreflang="ru" lang="ru">Русский</a> <a href="../es/privacy.html" hreflang="es" lang="es">Español</a> <a href="../de/privacy.html" hreflang="de" lang="de">Deutsch</a> <a href="../fr/privacy.html" hreflang="fr" lang="fr">Français</a> <a href="../it/privacy.html" hreflang="it" lang="it">Italiano</a> <a href="../pt-BR/privacy.html" hreflang="pt-BR" lang="pt-BR">Português (Brasil)</a> <a href="../th/privacy.html" hreflang="th" lang="th" class="cur" aria-current="true">ไทย</a> <a href="../vi/privacy.html" hreflang="vi" lang="vi">Tiếng Việt</a> <a href="../cs/privacy.html" hreflang="cs" lang="cs">Čeština</a> <a href="../da/privacy.html" hreflang="da" lang="da">Dansk</a> <a href="../el/privacy.html" hreflang="el" lang="el">Ελληνικά</a> <a href="../fi/privacy.html" hreflang="fi" lang="fi">Suomi</a> <a href="../id/privacy.html" hreflang="id" lang="id">Bahasa Indonesia</a> <a href="../nb/privacy.html" hreflang="nb" lang="nb">Norsk bokmål</a> <a href="../nl/privacy.html" hreflang="nl" lang="nl">Nederlands</a> <a href="../pl/privacy.html" hreflang="pl" lang="pl">Polski</a> <a href="../sv/privacy.html" hreflang="sv" lang="sv">Svenska</a> <a href="../tr/privacy.html" hreflang="tr" lang="tr">Türkçe</a> <a href="../ar/privacy.html" hreflang="ar" lang="ar">العربية</a></div></div>
 </body>
