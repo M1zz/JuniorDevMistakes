@@ -293,13 +293,14 @@ struct JuniorDevMistakesShortcuts: AppShortcutsProvider {
     static var appShortcuts: [AppShortcut] {
         AppShortcut(
             intent: DailyMistakeIntent(),
-            phrases: ["Today’s mistake in \(.applicationName)", "Read me a mistake from \(.applicationName)"],
+            phrases: ["Tell me today’s mistake from \(.applicationName)", "Today’s mistake in \(.applicationName)", "Read me a mistake from \(.applicationName)"],
             shortTitle: "Today’s Mistake",
             systemImageName: "lightbulb"
         )
         AppShortcut(
             intent: LogRetroIntent(),
             phrases: [
+                "Write a new reflection in \(.applicationName)",
                 "Write a reflection in \(.applicationName)",
                 "Add a reflection for \(\.$mistake) in \(.applicationName)"
             ],
@@ -309,6 +310,7 @@ struct JuniorDevMistakesShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: CheckMistakeIntent(),
             phrases: [
+                "Check off a mistake I’ve made in \(.applicationName)",
                 "Check off a mistake in \(.applicationName)",
                 "I made \(\.$mistake) in \(.applicationName)"
             ],
@@ -318,6 +320,7 @@ struct JuniorDevMistakesShortcuts: AppShortcutsProvider {
         AppShortcut(
             intent: WeeklyRetroCountIntent(),
             phrases: [
+                "How many reflections have I written this week in \(.applicationName)",
                 "How many reflections this week in \(.applicationName)",
                 "\(.applicationName) reflections this week"
             ],
