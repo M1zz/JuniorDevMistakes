@@ -1,5 +1,157 @@
 # 실수 100 릴리즈 노트
 
+## 2026.52.2
+
+### 앱스토어 (한국어)
+
+PRO를 쓰면 설정에서 내 회원 카드를 볼 수 있어요
+Siri에게 더 자연스러운 말로 부탁할 수 있어요
+문구를 더 읽기 쉽게 다듬었어요
+
+### App Store (en)
+
+PRO members can see their member card in Settings
+Ask Siri with more natural phrases
+Wording is clearer throughout the app
+
+### App Store (en-GB)
+
+PRO members can see their member card in Settings
+Ask Siri with more natural phrases
+Wording is clearer throughout the app
+
+### App Store (zh-Hans)
+
+PRO 用户可在设置里查看我的会员卡
+可以用更自然的说法吩咐 Siri
+应用里的文字更通顺易读
+
+### App Store (zh-Hant)
+
+PRO 使用者可在設定裡查看我的會員卡
+可以用更自然的說法請 Siri 幫忙
+App 裡的文字更通順好讀
+
+### App Store (ja)
+
+PROの方は設定でメンバーカードを見られます
+Siriにもっと自然な言い方で頼めます
+アプリの文章を読みやすく整えました
+
+### App Store (Russian)
+
+С PRO карта участника видна в настройках
+Просите Siri более естественными фразами
+Тексты в приложении стали понятнее
+
+### App Store (Spanish)
+
+Con PRO, ves tu tarjeta de miembro en Ajustes
+Pídeselo a Siri con frases más naturales
+Textos más claros en toda la app
+
+### App Store (German)
+
+Mit PRO siehst du deine Mitgliedskarte in den Einstellungen
+Siri versteht jetzt natürlichere Sätze
+Texte in der App sind klarer formuliert
+
+### App Store (French)
+
+Avec PRO, votre carte de membre est dans Réglages
+Parlez à Siri avec des phrases plus naturelles
+Des textes plus clairs dans toute l’app
+
+### App Store (Italian)
+
+Con PRO trovi la tua tessera nelle impostazioni
+Chiedi a Siri con frasi più naturali
+Testi più chiari in tutta l’app
+
+### App Store (pt-BR)
+
+No PRO, veja seu cartão de membro nos ajustes
+Peça à Siri com frases mais naturais
+Textos mais claros em todo o app
+
+### App Store (Thai)
+
+ผู้ใช้ PRO ดูบัตรสมาชิกได้ในการตั้งค่า
+สั่ง Siri ด้วยประโยคที่เป็นธรรมชาติขึ้น
+ข้อความในแอปอ่านง่ายขึ้น
+
+### App Store (Vietnamese)
+
+Người dùng PRO xem thẻ thành viên trong Cài đặt
+Nhờ Siri bằng những câu tự nhiên hơn
+Câu chữ trong ứng dụng dễ đọc hơn
+
+### App Store (Czech)
+
+S PRO najdete členskou kartu v nastavení
+Siri můžete žádat přirozenějšími větami
+Texty v aplikaci jsou srozumitelnější
+
+### App Store (Danish)
+
+Med PRO kan du se dit medlemskort i indstillinger
+Spørg Siri med mere naturlige sætninger
+Teksterne i appen er blevet tydeligere
+
+### App Store (Greek)
+
+Με το PRO βλέπετε την κάρτα μέλους στις ρυθμίσεις
+Ζητήστε το από το Siri με πιο φυσικές φράσεις
+Πιο καθαρά κείμενα σε όλη την εφαρμογή
+
+### App Store (Finnish)
+
+PRO-käyttäjä näkee jäsenkorttinsa asetuksissa
+Pyydä Siriltä luonnollisemmilla lauseilla
+Sovelluksen tekstit ovat selkeämpiä
+
+### App Store (Indonesian)
+
+Pengguna PRO bisa melihat kartu anggota di pengaturan
+Minta Siri dengan kalimat yang lebih alami
+Teks di aplikasi lebih mudah dibaca
+
+### App Store (Norwegian Bokmål)
+
+Med PRO ser du medlemskortet i innstillinger
+Spør Siri med mer naturlige setninger
+Tekstene i appen er blitt tydeligere
+
+### App Store (Dutch)
+
+Met PRO zie je je ledenkaart in de instellingen
+Vraag het Siri met natuurlijkere zinnen
+Duidelijkere teksten in de hele app
+
+### App Store (Polish)
+
+Z PRO zobaczysz kartę członkowską w ustawieniach
+Poproś Siri bardziej naturalnymi zdaniami
+Teksty w aplikacji są bardziej zrozumiałe
+
+### App Store (Swedish)
+
+Med PRO ser du ditt medlemskort i inställningarna
+Be Siri med mer naturliga meningar
+Texterna i appen har blivit tydligare
+
+### App Store (Turkish)
+
+PRO kullananlar üyelik kartını ayarlarda görür
+Siri’den daha doğal cümlelerle isteyin
+Uygulamadaki metinler daha anlaşılır
+
+### App Store (Arabic)
+
+يمكن لمستخدمي PRO رؤية بطاقة العضوية في الإعدادات
+اطلب من Siri بعبارات أقرب إلى كلامك
+نصوص التطبيق أوضح وأسهل في القراءة
+
 ## 2026.52.1
 
 ### 앱스토어 (한국어)
