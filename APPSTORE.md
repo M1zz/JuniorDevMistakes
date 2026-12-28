@@ -35,6 +35,7 @@
 처음 30개 실수(3개 분야)는 무료로 볼 수 있고, PRO로 업그레이드하면 100개 전체가 열립니다. PRO는 월간 또는 연간 구독(연간은 월간보다 최대 50% 저렴), 한 번 결제로 계속 쓰는 평생 이용권 중에서 고를 수 있습니다.
 
 월간·연간 구독은 현재 기간이 끝나기 24시간 전까지 해지하지 않으면 자동으로 갱신됩니다. 구독은 언제든 Apple ID 설정에서 관리하거나 해지할 수 있습니다.
+처음 구독하는 분은 연간 구독 첫 해를 할인된 가격으로 시작합니다.
 
 아프게 배우기 전에, 먼저 알고 더 빨리 성장하세요.
 
@@ -87,6 +88,7 @@ Your data syncs through iCloud (CloudKit) across iPhone, iPad, and Mac, so you c
 Try the first 30 mistakes (3 categories) for free. Upgrade to PRO to unlock all 100. PRO is available as a monthly or yearly subscription, with the yearly plan saving up to 50% compared to monthly, or as a one-time lifetime purchase.
 
 Monthly and yearly subscriptions renew automatically unless canceled at least 24 hours before the end of the current period. You can manage or cancel your subscription anytime in your Apple ID settings.
+New subscribers get their first year of the yearly plan at a reduced price.
 
 Don't wait to learn it the hard way. Know the mistakes early, learn from them, and grow faster as a developer.
 
@@ -139,6 +141,7 @@ Your data syncs through iCloud (CloudKit) across iPhone, iPad and Mac, so you ca
 Try the first 30 mistakes (3 categories) free of charge, then upgrade to PRO to unlock all 100. PRO is available as a monthly or yearly subscription, with the yearly plan saving up to 50% compared with monthly, or as a one-off lifetime purchase.
 
 Monthly and yearly subscriptions renew automatically unless cancelled at least 24 hours before the end of the current period. You can manage or cancel your subscription at any time in your Apple ID settings.
+New subscribers get their first year of the yearly plan at a reduced price.
 
 Don't wait to learn the hard way. Spot the mistakes early, learn from them and grow as a developer.
 
@@ -191,6 +194,7 @@ https://m1zz.github.io/JuniorDevMistakes/en-GB/index.html
 免费版可先体验前 30 个错误（3 个分类）。升级 PRO 即可解锁全部 100 个错误。PRO 提供月度订阅、年度订阅（比月度最多省 50%）和一次付费的终身买断。
 
 订阅会自动续订。如未在当前订阅期结束前至少 24 小时取消，将自动续订并扣费。你可以随时在 Apple ID 设置中管理或取消订阅。
+首次订阅的用户，年度订阅第一年享受优惠价。
 
 使用条款 (Terms of Use / EULA):
 https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -241,6 +245,7 @@ https://m1zz.github.io/JuniorDevMistakes/zh-Hans/index.html
 免費版可先體驗前 30 個錯誤（3 個分類）。升級 PRO 即可解鎖全部 100 個錯誤。PRO 提供月度訂閱、年度訂閱（比月度訂閱最多省 50%），以及一次付費的終身買斷。
 
 訂閱會自動續訂。若未在目前訂閱期間結束前至少 24 小時取消，將自動續訂並扣款。你可以隨時在 Apple ID 設定中管理或取消訂閱。
+首次訂閱的使用者，年度訂閱第一年享有優惠價。
 
 使用條款 (Terms of Use / EULA):
 https://www.apple.com/legal/internet-services/itunes/dev/stdeula/
@@ -291,6 +296,7 @@ https://m1zz.github.io/JuniorDevMistakes/zh-Hant/index.html
 最初の30個(3カテゴリ)は無料でお試しいただけます。PROにアップグレードすると、100個すべてのロックが解除されます。PROは月間または年間のサブスクリプション(年間プランは月間プランに比べて最大50%お得)と、1回のお支払いでずっと使える買い切りの永久利用権からお選びいただけます。
 
 月間・年間のサブスクリプションは、現在の期間が終了する24時間前までに解約しない限り、自動的に更新されます。サブスクリプションは、Apple IDの設定からいつでも管理・解約できます。
+はじめて登録する方は、年間プランの最初の1年を割引価格で始められます。
 
 痛い思いをして覚える前に、ミスを先に知って、そこから学んで、エンジニアとして一歩早く成長しましょう。
 
@@ -343,6 +349,7 @@ https://m1zz.github.io/JuniorDevMistakes/ja/index.html
 Первые 30 ошибок (3 категории) доступны бесплатно. С PRO открываются все 100. PRO можно оформить по месячной или годовой подписке (годовая выгоднее месячной до 50%) либо купить пожизненный доступ одним платежом.
 
 Месячная и годовая подписки продлеваются автоматически, если не отменить их минимум за 24 часа до окончания текущего периода. Управлять подпиской и отменить её можно в любой момент в настройках Apple ID.
+Новые подписчики получают первый год годовой подписки по сниженной цене.
 
 Не ждите, пока придётся учиться на собственных шишках. Узнайте об ошибках заранее и растите как разработчик быстрее.
 
@@ -395,6 +402,7 @@ Tus datos se sincronizan con iCloud (CloudKit) entre iPhone, iPad y Mac, así qu
 Prueba gratis los primeros 30 errores (3 categorías). Con PRO desbloqueas los 100. PRO está disponible como suscripción mensual o anual, con un ahorro de hasta 50% en el plan anual frente al mensual, o como acceso de por vida con un solo pago.
 
 Las suscripciones mensual y anual se renuevan automáticamente, a menos que las canceles al menos 24 horas antes de que termine el periodo actual. Puedes administrarlas o cancelarlas en cualquier momento en los ajustes de tu ID de Apple.
+Si te suscribes por primera vez, el primer año del plan anual tiene un precio reducido.
 
 No esperes a aprenderlo por las malas. Conoce los errores a tiempo, aprende de ellos y crece más rápido como desarrollador.
 
@@ -447,6 +455,7 @@ Deine Daten werden über iCloud (CloudKit) zwischen iPhone, iPad und Mac synchro
 Probiere die ersten 30 Fehler (3 Kategorien) kostenlos aus. Mit PRO schaltest du alle 100 frei. PRO gibt es als Monats- oder Jahresabo, wobei das Jahresabo im Vergleich zum Monatsabo bis zu 50 % spart, oder als einmaligen Lifetime-Kauf.
 
 Monats- und Jahresabos verlängern sich automatisch, sofern du sie nicht mindestens 24 Stunden vor Ende des laufenden Zeitraums kündigst. Du kannst dein Abo jederzeit in den Einstellungen deiner Apple-ID verwalten oder kündigen.
+Wer zum ersten Mal abonniert, erhält das erste Jahr des Jahresabos zum reduzierten Preis.
 
 Lerne nicht auf die harte Tour. Kenne die Fehler früh, lerne aus ihnen und wachse schneller als Entwickler.
 
@@ -499,6 +508,7 @@ Vos données se synchronisent via iCloud (CloudKit) entre iPhone, iPad et Mac : 
 Essayez gratuitement les 30 premières erreurs (3 catégories). PRO débloque les 100. PRO existe en abonnement mensuel ou annuel, avec jusqu'à 50 % d'économie sur l'annuel par rapport au mensuel, ou en accès à vie avec un seul paiement.
 
 Les abonnements mensuel et annuel se renouvellent automatiquement, sauf annulation au moins 24 heures avant la fin de la période en cours. Vous pouvez les gérer ou les annuler à tout moment dans les réglages de votre identifiant Apple.
+Les nouveaux abonnés bénéficient d'un prix réduit pour la première année de l'abonnement annuel.
 
 N'attendez pas d'apprendre à vos dépens. Découvrez les erreurs à temps, tirez-en des leçons et progressez plus vite en tant que développeur.
 
@@ -551,6 +561,7 @@ I tuoi dati si sincronizzano con iCloud (CloudKit) tra iPhone, iPad e Mac, così
 Prova gratis i primi 30 errori (3 categorie). Con PRO sblocchi tutti i 100. PRO è disponibile con abbonamento mensile o annuale, con un risparmio fino al 50% sul piano annuale rispetto al mensile, oppure con accesso a vita e un solo pagamento.
 
 Gli abbonamenti mensile e annuale si rinnovano automaticamente, a meno che non vengano annullati almeno 24 ore prima della fine del periodo in corso. Puoi gestirli o annullarli in qualsiasi momento nelle impostazioni del tuo ID Apple.
+Chi si abbona per la prima volta ha il primo anno del piano annuale a prezzo ridotto.
 
 Non aspettare di impararlo a tue spese. Conosci gli errori in tempo, impara da loro e cresci più in fretta come sviluppatore.
 
@@ -603,6 +614,7 @@ Seus dados são sincronizados pelo iCloud (CloudKit) entre iPhone, iPad e Mac, e
 Experimente de graça os 30 primeiros erros (3 categorias). Com o PRO, você desbloqueia os 100. O PRO está disponível em assinatura mensal ou anual, com economia de até 50% no plano anual em relação ao mensal, ou como acesso vitalício com um único pagamento.
 
 As assinaturas mensal e anual são renovadas automaticamente, a menos que sejam canceladas pelo menos 24 horas antes do fim do período atual. Você pode gerenciá-las ou cancelá-las a qualquer momento nos ajustes do seu ID Apple.
+Quem assina pela primeira vez tem o primeiro ano do plano anual com preço reduzido.
 
 Não espere aprender do jeito difícil. Conheça os erros a tempo, aprenda com eles e evolua mais rápido como dev.
 
@@ -659,6 +671,7 @@ https://m1zz.github.io/JuniorDevMistakes/pt-BR/index.html
 ใช้ฟรีได้ 30 ข้อแรก (3 หมวด) และปลดล็อกครบทั้ง 100 ข้อด้วย PRO PRO มีให้เลือกทั้งแบบสมัครสมาชิกรายเดือนและรายปี (ต่ออายุอัตโนมัติ โดยรายปีประหยัดสูงสุด 50% เมื่อเทียบกับรายเดือน) และแบบซื้อขาดใช้ตลอดชีพที่จ่ายครั้งเดียว
 
 การสมัครสมาชิกจะต่ออายุอัตโนมัติ หากไม่ยกเลิกก่อนสิ้นสุดรอบปัจจุบันอย่างน้อย 24 ชั่วโมง คุณสามารถจัดการหรือยกเลิกได้ทุกเมื่อในการตั้งค่า Apple ID
+ผู้ที่สมัครครั้งแรกจะได้ราคาพิเศษสำหรับปีแรกของแพ็กเกจรายปี
 
 เริ่มต้นวันนี้ แล้วเป็นนักพัฒนาที่ไม่พลาดซ้ำสองรอบ
 
@@ -715,6 +728,7 @@ Về quyền riêng tư, bạn có thể yên tâm: ứng dụng không thu th�
 Bạn dùng miễn phí được 30 mục đầu tiên (3 danh mục) và mở khóa toàn bộ 100 mục với PRO. PRO có gói đăng ký hằng tháng và hằng năm (tự động gia hạn, gói năm tiết kiệm đến 50% so với gói tháng) hoặc gói trọn đời chỉ thanh toán một lần.
 
 Gói đăng ký sẽ tự động gia hạn nếu bạn không hủy ít nhất 24 giờ trước khi kết thúc kỳ hiện tại. Bạn có thể quản lý hoặc hủy bất cứ lúc nào trong cài đặt Apple ID.
+Người đăng ký lần đầu được giá ưu đãi cho năm đầu tiên của gói năm.
 
 Bắt đầu ngay hôm nay và trở thành lập trình viên không mắc lại sai lầm lần thứ hai.
 
@@ -767,6 +781,7 @@ Data se přes iCloud (CloudKit) synchronizují mezi iPhonem, iPadem a Macem, tak
 Prvních 30 chyb (3 kategorie) si můžete vyzkoušet zdarma. S PRO odemknete všech 100. PRO je k dispozici jako měsíční nebo roční předplatné, přičemž roční ušetří až 50 % oproti měsíčnímu, nebo jako jednorázový doživotní nákup.
 
 Měsíční a roční předplatné se automaticky obnovuje, pokud ho nezrušíte nejpozději 24 hodin před koncem aktuálního období. Předplatné můžete kdykoli spravovat a zrušit v nastavení Apple ID.
+Noví předplatitelé mají první rok ročního předplatného za sníženou cenu.
 
 Neučte se na vlastní kůži. Poznejte chyby včas, poučte se z nich a rostěte rychleji.
 
@@ -819,6 +834,7 @@ Dine data synkroniseres mellem iPhone, iPad og Mac via iCloud (CloudKit), så du
 Prøv de første 30 fejl (3 kategorier) gratis. Med PRO låser du alle 100 op. PRO fås som månedligt eller årligt abonnement, hvor det årlige sparer op til 50 % i forhold til det månedlige, eller som et engangskøb med livstidsadgang.
 
 Månedlige og årlige abonnementer fornyes automatisk, medmindre du opsiger dem senest 24 timer før udløbet af den aktuelle periode. Du kan til enhver tid administrere eller opsige dit abonnement i indstillingerne for dit Apple-id.
+Nye abonnenter får det første år af årsabonnementet til nedsat pris.
 
 Lær ikke af at brænde fingrene. Kend fejlene i god tid, lær af dem, og voks hurtigere som udvikler.
 
@@ -873,6 +889,7 @@ https://m1zz.github.io/JuniorDevMistakes/da/index.html
 Δωρεάν μπορείτε να δοκιμάσετε τα πρώτα 30 λάθη (3 κατηγορίες). Με το PRO ξεκλειδώνετε και τα 100. Το PRO διατίθεται ως μηνιαία ή ετήσια συνδρομή (με αυτόματη ανανέωση, και η ετήσια κοστίζει έως και 50% λιγότερο από τη μηνιαία) ή ως εφάπαξ αγορά εφ' όρου ζωής.
 
 Οι συνδρομές ανανεώνονται αυτόματα, εκτός αν ακυρωθούν τουλάχιστον 24 ώρες πριν από τη λήξη της τρέχουσας περιόδου. Μπορείτε να τις διαχειριστείτε ή να τις ακυρώσετε ανά πάσα στιγμή από τις ρυθμίσεις του Apple ID σας.
+Οι νέοι συνδρομητές έχουν τον πρώτο χρόνο της ετήσιας συνδρομής σε μειωμένη τιμή.
 
 Ξεκινήστε σήμερα και γίνετε ο developer που δεν κάνει το ίδιο λάθος δύο φορές.
 
@@ -925,6 +942,7 @@ Tietosi synkronoituvat iCloudin (CloudKit) kautta iPhonen, iPadin ja Macin väli
 Kokeile ensimmäiset 30 virhettä (3 kategoriaa) ilmaiseksi. PRO avaa kaikki 100. PRO on saatavilla kuukausi- tai vuositilauksena, jolloin vuositilaus säästää jopa 50 % kuukausitilaukseen verrattuna, tai kertamaksulla ostettavana elinikäisenä käyttöoikeutena.
 
 Kuukausi- ja vuositilaukset uusiutuvat automaattisesti, ellet peruuta niitä vähintään 24 tuntia ennen nykyisen jakson päättymistä. Voit hallita ja peruuttaa tilauksen milloin tahansa Apple ID:n asetuksissa.
+Uudet tilaajat saavat vuositilauksen ensimmäisen vuoden alennettuun hintaan.
 
 Älä opi kantapään kautta. Tunne virheet ajoissa, opi niistä ja kasva kehittäjänä nopeammin.
 
@@ -981,6 +999,7 @@ Soal privasi, kamu bisa tenang: aplikasi ini tidak mengumpulkan informasi pribad
 Kamu bisa mencoba 30 kesalahan pertama (3 kategori) secara gratis, dan membuka kunci semua 100 kesalahan dengan PRO. PRO tersedia sebagai langganan bulanan dan tahunan (diperpanjang otomatis, paket tahunan hemat hingga 50% dibanding bulanan) atau akses seumur hidup dengan sekali bayar.
 
 Langganan diperpanjang otomatis kecuali dibatalkan paling lambat 24 jam sebelum periode saat ini berakhir. Kamu bisa mengelola atau membatalkannya kapan saja di pengaturan Apple ID.
+Pelanggan baru mendapat harga khusus untuk tahun pertama paket tahunan.
 
 Mulai hari ini dan jadilah developer yang tidak mengulang kesalahan yang sama.
 
@@ -1033,6 +1052,7 @@ Dataene dine synkroniseres mellom iPhone, iPad og Mac via iCloud (CloudKit), så
 Prøv de første 30 feilene (3 kategorier) gratis. Med PRO låser du opp alle 100. PRO fås som månedlig eller årlig abonnement, der det årlige sparer opptil 50 % sammenlignet med det månedlige, eller som engangskjøp med livstidstilgang.
 
 Månedlige og årlige abonnement fornyes automatisk med mindre du sier dem opp senest 24 timer før gjeldende periode utløper. Du kan når som helst administrere eller si opp abonnementet i Apple-ID-innstillingene dine.
+Nye abonnenter får det første året av årsabonnementet til redusert pris.
 
 Ikke lær av å brenne deg. Kjenn feilene i god tid, lær av dem og vokse raskere som utvikler.
 
@@ -1085,6 +1105,7 @@ Je gegevens worden via iCloud (CloudKit) gesynchroniseerd tussen iPhone, iPad en
 Probeer de eerste 30 fouten (3 categorieën) gratis uit. Met PRO ontgrendel je alle 100. PRO is er als maand- of jaarabonnement, waarbij het jaarabonnement tot 50% goedkoper is dan maandelijks, en als levenslange toegang met een eenmalige betaling.
 
 Maand- en jaarabonnementen worden automatisch verlengd, tenzij je minstens 24 uur voor het einde van de huidige periode opzegt. Je kunt je abonnement op elk moment beheren of opzeggen in de instellingen van je Apple ID.
+Nieuwe abonnees krijgen het eerste jaar van het jaarabonnement tegen een gereduceerde prijs.
 
 Leer het niet op de harde manier. Ken de fouten vroeg, leer ervan en groei sneller als developer.
 
@@ -1137,6 +1158,7 @@ Dane synchronizują się przez iCloud (CloudKit) między iPhonem, iPadem i Macem
 Pierwsze 30 błędów (3 kategorie) możesz poznać za darmo. PRO odblokowuje wszystkie 100. PRO jest dostępne jako subskrypcja miesięczna lub roczna, przy czym roczna pozwala zaoszczędzić do 50% w porównaniu z miesięczną, albo jako jednorazowy zakup na zawsze.
 
 Subskrypcje miesięczna i roczna odnawiają się automatycznie, chyba że anulujesz je co najmniej 24 godziny przed końcem bieżącego okresu. Subskrypcjami zarządzasz i anulujesz je w ustawieniach Apple ID.
+Nowi subskrybenci otrzymują pierwszy rok subskrypcji rocznej w obniżonej cenie.
 
 Nie ucz się na własnych błędach. Poznaj je wcześniej, wyciągnij wnioski i rośnij szybciej.
 
@@ -1189,6 +1211,7 @@ Din data synkas mellan iPhone, iPad och Mac via iCloud (CloudKit), så du kan fo
 Prova de första 30 misstagen (3 kategorier) gratis. Med PRO låser du upp alla 100. PRO finns som månads- eller årsprenumeration, där årsprenumerationen sparar upp till 50 % jämfört med månadsvis, eller som ett engångsköp med livstidsåtkomst.
 
 Månads- och årsprenumerationer förnyas automatiskt om du inte avslutar dem senast 24 timmar före slutet av den aktuella perioden. Du kan när som helst hantera eller avsluta din prenumeration i inställningarna för ditt Apple-ID.
+Nya prenumeranter får det första året av årsprenumerationen till reducerat pris.
 
 Du behöver inte bränna dig för att lära dig. Känn misstagen i god tid, lär dig av dem och utvecklas snabbare som utvecklare.
 
@@ -1245,6 +1268,7 @@ Verileriniz iCloud (CloudKit) ile iPhone, iPad ve Mac arasında senkronize olur.
 Ücretsiz sürümde ilk 30 hatayı (3 kategori) deneyebilirsiniz. PRO ile 100 hatanın tamamının kilidini açarsınız. PRO, aylık ve yıllık abonelik (otomatik yenilenir; yıllık plan aylığa göre %50'ye varan tasarruf sağlar) ya da tek seferlik ödemeyle ömür boyu erişim olarak sunulur.
 
 Abonelikler, mevcut dönemin bitiminden en az 24 saat önce iptal edilmezse otomatik olarak yenilenir. Aboneliğinizi istediğiniz zaman Apple ID ayarlarından yönetebilir ve iptal edebilirsiniz.
+İlk kez abone olanlar, yıllık planın ilk yılını indirimli fiyatla alır.
 
 Hataları bilmek ilk adım, geri bakış ise onları gerçekten sizin yapan adımdır. Bugün başlayın ve aynı hatayı iki kez yapmayan bir geliştirici olun.
 
@@ -1300,6 +1324,7 @@ https://m1zz.github.io/JuniorDevMistakes/tr/index.html
 أول 30 خطأ (3 فئات) مجانية، والترقية إلى PRO تفتح الأخطاء المئة كلها. يمكنك اختيار PRO باشتراك شهري أو سنوي (السنوي أوفر حتى 50% مقارنة بالشهري)، أو بوصول مدى الحياة بدفعة واحدة.
 
 يتجدد الاشتراكان الشهري والسنوي تلقائيًا ما لم تلغِهما قبل 24 ساعة على الأقل من نهاية الفترة الحالية. يمكنك إدارة اشتراكك أو إلغاؤه في أي وقت من إعدادات Apple ID.
+يحصل المشتركون الجدد على السنة الأولى من الاشتراك السنوي بسعر مخفّض.
 
 اعرف الأخطاء قبل أن تقع فيها، وتطوّر أسرع.
 
