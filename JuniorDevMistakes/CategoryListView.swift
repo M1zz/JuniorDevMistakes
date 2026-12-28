@@ -1,9 +1,15 @@
 import SwiftUI
 
+/// 페이월을 연 자리 이름. 시트가 이 값으로 뜬다.
+private struct PaywallReason: Identifiable {
+    let id: String
+}
+
 struct CategoryListView: View {
     @EnvironmentObject var manager: ChecklistManager
     @EnvironmentObject var storeManager: StoreKitManager
-    @State private var showPaywall = false
+    /// 페이월을 연 자리. nil 이면 닫혀 있다 (→ PaywallView.reason).
+    @State private var paywallReason: PaywallReason?
     @State private var path = ScreenshotScene.initialPath
     @State private var query = ""
 
@@ -49,7 +55,7 @@ struct CategoryListView: View {
                             let isLocked = storeManager.isCategoryLocked(category.id)
                             if isLocked {
                                 Button {
-                                    showPaywall = true
+                                    paywallReason = PaywallReason(id: "category_\(category.id)")
                                 } label: {
                                     CategoryCard(category: category, isLocked: true)
                                 }
@@ -78,8 +84,8 @@ struct CategoryListView: View {
             .navigationDestination(for: MistakeItem.self) { item in
                 MistakeDetailView(item: item)
             }
-            .sheet(isPresented: $showPaywall) {
-                PaywallView()
+            .sheet(item: $paywallReason) { reason in
+                PaywallView(reason: reason.id)
             }
         }
         // Siri · Spotlight 에서 회고를 열면 그 실수 화면으로 간다.
@@ -151,7 +157,7 @@ struct CategoryListView: View {
                 ForEach(results, id: \.item.id) { result in
                     if result.isLocked {
                         Button {
-                            showPaywall = true
+                            paywallReason = PaywallReason(id: "search")
                         } label: {
                             lockedResultRow(result.item)
                         }

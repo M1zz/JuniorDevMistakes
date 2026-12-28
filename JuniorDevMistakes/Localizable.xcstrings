@@ -23732,6 +23732,471 @@
           }
         }
       }
+    },
+    "무료 실수 30개를 모두 돌아봤어요" : {
+      "comment" : "Progress screen: one-time card shown after the user has checked all 30 free mistakes",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "راجعت كل الأخطاء المجانية الثلاثين"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Prošli jste všech 30 bezplatných chyb"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du har gennemgået alle 30 gratis fejl"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du hast alle 30 kostenlosen Fehler durchgearbeitet"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ολοκληρώσατε και τα 30 δωρεάν λάθη"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You've looked back on all 30 free mistakes"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "You've looked back on all 30 free mistakes"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ya repasaste los 30 errores gratuitos"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Olet käynyt läpi kaikki 30 ilmaista virhettä"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vous avez passé en revue les 30 erreurs gratuites"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kamu sudah meninjau semua 30 kesalahan gratis"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Hai ripassato tutti i 30 errori gratuiti"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "無料のミス30個をすべて振り返りました"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "무료 실수 30개를 모두 돌아봤어요"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du har gått gjennom alle 30 gratis feil"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Je hebt alle 30 gratis fouten doorgenomen"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Masz już za sobą wszystkie 30 darmowych błędów"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Você revisou todos os 30 erros gratuitos"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Вы разобрали все 30 бесплатных ошибок"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Du har gått igenom alla 30 kostnadsfria misstag"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "คุณทบทวนข้อพลาดฟรีครบทั้ง 30 ข้อแล้ว"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30 ücretsiz hatanın hepsini gözden geçirdiniz"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bạn đã xem lại hết 30 sai lầm miễn phí"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30 个免费错误已全部回顾完"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "30 個免費錯誤已全部回顧完"
+          }
+        }
+      }
+    },
+    "같은 방식으로 나머지 70개도 미리 만나 보세요" : {
+      "comment" : "Progress screen: second line of the one-time PRO offer card",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "تعرّف على السبعين الباقية بالطريقة نفسها قبل أن تقع فيها"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poznejte zbylých 70 stejným způsobem, dřív než je uděláte"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lær de øvrige 70 at kende på samme måde, før du begår dem"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lerne die übrigen 70 genauso kennen, bevor sie dir passieren"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Γνωρίστε και τα άλλα 70 με τον ίδιο τρόπο, πριν τα κάνετε"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meet the other 70 the same way, before you make them"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Meet the other 70 the same way, before you make them"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conoce los otros 70 de la misma forma, antes de cometerlos"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Tutustu loppuihin 70:een samalla tavalla, ennen kuin teet ne itse"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Découvrez les 70 autres de la même façon, avant de les commettre"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kenali 70 lainnya dengan cara yang sama, sebelum kamu mengalaminya"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Scopri gli altri 70 allo stesso modo, prima di commetterli"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "残りの70個も同じやり方で先に知っておきましょう"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "같은 방식으로 나머지 70개도 미리 만나 보세요"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Bli kjent med de 70 andre på samme måte, før du gjør dem"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Leer de andere 70 op dezelfde manier kennen, voordat je ze maakt"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Poznaj pozostałe 70 w ten sam sposób, zanim je popełnisz"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Conheça os outros 70 do mesmo jeito, antes de cometê-los"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Познакомьтесь с остальными 70 так же, пока не совершили их сами"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Lär känna de övriga 70 på samma sätt, innan du gör dem"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "ทำความรู้จักอีก 70 ข้อด้วยวิธีเดียวกัน ก่อนจะพลาดเอง"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Kalan 70 hatayı da aynı şekilde, yapmadan önce tanıyın"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Làm quen với 70 sai lầm còn lại theo cùng cách, trước khi mắc phải"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用同样的方式，提前认识剩下的 70 个"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "用同樣的方式，提前認識剩下的 70 個"
+          }
+        }
+      }
+    },
+    "연간 구독 · 첫 해 %@, 이후 %@/년 · 매년 자동 갱신" : {
+      "comment" : "Paywall terms line for the yearly plan when the first-year intro price applies. %1$@ = first-year price, %2$@ = regular yearly price",
+      "localizations" : {
+        "ar" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "اشتراك سنوي · السنة الأولى %1$@ ثم %2$@/سنة · يتجدد تلقائيًا كل سنة"
+          }
+        },
+        "cs" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Roční předplatné · první rok %1$@, poté %2$@/rok · automatické roční obnovení"
+          }
+        },
+        "da" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Årligt abonnement · første år %1$@, derefter %2$@/år · fornyes automatisk hvert år"
+          }
+        },
+        "de" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jahresabo · erstes Jahr %1$@, danach %2$@/Jahr · verlängert sich jährlich automatisch"
+          }
+        },
+        "el" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Ετήσια συνδρομή · πρώτο έτος %1$@, μετά %2$@/έτος · Ανανεώνεται αυτόματα κάθε έτος"
+          }
+        },
+        "en" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yearly subscription · %1$@ for the first year, then %2$@/year · Renews automatically each year"
+          }
+        },
+        "en-GB" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yearly subscription · %1$@ for the first year, then %2$@/year · renews automatically each year"
+          }
+        },
+        "es" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Suscripción anual · primer año %1$@, después %2$@/año · Se renueva cada año"
+          }
+        },
+        "fi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Vuositilaus · ensimmäinen vuosi %1$@, sen jälkeen %2$@/vuosi · uusiutuu automaattisesti vuosittain"
+          }
+        },
+        "fr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abonnement annuel · première année %1$@, puis %2$@/an · renouvelé chaque année"
+          }
+        },
+        "id" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Langganan tahunan · tahun pertama %1$@, lalu %2$@/tahun · diperpanjang otomatis tiap tahun"
+          }
+        },
+        "it" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Abbonamento annuale · primo anno %1$@, poi %2$@/anno · Rinnovo automatico annuale"
+          }
+        },
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "年間サブスクリプション · 初年度 %1$@、以降 %2$@/年 · 毎年自動更新"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "연간 구독 · 첫 해 %1$@, 이후 %2$@/년 · 매년 자동 갱신"
+          }
+        },
+        "nb" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Årsabonnement · første år %1$@, deretter %2$@/år · fornyes automatisk hvert år"
+          }
+        },
+        "nl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Jaarabonnement · eerste jaar %1$@, daarna %2$@/jaar · verlengt elk jaar automatisch"
+          }
+        },
+        "pl" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Subskrypcja roczna · pierwszy rok %1$@, potem %2$@/rok · odnawiana co rok"
+          }
+        },
+        "pt-BR" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Assinatura anual · primeiro ano %1$@, depois %2$@/ano · renovação automática anual"
+          }
+        },
+        "ru" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Годовая подписка · первый год %1$@, далее %2$@/год · автопродление каждый год"
+          }
+        },
+        "sv" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Årsprenumeration · första året %1$@, därefter %2$@/år · förnyas automatiskt varje år"
+          }
+        },
+        "th" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "รายปี · ปีแรก %1$@ จากนั้น %2$@/ปี · ต่ออายุอัตโนมัติทุกปี"
+          }
+        },
+        "tr" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Yıllık abonelik · ilk yıl %1$@, sonra %2$@/yıl · her yıl otomatik yenilenir"
+          }
+        },
+        "vi" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "Đăng ký hằng năm · năm đầu %1$@, sau đó %2$@/năm · Tự động gia hạn hằng năm"
+          }
+        },
+        "zh-Hans" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "年度订阅 · 首年 %1$@，之后 %2$@/年 · 每年自动续订"
+          }
+        },
+        "zh-Hant" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "年度訂閱 · 首年 %1$@，之後 %2$@/年 · 每年自動續訂"
+          }
+        }
+      }
     }
   },
   "version" : "1.0"

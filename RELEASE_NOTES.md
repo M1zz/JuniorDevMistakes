@@ -1,5 +1,132 @@
 # 실수 100 릴리즈 노트
 
+## 2026.53.1
+
+### 앱스토어 (한국어)
+
+무료 실수 30개를 다 돌아보면 다음 길을 알려 줘요
+진행률 화면에서 바로 이어 갈 수 있어요
+
+### App Store (en)
+
+Done with the free 30? See what's next
+Carry on right from the Progress tab
+
+### App Store (en-GB)
+
+Done with the free 30? See what's next
+Carry on right from the Progress tab
+
+### App Store (zh-Hans)
+
+回顾完 30 个免费错误后会提示下一步
+可在进度页面直接继续
+
+### App Store (zh-Hant)
+
+回顧完 30 個免費錯誤後會提示下一步
+可在進度頁面直接繼續
+
+### App Store (ja)
+
+無料の30個を振り返り終えると次を案内します
+進捗画面からそのまま続けられます
+
+### App Store (Russian)
+
+После 30 бесплатных видно, что дальше
+Продолжайте прямо с экрана прогресса
+
+### App Store (Spanish)
+
+Tras los 30 gratuitos verás qué sigue
+Continúa desde la pantalla de progreso
+
+### App Store (German)
+
+Nach den 30 Gratis-Fehlern geht's weiter
+Mach direkt im Fortschritt weiter
+
+### App Store (French)
+
+Après les 30 erreurs gratuites, la suite
+Continuez depuis l'écran Progression
+
+### App Store (Italian)
+
+Dopo i 30 gratuiti, scopri il seguito
+Continua dalla schermata dei progressi
+
+### App Store (pt-BR)
+
+Após os 30 gratuitos, veja o que vem
+Continue direto da tela de progresso
+
+### App Store (Thai)
+
+ทบทวนครบ 30 ข้อฟรีแล้วจะแนะนำขั้นต่อไป
+ไปต่อได้จากหน้าความคืบหน้า
+
+### App Store (Vietnamese)
+
+Xem hết 30 mục miễn phí, biết bước sau
+Tiếp tục ngay từ màn hình tiến độ
+
+### App Store (Czech)
+
+Po 30 bezplatných chybách víte, co dál
+Pokračujte přímo z obrazovky postupu
+
+### App Store (Danish)
+
+Efter de 30 gratis fejl: se næste skridt
+Fortsæt direkte fra fremskridtsskærmen
+
+### App Store (Greek)
+
+Μετά τα 30 δωρεάν, δείτε τη συνέχεια
+Συνεχίστε από την οθόνη προόδου
+
+### App Store (Finnish)
+
+30 ilmaisen virheen jälkeen näet jatkon
+Jatka suoraan edistymisnäkymästä
+
+### App Store (Indonesian)
+
+Usai 30 yang gratis, lihat lanjutannya
+Lanjutkan langsung dari layar progres
+
+### App Store (Norwegian Bokmål)
+
+Etter de 30 gratis: se neste steg
+Fortsett rett fra fremdriftsskjermen
+
+### App Store (Dutch)
+
+Na de 30 gratis fouten: zie het vervolg
+Ga verder vanuit het voortgangsscherm
+
+### App Store (Polish)
+
+Po 30 darmowych zobaczysz, co dalej
+Kontynuuj prosto z ekranu postępów
+
+### App Store (Swedish)
+
+Efter de 30 gratis: se nästa steg
+Fortsätt direkt från framstegsvyn
+
+### App Store (Turkish)
+
+30 ücretsiz hatadan sonra sıradaki adım
+İlerleme ekranından hemen devam edin
+
+### App Store (Arabic)
+
+بعد الأخطاء المجانية الثلاثين: ما التالي
+تابع مباشرة من شاشة التقدّم
+
 ## 2026.52.2
 
 ### 앱스토어 (한국어)

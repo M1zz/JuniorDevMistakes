@@ -7,6 +7,35 @@ struct PaywallView: View {
     @Environment(\.dismiss) private var dismiss
     @State private var selectedId = StoreKitManager.yearlyId
 
+    /// 어디서 열었는가: 분야 카드(`category_<번호>`) · 검색(`search`) · 무료 30개를 끝낸 진행 화면(`free_done`) ·
+    /// 설정(`settings`) · 스토어 이벤트 링크(`link`). 허브에서 어느 자리에서 사려고 하는지 본다.
+    private let reason: String
+
+    /// 연 구독 첫 해 할인을 받을 수 있는가. 이미 한 번 받은 사람에게 할인가를 말하면 거짓말이다.
+    @State private var introEligible = false
+
+    /// 지금 보여 줄 연 구독 첫 해 할인. 스토어에 할인이 걸려 있지 않거나 자격이 없으면 nil 이라 아무것도 보이지 않는다.
+    /// 값은 StoreKit 이 준 것을 그대로 쓴다. 한 번에 내는 한 해짜리 할인만 "첫 해" 로 말한다.
+    private var yearlyIntro: Product.SubscriptionOffer? {
+        guard introEligible,
+              let offer = storeManager.products.first(where: { $0.id == StoreKitManager.yearlyId })?.subscription?.introductoryOffer,
+              offer.paymentMode == .payUpFront, offer.period.unit == .year, offer.period.value == 1
+        else { return nil }
+        return offer
+    }
+
+    private func loadIntroEligibility() async {
+        guard let subscription = storeManager.products.first(where: { $0.id == StoreKitManager.yearlyId })?.subscription else {
+            introEligible = false
+            return
+        }
+        introEligible = await subscription.isEligibleForIntroOffer
+    }
+
+    init(reason: String = "settings") {
+        self.reason = reason
+    }
+
     // App Review 3.1.2: 자동 갱신 구독 앱은 이용약관/개인정보처리방침 링크 필수
     private let termsURL = URL(string: "https://m1zz.github.io/JuniorDevMistakes/terms.html")!
     private let privacyURL = URL(string: "https://m1zz.github.io/JuniorDevMistakes/privacy.html")!
@@ -22,6 +51,9 @@ struct PaywallView: View {
         case StoreKitManager.monthlyId:
             return String(localized: "월간 구독 · \(p.displayPrice)/월 · 매월 자동 갱신")
         case StoreKitManager.yearlyId:
+            if let intro = yearlyIntro {
+                return String(localized: "연간 구독 · 첫 해 \(intro.displayPrice), 이후 \(p.displayPrice)/년 · 매년 자동 갱신")
+            }
             return String(localized: "연간 구독 · \(p.displayPrice)/년 · 매년 자동 갱신")
         case StoreKitManager.lifetimeId:
             return String(localized: "평생 이용권 · \(p.displayPrice) · 1회 결제, 자동 갱신 없음")
@@ -64,9 +96,15 @@ struct PaywallView: View {
             }
         }
         .task {
+            // 이미 PRO 인 사람이 회원 카드에서 다시 연 것은 사려는 것이 아니다.
+            if !storeManager.isPremium { LeeoAnalyticsCenter.track(.paywallShown(reason: reason)) }
             if storeManager.products.isEmpty {
                 await storeManager.loadProducts()
             }
+            await loadIntroEligibility()
+        }
+        .onChange(of: storeManager.products.map(\.id)) { _, _ in
+            Task { await loadIntroEligibility() }
         }
         .onChange(of: storeManager.isPremium) { _, newValue in
             if newValue { dismiss() }
@@ -210,7 +248,8 @@ struct PaywallView: View {
                         ProductOptionCard(
                             product: product,
                             isSelected: selectedId == product.id,
-                            isBestValue: product.id == StoreKitManager.yearlyId
+                            isBestValue: product.id == StoreKitManager.yearlyId,
+                            introPrice: product.id == StoreKitManager.yearlyId ? yearlyIntro?.displayPrice : nil
                         ) {
                             withAnimation(.spring(response: 0.2)) {
                                 selectedId = product.id
@@ -305,6 +344,8 @@ struct ProductOptionCard: View {
     let product: Product
     let isSelected: Bool
     let isBestValue: Bool
+    /// 연 구독 첫 해 할인가. 받을 수 있을 때만 값이 온다.
+    var introPrice: String? = nil
     let onTap: () -> Void
 
     private var periodLabel: String {
@@ -329,7 +370,10 @@ struct ProductOptionCard: View {
 
     private var subtitleLabel: String? {
         switch product.id {
-        case StoreKitManager.yearlyId:   return String(localized: "월간 대비 최대 50% 절약")
+        case StoreKitManager.yearlyId:
+            // 첫 해 할인을 받을 수 있으면 그 값을 먼저 말한다 (문구는 LeeoKit 카탈로그).
+            if let introPrice { return String(format: LeeoLadderText.introFormat, introPrice) }
+            return String(localized: "월간 대비 최대 50% 절약")
         case StoreKitManager.lifetimeId: return String(localized: "한 번 결제로 영구 이용")
         default: return nil
         }

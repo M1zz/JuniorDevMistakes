@@ -166,7 +166,13 @@
           "familySharable" : false,
           "gracePeriod" : null,
           "internalID" : "A1B2C3D4-0001-0001-0001-A1B2C3D40012",
-          "introductoryOffer" : null,
+          "introductoryOffer" : {
+            "internalID" : "A1B2C3D4-0001-0001-0001-A1B2C3D40112",
+            "numberOfPeriods" : 1,
+            "paymentMode" : "payUpFront",
+            "subscriptionPeriod" : "P1Y",
+            "displayPrice" : "12450"
+          },
           "localizations" : [
             {
               "description" : "매년 자동으로 갱신되는 PRO 구독입니다. 월간 대비 최대 50% 절약.",
