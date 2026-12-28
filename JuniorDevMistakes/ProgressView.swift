@@ -6,6 +6,14 @@ struct OverallProgressView: View {
     @EnvironmentObject var storeManager: StoreKitManager
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
     @Environment(\.accessibilityDifferentiateWithoutColor) private var differentiateWithoutColor
+    /// 무료 30개를 다 돌아본 순간의 PRO 제안은 평생 한 번만. 열어 보거나 닫으면 다시 서지 않는다.
+    @AppStorage("freeDoneOfferSeen") private var freeDoneOfferSeen = false
+    @State private var showFreeDonePaywall = false
+
+    /// 무료로 열린 분야의 실수를 모두 경험 체크했는가.
+    private var finishedFreeMistakes: Bool {
+        allCategories.prefix(DailyMistake.freeCategoryCount).flatMap(\.items).allSatisfy { manager.isChecked($0.id) }
+    }
 
     var body: some View {
         NavigationStack {
@@ -20,6 +28,8 @@ struct OverallProgressView: View {
                     if storeManager.isPremium {
                         LeeoTipAskSlot<JuniorDevMistakesSpec>(tipJar: JuniorDevMistakesSpec.tipJar,
                                                               reached: JuniorDevMistakesTipMoments.reached(checkedCount: manager.totalChecked))
+                    } else if finishedFreeMistakes && !freeDoneOfferSeen {
+                        freeDoneOfferCard
                     }
 
                     // Stats grid
@@ -33,6 +43,9 @@ struct OverallProgressView: View {
             }
             .background(Color(.systemGroupedBackground))
             .navigationTitle("진행률")
+            .sheet(isPresented: $showFreeDonePaywall, onDismiss: { freeDoneOfferSeen = true }) {
+                PaywallView(reason: "free_done")
+            }
         }
     }
 
@@ -88,6 +101,52 @@ struct OverallProgressView: View {
         }
         .padding(.vertical, 28)
         .frame(maxWidth: .infinity)
+        .background(
+            RoundedRectangle(cornerRadius: 20)
+                .fill(.background)
+                .shadow(color: .black.opacity(0.05), radius: 10, y: 4)
+        )
+    }
+
+    /// 무료 30개를 끝낸 사람에게 한 번 서는 카드. 막힌 자리가 아니라 해낸 자리에서 권한다.
+    private var freeDoneOfferCard: some View {
+        VStack(alignment: .leading, spacing: 12) {
+            HStack(alignment: .top, spacing: 12) {
+                Image(systemName: "checkmark.seal.fill")
+                    .font(.system(.title2, design: .rounded))
+                    .foregroundStyle(AppTheme.retroAmber)
+                    .accessibilityHidden(true)
+                VStack(alignment: .leading, spacing: 4) {
+                    Text("무료 실수 30개를 모두 돌아봤어요")
+                        .font(.system(.headline, design: .rounded))
+                    Text("같은 방식으로 나머지 70개도 미리 만나 보세요")
+                        .font(.system(.body, design: .rounded))
+                        .foregroundStyle(Color.subText)
+                        .fixedSize(horizontal: false, vertical: true)
+                }
+                Spacer(minLength: 0)
+                Button {
+                    freeDoneOfferSeen = true
+                } label: {
+                    Image(systemName: "xmark")
+                        .font(.system(.body, design: .rounded, weight: .semibold))
+                        .foregroundStyle(Color.subText)
+                        .frame(minWidth: 44, minHeight: 44, alignment: .topTrailing)
+                }
+                .accessibilityLabel(Text("닫기"))
+            }
+            Button {
+                showFreeDonePaywall = true
+            } label: {
+                Text("PRO로 업그레이드하여 전체 학습하기")
+                    .font(.system(.headline, design: .rounded))
+                    .frame(maxWidth: .infinity, minHeight: 44)
+            }
+            .buttonStyle(.borderedProminent)
+            .tint(AppTheme.primary)
+        }
+        .padding(16)
+        .frame(maxWidth: .infinity, alignment: .leading)
         .background(
             RoundedRectangle(cornerRadius: 20)
                 .fill(.background)
