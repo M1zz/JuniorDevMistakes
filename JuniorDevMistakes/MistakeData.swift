@@ -1007,7 +1007,7 @@ let allCategories: [MistakeCategory] = [
                 mistake: String(localized: "mistake.073.mistake", defaultValue: "모니터링과 알림 시스템을 설정하지 않는다", table: "Mistakes"),
                 situation: String(localized: "mistake.073.situation", defaultValue: "사용자가 '앱이 안 됩니다'라고 고객센터에 연락한 후에야 장애를 인지합니다. 에러율이 50%여도 서버 모니터링이 없으니 개발팀은 아무것도 모릅니다. 장애 인지까지 1시간, 원인 파악에 추가 2시간이 걸립니다.", table: "Mistakes"),
                 action: String(localized: "mistake.073.action", defaultValue: "핵심 메트릭(에러율, 응답 시간, CPU/메모리 사용률, 요청 수)을 대시보드로 만들고, 임계값 초과 시 슬랙/이메일 알림을 설정하세요. Datadog, Grafana, CloudWatch 등을 활용하세요. 사용자보다 먼저 문제를 발견하는 것이 목표입니다.", table: "Mistakes"),
-                growth: String(localized: "mistake.073.growth", defaultValue: "관찰 가능성(Observability)의 세 기둥 — 로그, 메트릭, 트레이싱 — 을 이해합니다. 모니터링은 장애 대응의 시작이며, 사전 예방의 핵심 도구입니다.", table: "Mistakes"),
+                growth: String(localized: "mistake.073.growth", defaultValue: "관찰 가능성(Observability)의 세 기둥(로그, 메트릭, 트레이싱)을 이해합니다. 모니터링은 장애 대응의 시작이며, 사전 예방의 핵심 도구입니다.", table: "Mistakes"),
                 retroQuestions: [
                     String(localized: "mistake.073.retro.1", defaultValue: "현재 서비스의 핵심 메트릭(에러율, 응답 시간 등) 대시보드가 있나요?", table: "Mistakes"),
                     String(localized: "mistake.073.retro.2", defaultValue: "장애를 사용자보다 먼저 감지한 적이 있나요? 아니면 항상 사용자 신고 후 인지하나요?", table: "Mistakes"),

@@ -150,7 +150,7 @@ struct PaywallView: View {
                         .font(.system(.title, design: .rounded, weight: .bold))
                         .foregroundStyle(.white)
                     Text("실수 70개가 더 기다리고 있어요\n지금 잠금을 해제하세요")
-                        .font(.system(.subheadline, design: .rounded))
+                        .font(.system(.body, design: .rounded))
                         .foregroundStyle(.white.opacity(0.85))
                         .multilineTextAlignment(.center)
                         .lineSpacing(3)
@@ -166,7 +166,7 @@ struct PaywallView: View {
     private var featuresView: some View {
         VStack(alignment: .leading, spacing: 0) {
             Text("PRO 플랜 포함 내용")
-                .font(.system(.footnote, design: .rounded, weight: .semibold))
+                .font(.system(.body, design: .rounded, weight: .semibold))
                 .foregroundStyle(Color.subText)
                 .padding(.horizontal, 20)
                 .padding(.top, 28)
@@ -184,7 +184,7 @@ struct PaywallView: View {
                                 .foregroundStyle(AppTheme.primary)
                         }
                         Text(item.1)
-                            .font(.system(.subheadline, design: .rounded))
+                            .font(.system(.body, design: .rounded))
                             .foregroundStyle(.primary)
                         Spacer()
                     }
@@ -207,7 +207,7 @@ struct PaywallView: View {
     private var plansView: some View {
         VStack(spacing: 12) {
             Text("플랜 선택")
-                .font(.system(.footnote, design: .rounded, weight: .semibold))
+                .font(.system(.body, design: .rounded, weight: .semibold))
                 .foregroundStyle(Color.subText)
                 .frame(maxWidth: .infinity, alignment: .leading)
                 .padding(.horizontal, 20)
@@ -218,7 +218,7 @@ struct PaywallView: View {
                 if storeManager.loadFailed {
                     VStack(spacing: 12) {
                         Text("상품 정보를 불러오지 못했습니다.\n네트워크 연결을 확인해 주세요.")
-                            .font(.system(.footnote, design: .rounded))
+                            .font(.system(.body, design: .rounded))
                             .foregroundStyle(Color.subText)
                             .multilineTextAlignment(.center)
                             .lineSpacing(3)
@@ -226,7 +226,7 @@ struct PaywallView: View {
                             Task { await storeManager.loadProducts() }
                         } label: {
                             Text("다시 시도")
-                                .font(.system(.subheadline, design: .rounded, weight: .semibold))
+                                .font(.system(.body, design: .rounded, weight: .semibold))
                                 .foregroundStyle(AppTheme.primary)
                         }
                     }
@@ -236,7 +236,7 @@ struct PaywallView: View {
                     VStack(spacing: 12) {
                         ProgressView()
                         Text("상품 정보를 불러오는 중...")
-                            .font(.system(.footnote, design: .rounded))
+                            .font(.system(.body, design: .rounded))
                             .foregroundStyle(Color.subText)
                     }
                     .frame(maxWidth: .infinity)
@@ -288,7 +288,7 @@ struct PaywallView: View {
 
             if let terms = selectedTermsLine {
                 Text(terms)
-                    .font(.system(.caption, design: .rounded, weight: .medium))
+                    .font(.system(.body, design: .rounded, weight: .medium))
                     .foregroundStyle(Color.subText)
                     .multilineTextAlignment(.center)
                     .padding(.horizontal, 24)
@@ -309,13 +309,13 @@ struct PaywallView: View {
                         ProgressView().scaleEffect(0.8)
                     }
                     Text("구매 복원하기")
-                        .font(.system(.subheadline, design: .rounded))
+                        .font(.system(.body, design: .rounded))
                 }
                 .foregroundStyle(AppTheme.primary)
             }
 
             Text("월간·연간 구독은 자동으로 갱신되며, 현재 기간 종료 24시간 전까지 취소하지 않으면 결제됩니다. 구독은 Apple ID 설정에서 언제든지 관리·취소할 수 있습니다.")
-                .font(.system(.caption2, design: .rounded))
+                .font(.system(.body, design: .rounded))
                 .foregroundStyle(.tertiary)
                 .multilineTextAlignment(.center)
                 .lineSpacing(3)
@@ -330,7 +330,7 @@ struct PaywallView: View {
                     Text("개인정보처리방침").underline()
                 }
             }
-            .font(.system(.footnote, design: .rounded, weight: .semibold))
+            .font(.system(.body, design: .rounded, weight: .semibold))
             .tint(AppTheme.primary)
             .padding(.top, 6)
         }
@@ -396,11 +396,11 @@ struct ProductOptionCard: View {
                 VStack(alignment: .leading, spacing: 3) {
                     HStack(spacing: 6) {
                         Text(titleLabel)
-                            .font(.system(.subheadline, design: .rounded, weight: .semibold))
+                            .font(.system(.body, design: .rounded, weight: .semibold))
                             .foregroundStyle(.primary)
                         if isBestValue {
                             Text("인기")
-                                .font(.system(.caption2, design: .rounded, weight: .bold))
+                                .font(.system(.body, design: .rounded, weight: .bold))
                                 .foregroundStyle(.white)
                                 .padding(.horizontal, 7)
                                 .padding(.vertical, 2)
@@ -410,7 +410,7 @@ struct ProductOptionCard: View {
                     }
                     if let subtitle = subtitleLabel {
                         Text(subtitle)
-                            .font(.system(.caption2, design: .rounded))
+                            .font(.system(.body, design: .rounded))
                             .foregroundStyle(product.id == StoreKitManager.yearlyId ? AppTheme.actionGreen : .secondary)
                     }
                 }
@@ -419,10 +419,10 @@ struct ProductOptionCard: View {
 
                 HStack(alignment: .lastTextBaseline, spacing: 1) {
                     Text(product.displayPrice)
-                        .font(.system(.callout, design: .rounded, weight: .bold))
+                        .font(.system(.body, design: .rounded, weight: .bold))
                         .foregroundStyle(isSelected ? AppTheme.primary : .primary)
                     Text(periodLabel)
-                        .font(.system(.caption2, design: .rounded))
+                        .font(.system(.body, design: .rounded))
                         .foregroundStyle(Color.subText)
                 }
             }

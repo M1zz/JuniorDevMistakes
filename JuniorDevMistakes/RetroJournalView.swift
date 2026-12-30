@@ -75,7 +75,7 @@ struct RetroJournalView: View {
                     .font(.system(.body, design: .rounded, weight: .semibold))
                     .foregroundStyle(.primary)
                 Text("각 실수 항목의 회고 질문에\n답변을 작성해보세요")
-                    .font(.system(.subheadline, design: .rounded))
+                    .font(.system(.body, design: .rounded))
                     .foregroundStyle(Color.subText)
                     .multilineTextAlignment(.center)
                     .lineSpacing(2)
@@ -168,7 +168,7 @@ struct RetroEntryCard: View {
                 // Header
                 HStack {
                     Text(mistake.numberString)
-                        .font(.system(.caption2, design: .monospaced, weight: .bold))
+                        .font(.system(.body, design: .monospaced, weight: .bold))
                         .foregroundStyle(.white)
                         .padding(.horizontal, 7)
                         .padding(.vertical, 3)
@@ -184,7 +184,7 @@ struct RetroEntryCard: View {
                         )
 
                     Text("Q\(entry.questionIndex + 1)")
-                        .font(.system(.caption2, design: .rounded, weight: .bold))
+                        .font(.system(.body, design: .rounded, weight: .bold))
                         .foregroundStyle(AppTheme.retroAmberText)
                         .padding(.horizontal, 7)
                         .padding(.vertical, 3)
@@ -194,20 +194,20 @@ struct RetroEntryCard: View {
                     Spacer()
 
                     Text(entry.date, style: .date)
-                        .font(.system(.caption2, design: .rounded))
+                        .font(.system(.body, design: .rounded))
                         .foregroundStyle(Color.subText)
                 }
 
                 // Mistake title
                 Text(mistake.mistake)
-                    .font(.system(.caption, design: .rounded, weight: .medium))
+                    .font(.system(.body, design: .rounded, weight: .medium))
                     .foregroundStyle(Color.subText)
                     .lineLimit(2)
 
                 // Question
                 if entry.questionIndex < mistake.retroQuestions.count {
                     Text(mistake.retroQuestions[entry.questionIndex])
-                        .font(.system(.caption, design: .rounded, weight: .medium))
+                        .font(.system(.body, design: .rounded, weight: .medium))
                         .foregroundStyle(AppTheme.retroAmberText)
                         .lineLimit(2)
                         .lineSpacing(1)
@@ -215,7 +215,7 @@ struct RetroEntryCard: View {
 
                 // Answer
                 Text(entry.answer)
-                    .font(.system(.subheadline, design: .rounded))
+                    .font(.system(.body, design: .rounded))
                     .foregroundStyle(.primary)
                     .fixedSize(horizontal: false, vertical: true)
                     .lineSpacing(3)

@@ -19,7 +19,7 @@ struct MistakeListView: View {
                         .accessibilityHidden(true)
 
                     Text(category.intro)
-                        .font(.system(.subheadline, design: .rounded))
+                        .font(.system(.body, design: .rounded))
                         .foregroundStyle(Color.subText)
                         .lineSpacing(3)
                         .padding(.vertical, 4)
@@ -37,7 +37,7 @@ struct MistakeListView: View {
             } header: {
                 HStack {
                     Text("\(category.items.count)개 항목")
-                        .font(.system(.caption, design: .rounded, weight: .medium))
+                        .font(.system(.body, design: .rounded, weight: .medium))
                         .foregroundStyle(Color.subText)
                     Spacer()
                     HStack(spacing: 4) {
@@ -46,7 +46,7 @@ struct MistakeListView: View {
                             .foregroundStyle(AppTheme.actionGreen)
                             .accessibilityHidden(true)
                         Text("\(manager.checkedCount(for: category))개 완료")
-                            .font(.system(.caption, design: .rounded, weight: .medium))
+                            .font(.system(.body, design: .rounded, weight: .medium))
                             .foregroundStyle(AppTheme.actionGreen.readable)
                     }
                 }
@@ -95,11 +95,11 @@ struct MistakeRow: View {
             // Content
             VStack(alignment: .leading, spacing: 5) {
                 Text(item.numberString)
-                    .font(.system(.caption2, design: .monospaced, weight: .bold))
+                    .font(.system(.body, design: .monospaced, weight: .bold))
                     .foregroundStyle(Color.subText)
 
                 Text(item.mistake)
-                    .font(.system(.subheadline, design: .rounded, weight: .medium))
+                    .font(.system(.body, design: .rounded, weight: .medium))
                     .foregroundStyle(isChecked ? Color.subText : .primary)
                     .strikethrough(isChecked, color: .secondary.opacity(0.5))
 
@@ -110,7 +110,7 @@ struct MistakeRow: View {
                             Image(systemName: "text.badge.checkmark")
                                 .font(.system(size: 9))
                             Text("회고 완료")
-                                .font(.system(.caption2, design: .rounded, weight: .medium))
+                                .font(.system(.body, design: .rounded, weight: .medium))
                         }
                         .foregroundStyle(AppTheme.retroAmberText)
                         .padding(.horizontal, 6)

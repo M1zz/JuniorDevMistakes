@@ -17298,7 +17298,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Один платёж — доступ навсегда"
+            "value" : "Один платёж, доступ навсегда"
           }
         },
         "sv" : {
@@ -19225,7 +19225,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Ретроспектива — путь\nк настоящему росту"
+            "value" : "Ретроспектива ведёт\nк настоящему росту"
           }
         },
         "sv" : {
@@ -22139,7 +22139,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "По одной ошибке в день — в удобное вам время."
+            "value" : "По одной ошибке в день, в удобное вам время."
           }
         },
         "nl" : {
@@ -23325,7 +23325,7 @@
         "de" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Sieh jeden Tag einen Fehler und was du stattdessen tun kannst – direkt auf dem Home-Bildschirm."
+            "value" : "Sieh jeden Tag einen Fehler und was du stattdessen tun kannst, direkt auf dem Home-Bildschirm."
           }
         },
         "fr" : {
@@ -23355,7 +23355,7 @@
         "ru" : {
           "stringUnit" : {
             "state" : "translated",
-            "value" : "Каждый день — одна ошибка и что делать вместо неё, прямо на экране «Домой»."
+            "value" : "Каждый день одна ошибка и что делать вместо неё, прямо на экране «Домой»."
           }
         },
         "nl" : {
