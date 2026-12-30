@@ -45,8 +45,8 @@ struct MistakeWidgetView: View {
             if family == .accessoryRectangular {
                 Text(item.mistake)
                     .font(.system(.headline, design: .rounded))
-                    .minimumScaleFactor(0.7)
                     .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .leading)
+                    .dynamicTypeSize(.large)
             } else {
                 home
             }
@@ -55,24 +55,43 @@ struct MistakeWidgetView: View {
         .widgetURL(DailyMistake.url(item.id))
     }
 
+    /// 글자를 줄이지 않는다. 다 들어가지 않으면 덜 중요한 것부터 뺀다: 대신 할 일(먼저 두 줄로 줄이고, 그다음 뺀다), 그다음 이름표.
     private var home: some View {
-        VStack(alignment: .leading, spacing: 6) {
-            Text("오늘의 실수")
-                .font(.system(.caption, design: .rounded, weight: .semibold))
-                .foregroundStyle(Self.accent)
-                .lineLimit(1)
-                .widgetAccentable()
+        ViewThatFits(in: .vertical) {
+            if family != .systemSmall {
+                card(showsLabel: true, actionLines: nil)
+                card(showsLabel: true, actionLines: 2)
+            }
+            card(showsLabel: true, actionLines: 0)
+            card(showsLabel: false, actionLines: 0)
             Text(item.mistake)
                 .font(.system(.headline, design: .rounded))
-                .minimumScaleFactor(0.75)
-                .fixedSize(horizontal: false, vertical: family != .systemSmall)
-            if family != .systemSmall {
-                Text(item.action)
-                    .font(.system(.footnote, design: .rounded))
-                    .foregroundStyle(.secondary)
-            }
         }
         .frame(maxWidth: .infinity, maxHeight: .infinity, alignment: .topLeading)
+        .dynamicTypeSize(.large)
+    }
+
+    /// actionLines: nil 이면 대신 할 일을 끝까지, 0 이면 뺀다
+    private func card(showsLabel: Bool, actionLines: Int?) -> some View {
+        VStack(alignment: .leading, spacing: 6) {
+            if showsLabel {
+                Text("오늘의 실수")
+                    .font(.system(.body, design: .rounded, weight: .semibold))
+                    .foregroundStyle(Self.accent)
+                    .fixedSize(horizontal: false, vertical: true)
+                    .widgetAccentable()
+            }
+            Text(item.mistake)
+                .font(.system(.headline, design: .rounded))
+                .fixedSize(horizontal: false, vertical: true)
+            if actionLines != 0 {
+                Text(item.action)
+                    .font(.system(.body, design: .rounded))
+                    .foregroundStyle(.secondary)
+                    .lineLimit(actionLines)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
+        }
     }
 }
 
