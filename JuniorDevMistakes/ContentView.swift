@@ -340,9 +340,7 @@ struct SettingsView: View {
                                     .font(.system(.body, design: .rounded))
                                     .foregroundStyle(.primary)
                                 Spacer()
-                                if storeManager.isLoading {
-                                    ProgressView()
-                                }
+                                LeeoPhaseIcon(storeManager.isLoading ? .loading : .idle)
                             }
                         }
                         .buttonStyle(.plain)
