@@ -85,7 +85,7 @@
         },
         "ko" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "시니어 개발자로"
           }
         },
@@ -241,7 +241,7 @@
         },
         "ko" : {
           "stringUnit" : {
-            "state" : "new",
+            "state" : "translated",
             "value" : "시니어 개발자로"
           }
         },

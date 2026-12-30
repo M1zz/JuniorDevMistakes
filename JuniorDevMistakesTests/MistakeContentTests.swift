@@ -27,12 +27,13 @@ final class MistakeContentTests: XCTestCase {
         }
     }
 
-    /// 어느 언어로 열어도 실수 글이 한국어 원문으로 새지 않는다.
+    /// 어느 언어로 열어도 실수 글이 그 언어로 나온다. 한국어도 표에 있어야 한다:
+    /// 표에 없으면 코드의 원문이 아니라 개발 언어(영어) 글이 나온다.
     func testEveryLanguageHasEveryMistakeText() throws {
         let parts = ["mistake", "situation", "action", "growth", "retro.1", "retro.2", "retro.3", "retro.4"]
         let missing = "\u{0}missing"
-        // 한국어는 원문이 코드(defaultValue)에 있어 표에 따로 없다
-        let languages = Bundle.main.localizations.filter { $0 != "Base" && $0 != "ko" }
+        let languages = Bundle.main.localizations.filter { $0 != "Base" }
+        XCTAssertTrue(languages.contains("ko"))
         XCTAssertGreaterThan(languages.count, 1)
         for language in languages {
             let path = try XCTUnwrap(Bundle.main.path(forResource: language, ofType: "lproj"), language)
