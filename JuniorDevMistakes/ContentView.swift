@@ -382,6 +382,8 @@ struct SettingsView: View {
                     Text("정보")
                 }
             }
+            // 피사계 심도: PRO 안내가 뜬 동안 설정이 뒤로 물러난다.
+            .leeoDepth(showPaywall)
             .navigationTitle("설정")
             .sheet(isPresented: $showPaywall) {
                 PaywallView()

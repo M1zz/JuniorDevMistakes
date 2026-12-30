@@ -55,6 +55,8 @@ struct MistakeDetailView: View {
             withAnimation(reduceMotion ? nil : .default) { proxy.scrollTo("top", anchor: .top) }
         }
         }
+        // 피사계 심도: 회고를 적는 동안 읽던 글이 뒤로 물러난다.
+        .leeoDepth(showRetroSheet)
         .background(Color(.systemGroupedBackground))
         .leeoBurst(trigger: bookmarkBursts, symbol: "bookmark.fill", color: AppTheme.accent)
         .safeAreaInset(edge: .bottom) { bottomBar }

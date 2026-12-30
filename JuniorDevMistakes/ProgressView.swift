@@ -72,7 +72,8 @@ struct OverallProgressView: View {
                     )
                     .frame(width: 170, height: 170)
                     .rotationEffect(.degrees(-90))
-                    .animation(reduceMotion ? nil : .spring(response: 1.0, dampingFraction: 0.7), value: manager.progress)
+                    // 슬로 모션: 100 에 닿는 마지막 한 칸만 느리게 채운다.
+                    .animation(reduceMotion ? nil : (manager.progress >= 1 ? .leeoSlowFinish : .spring(response: 1.0, dampingFraction: 0.7)), value: manager.progress)
 
                 // Center content
                 VStack(spacing: 4) {

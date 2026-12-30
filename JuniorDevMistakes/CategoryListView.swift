@@ -75,6 +75,8 @@ struct CategoryListView: View {
                 .padding(.horizontal)
                 }
             }
+            // 피사계 심도: 잠긴 분야를 눌러 PRO 안내가 뜨면 목록이 뒤로 물러난다.
+            .leeoDepth(paywallReason != nil)
             .background(Color(.systemGroupedBackground))
             .searchable(text: $query, prompt: Text("실수 검색"))
             .navigationTitle("주니어 개발자의 실수 100")

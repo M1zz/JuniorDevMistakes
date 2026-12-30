@@ -4,6 +4,8 @@ import LeeoKit
 struct MistakeListView: View {
     let category: MistakeCategory
     @EnvironmentObject var manager: ChecklistManager
+    /// 이 분야에서 하나를 더 끝낼 때마다 오른다 (체크를 풀 때는 그대로).
+    @State private var finished = 0
 
     private var color: Color {
         AppTheme.categoryColors[category.id % AppTheme.categoryColors.count]
@@ -53,6 +55,11 @@ struct MistakeListView: View {
                     }
                 }
             }
+        }
+        // 물러나기: 하나를 끝내면 목록 전체가 한 걸음 물러나며 맺는다.
+        .leeoPullOut(trigger: finished)
+        .onChange(of: manager.checkedCount(for: category)) { old, new in
+            if new > old { finished += 1 }
         }
         .navigationTitle(category.title)
         .navigationBarTitleDisplayMode(.inline)
