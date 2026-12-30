@@ -111,19 +111,12 @@ struct OverallProgressView: View {
     /// 무료 30개를 끝낸 사람에게 한 번 서는 카드. 막힌 자리가 아니라 해낸 자리에서 권한다.
     private var freeDoneOfferCard: some View {
         VStack(alignment: .leading, spacing: 12) {
-            HStack(alignment: .top, spacing: 12) {
+            // 닫기 단추가 글 옆 자리를 차지하면 제목과 설명이 두 줄로 갈린다. 딱지와 닫기를 한 줄에 두고 글은 온 너비로 쓴다.
+            HStack(alignment: .top) {
                 Image(systemName: "checkmark.seal.fill")
-                    .font(.system(.title2, design: .rounded))
+                    .font(.system(.title, design: .rounded))
                     .foregroundStyle(AppTheme.retroAmber)
                     .accessibilityHidden(true)
-                VStack(alignment: .leading, spacing: 4) {
-                    Text("무료 실수 30개를 모두 돌아봤어요")
-                        .font(.system(.headline, design: .rounded))
-                    Text("같은 방식으로 나머지 70개도 미리 만나 보세요")
-                        .font(.system(.body, design: .rounded))
-                        .foregroundStyle(Color.subText)
-                        .fixedSize(horizontal: false, vertical: true)
-                }
                 Spacer(minLength: 0)
                 Button {
                     freeDoneOfferSeen = true
@@ -135,10 +128,19 @@ struct OverallProgressView: View {
                 }
                 .accessibilityLabel(Text("닫기"))
             }
+            VStack(alignment: .leading, spacing: 4) {
+                Text("무료 실수 30개를 모두 돌아봤어요")
+                    .font(.system(.headline, design: .rounded))
+                    .fixedSize(horizontal: false, vertical: true)
+                Text("같은 방식으로 나머지 70개도 미리 만나 보세요")
+                    .font(.system(.body, design: .rounded))
+                    .foregroundStyle(Color.subText)
+                    .fixedSize(horizontal: false, vertical: true)
+            }
             Button {
                 showFreeDonePaywall = true
             } label: {
-                Text("PRO로 업그레이드하여 전체 학습하기")
+                Text("PRO로 100개 모두 보기")
                     .font(.system(.headline, design: .rounded))
                     .frame(maxWidth: .infinity, minHeight: 44)
             }
