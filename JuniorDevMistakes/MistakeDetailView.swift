@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 struct MistakeDetailView: View {
     /// 지금 보고 있는 실수. "다음 실수"를 누르면 목록으로 돌아가지 않고 이 화면에서 바로 바뀐다.
@@ -8,6 +9,8 @@ struct MistakeDetailView: View {
     @State private var showRetroSheet = false
     @State private var selectedQuestionIndex = 0
     @State private var entryToDelete: RetroEntry?
+    /// 북마크를 켤 때마다 하나씩 오른다 - 화면 위에서 북마크가 크게 터진다.
+    @State private var bookmarkBursts = 0
     @Environment(\.accessibilityReduceMotion) private var reduceMotion
 
     init(item: MistakeItem) {
@@ -53,6 +56,7 @@ struct MistakeDetailView: View {
         }
         }
         .background(Color(.systemGroupedBackground))
+        .leeoBurst(trigger: bookmarkBursts, symbol: "bookmark.fill", color: AppTheme.accent)
         .safeAreaInset(edge: .bottom) { bottomBar }
         .sensoryFeedback(.success, trigger: manager.isChecked(item.id)) { _, checked in checked }
         .confirmationDialog(
@@ -74,6 +78,7 @@ struct MistakeDetailView: View {
                         withAnimation(reduceMotion ? nil : .spring(response: 0.3, dampingFraction: 0.6)) {
                             manager.toggleBookmark(item.id)
                         }
+                        if manager.isBookmarked(item.id) { bookmarkBursts += 1 }
                     } label: {
                         Image(systemName: manager.isBookmarked(item.id) ? "bookmark.fill" : "bookmark")
                             .font(.system(size: 16, weight: .medium))
@@ -215,6 +220,7 @@ struct MistakeDetailView: View {
                 }
                 Spacer()
                 Text("\(manager.entries(for: item.id).count)개")
+                    .leeoRolling(manager.entries(for: item.id).count)
                     .font(.system(.body, design: .rounded, weight: .semibold))
                     .foregroundStyle(AppTheme.retroAmberText)
                     .padding(.horizontal, 8)

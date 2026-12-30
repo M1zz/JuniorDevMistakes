@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 /// 페이월을 연 자리 이름. 시트가 이 값으로 뜬다.
 private struct PaywallReason: Identifiable {
@@ -228,6 +229,7 @@ struct CategoryListView: View {
                     .font(.system(.title2, design: .rounded, weight: .bold))
                     .foregroundStyle(.white)
                 Text("\(manager.totalChecked) / 100 경험 완료")
+                    .leeoRolling(manager.totalChecked)
                     .font(.system(.body, design: .rounded, weight: .medium))
                     .foregroundStyle(.white)
             }

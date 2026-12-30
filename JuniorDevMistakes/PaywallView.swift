@@ -241,6 +241,7 @@ struct PaywallView: View {
                     }
                     .frame(maxWidth: .infinity)
                     .padding(.vertical, 32)
+                    .transition(.leeoBlur)
                 }
             } else {
                 VStack(spacing: 10) {
@@ -258,6 +259,7 @@ struct PaywallView: View {
                     }
                 }
                 .padding(.horizontal, 16)
+                .transition(.leeoBlur)
             }
 
             Button {
@@ -295,6 +297,7 @@ struct PaywallView: View {
                     .padding(.top, 2)
             }
         }
+        .animation(.easeOut(duration: 0.35), value: storeManager.products.isEmpty)
     }
 
     // MARK: - Footer

@@ -1,4 +1,5 @@
 import SwiftUI
+import LeeoKit
 
 struct MistakeListView: View {
     let category: MistakeCategory
@@ -46,6 +47,7 @@ struct MistakeListView: View {
                             .foregroundStyle(AppTheme.actionGreen)
                             .accessibilityHidden(true)
                         Text("\(manager.checkedCount(for: category))개 완료")
+                            .leeoRolling(manager.checkedCount(for: category))
                             .font(.system(.body, design: .rounded, weight: .medium))
                             .foregroundStyle(AppTheme.actionGreen.readable)
                     }
