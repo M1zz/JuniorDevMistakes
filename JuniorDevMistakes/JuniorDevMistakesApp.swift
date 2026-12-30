@@ -31,7 +31,7 @@ struct JuniorDevMistakesApp: App {
                 .leeoFeedbackReplyNotice(JuniorDevMistakesSpec.self)
                 // 감사 · 축하, 그리고 두 번째 실행부터 Siri 에게 할 말을 한 번 알린다 (LeeoKit).
                 .leeoCelebrations(appName: JuniorDevMistakesSpec.displayName)
-                .storeFallbackNotice()
+                .leeoStoreFallbackNotice()
                 .environmentObject(checklistManager)
                 .environmentObject(storeManager)
                 // App Store 이벤트 링크(<번들 ID>://paywall)로 열리면 요금제를 띄운다 (LeeoKit).

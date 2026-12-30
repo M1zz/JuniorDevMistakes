@@ -1,3 +1,4 @@
+import LeeoKit
 import CoreData
 import OSLog
 import SwiftUI
@@ -8,9 +9,6 @@ class PersistenceController {
     static let shared = PersistenceController()
 
     let container: NSPersistentCloudKitContainer
-    /// 저장소를 열지 못해 이번 실행은 메모리에서 열었는가 (→ storeFallbackNotice)
-    private(set) var isFallback = false
-
     init(inMemory: Bool = false) {
         container = NSPersistentCloudKitContainer(name: "JuniorDevMistakes")
 
@@ -37,7 +35,7 @@ class PersistenceController {
                 // 메모리 저장소마저 안 되는 건 모델 자체가 잘못된 것 — 개발 중에 바로 드러난다
                 if let error { fatalError("메모리 저장소도 열지 못함: \(error)") }
             }
-            isFallback = true
+            LeeoStoreFallback.markActive()
         }
 
         container.viewContext.automaticallyMergesChangesFromParent = true
@@ -57,21 +55,3 @@ class PersistenceController {
 }
 
 // MARK: - 저장소를 못 연 날의 안내
-
-extension View {
-    /// 임시 저장소로 열렸으면 한 번 알린다. 앱의 맨 바깥 화면에 붙인다.
-    func storeFallbackNotice() -> some View {
-        modifier(StoreFallbackNotice())
-    }
-}
-
-private struct StoreFallbackNotice: ViewModifier {
-    @State private var isPresented = PersistenceController.shared.isFallback
-
-    func body(content: Content) -> some View {
-        content.alert("기록을 열지 못했어요", isPresented: $isPresented) {
-        } message: {
-            Text("저장된 기록은 지워지지 않았어요. 다만 지금 적는 내용은 저장되지 않으니, 앱을 껐다 켜 보세요.")
-        }
-    }
-}
