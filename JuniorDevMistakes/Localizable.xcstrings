@@ -1192,6 +1192,12 @@
             "value" : "%lld個"
           }
         },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld개"
+          }
+        },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1374,6 +1380,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld個 完了"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld개 완료"
           }
         },
         "nb" : {
@@ -1560,6 +1572,12 @@
             "value" : "%lld個のカテゴリがロックされています"
           }
         },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld개 카테고리가 잠겨 있습니다"
+          }
+        },
         "nb" : {
           "stringUnit" : {
             "state" : "translated",
@@ -1742,6 +1760,12 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "%lld件"
+          }
+        },
+        "ko" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%lld개 항목"
           }
         },
         "nb" : {
