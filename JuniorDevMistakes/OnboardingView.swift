@@ -55,7 +55,7 @@ struct OnboardingView: View {
                     Spacer()
                     if !isLastPage {
                         Button("건너뛰기") { onFinish() }
-                            .font(.system(.subheadline, design: .rounded))
+                            .font(.system(.body, design: .rounded))
                             .foregroundStyle(.white.opacity(0.6))
                             .padding(.horizontal, 24)
                             .padding(.top, 16)
@@ -147,7 +147,7 @@ struct OnboardingView: View {
                     .lineSpacing(4)
 
                 Text(page.description)
-                    .font(.system(.callout, design: .rounded))
+                    .font(.system(.body, design: .rounded))
                     .foregroundStyle(.white.opacity(0.72))
                     .multilineTextAlignment(.center)
                     .lineSpacing(4)

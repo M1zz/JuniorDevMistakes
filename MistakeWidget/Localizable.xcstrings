@@ -174,7 +174,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Sieh jeden Tag einen Fehler und was du stattdessen tun kannst – direkt auf dem Home-Bildschirm."
+            "value": "Sieh jeden Tag einen Fehler und was du stattdessen tun kannst, direkt auf dem Home-Bildschirm."
           }
         },
         "el": {
@@ -258,7 +258,7 @@
         "ru": {
           "stringUnit": {
             "state": "translated",
-            "value": "Каждый день — одна ошибка и что делать вместо неё, прямо на экране «Домой»."
+            "value": "Каждый день одна ошибка и что делать вместо неё, прямо на экране «Домой»."
           }
         },
         "sv": {

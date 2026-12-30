@@ -232,7 +232,7 @@ struct BookmarkListView: View {
                                 .font(.system(.body, design: .rounded, weight: .semibold))
                                 .foregroundStyle(.primary)
                             Text("상세 화면에서 북마크 버튼을 눌러\n나중에 볼 항목을 저장하세요")
-                                .font(.system(.subheadline, design: .rounded))
+                                .font(.system(.body, design: .rounded))
                                 .foregroundStyle(Color.subText)
                                 .multilineTextAlignment(.center)
                                 .lineSpacing(2)
@@ -363,7 +363,7 @@ struct SettingsView: View {
                         showResetAlert = true
                     } label: {
                         Label("모든 데이터 초기화", systemImage: "trash")
-                            .font(.system(.subheadline, design: .rounded))
+                            .font(.system(.body, design: .rounded))
                     }
                 } header: {
                     Text("데이터")
@@ -374,7 +374,7 @@ struct SettingsView: View {
                     // 앞으로 만들 기능 — 원본은 StoreKitManager.swift 의 roadmap
                     NavigationLink { LeeoRoadmapView<JuniorDevMistakesSpec>() } label: {
                         Label(LeeoRoadmapText.entry, systemImage: "calendar")
-                            .font(.system(.subheadline, design: .rounded))
+                            .font(.system(.body, design: .rounded))
                     }
                     LeeoShareAppLink<JuniorDevMistakesSpec>()
                     // 피드백 보내기 · 보낸 의견과 답장 · 리뷰 남기기 · Siri와 단축어 · 함께 쓰는 앱 ·

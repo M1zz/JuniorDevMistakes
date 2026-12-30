@@ -83,7 +83,7 @@ final class StoreKitManager: ObservableObject {
                 // Ask to Buy / 결제 승인 대기 등
                 infoMessage = String(localized: "구매 요청이 접수되었습니다. 승인이 완료되면 자동으로 잠금이 해제됩니다.")
             case .userCancelled:
-                break // 사용자가 취소 — 오류 아님
+                break // 사용자가 취소: 오류 아님
             @unknown default:
                 break
             }
