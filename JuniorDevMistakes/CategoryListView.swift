@@ -228,7 +228,7 @@ struct CategoryListView: View {
                     .font(.system(.title2, design: .rounded, weight: .bold))
                     .foregroundStyle(.white)
                 Text("\(manager.totalChecked) / 100 경험 완료")
-                    .font(.system(.subheadline, design: .rounded, weight: .medium))
+                    .font(.system(.body, design: .rounded, weight: .medium))
                     .foregroundStyle(.white)
             }
             .frame(maxWidth: .infinity, alignment: .leading)
@@ -257,7 +257,7 @@ struct CategoryCard: View {
 
     private var countBadge: some View {
         Text("\(checked)/\(total)")
-            .font(.system(.footnote, design: .rounded, weight: .semibold))
+            .font(.system(.body, design: .rounded, weight: .semibold))
             .contentTransition(.numericText(value: Double(checked)))
             .animation(reduceMotion ? nil : .default, value: checked)
             .foregroundStyle(color.readable)
@@ -303,10 +303,10 @@ struct CategoryCard: View {
             VStack(alignment: .leading, spacing: 8) {
                 HStack(spacing: 6) {
                     Text("\(category.id + 1).")
-                        .font(.system(.caption, design: .rounded, weight: .semibold))
+                        .font(.system(.body, design: .rounded, weight: .semibold))
                         .foregroundStyle(color.readable)
                     Text(category.title)
-                        .font(.system(.callout, design: .rounded, weight: .bold))
+                        .font(.system(.body, design: .rounded, weight: .bold))
                         .foregroundStyle(isLocked ? Color.subText : .primary)
                 }
 

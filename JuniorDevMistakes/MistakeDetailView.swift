@@ -120,7 +120,7 @@ struct MistakeDetailView: View {
             VStack(alignment: .leading, spacing: 12) {
                 HStack {
                     Text(item.numberString)
-                        .font(.system(.subheadline, design: .monospaced, weight: .bold))
+                        .font(.system(.body, design: .monospaced, weight: .bold))
                         .foregroundStyle(.white)
                         .padding(.horizontal, 10)
                         .padding(.vertical, 4)
@@ -181,7 +181,7 @@ struct MistakeDetailView: View {
                     .foregroundStyle(AppTheme.retroAmber)
                     .accessibilityHidden(true)
                 Text("회고 질문")
-                    .font(.system(.callout, design: .rounded, weight: .bold))
+                    .font(.system(.body, design: .rounded, weight: .bold))
                     .foregroundStyle(AppTheme.retroAmberText)
             }
             .padding(.bottom, 2)
@@ -211,11 +211,11 @@ struct MistakeDetailView: View {
                         .font(.system(size: 16))
                         .foregroundStyle(AppTheme.retroAmber)
                     Text("나의 회고 기록")
-                        .font(.system(.callout, design: .rounded, weight: .bold))
+                        .font(.system(.body, design: .rounded, weight: .bold))
                 }
                 Spacer()
                 Text("\(manager.entries(for: item.id).count)개")
-                    .font(.system(.caption, design: .rounded, weight: .semibold))
+                    .font(.system(.body, design: .rounded, weight: .semibold))
                     .foregroundStyle(AppTheme.retroAmberText)
                     .padding(.horizontal, 8)
                     .padding(.vertical, 3)
@@ -227,7 +227,7 @@ struct MistakeDetailView: View {
                 VStack(alignment: .leading, spacing: 8) {
                     HStack {
                         Text("Q\(entry.questionIndex + 1)")
-                            .font(.system(.caption2, design: .rounded, weight: .bold))
+                            .font(.system(.body, design: .rounded, weight: .bold))
                             .foregroundStyle(.white)
                             .padding(.horizontal, 8)
                             .padding(.vertical, 3)
@@ -243,7 +243,7 @@ struct MistakeDetailView: View {
                         Spacer()
 
                         Text(entry.date, style: .date)
-                            .font(.system(.caption2, design: .rounded))
+                            .font(.system(.body, design: .rounded))
                             .foregroundStyle(Color.subText)
 
                         Button {
@@ -260,7 +260,7 @@ struct MistakeDetailView: View {
                     }
 
                     Text(entry.answer)
-                        .font(.system(.subheadline, design: .rounded))
+                        .font(.system(.body, design: .rounded))
                         .foregroundStyle(.primary)
                         .fixedSize(horizontal: false, vertical: true)
                         .lineSpacing(3)
@@ -360,7 +360,7 @@ struct ContentSection: View {
                     .accessibilityHidden(true)
 
                 Text(title)
-                    .font(.system(.callout, design: .rounded, weight: .bold))
+                    .font(.system(.body, design: .rounded, weight: .bold))
                     .foregroundStyle(color.readable)
                     .accessibilityAddTraits(.isHeader)
             }
@@ -392,7 +392,7 @@ struct RetroQuestionCard: View {
         Button(action: onTap) {
             HStack(alignment: .top, spacing: 12) {
                 Text("Q\(questionIndex + 1)")
-                    .font(.system(.caption, design: .rounded, weight: .bold))
+                    .font(.system(.body, design: .rounded, weight: .bold))
                     .foregroundStyle(.white)
                     .frame(width: 30, height: 30)
                     .background(
@@ -405,7 +405,7 @@ struct RetroQuestionCard: View {
                     )
 
                 Text(question)
-                    .font(.system(.subheadline, design: .rounded))
+                    .font(.system(.body, design: .rounded))
                     .foregroundStyle(.primary)
                     .fixedSize(horizontal: false, vertical: true)
                     .multilineTextAlignment(.leading)
@@ -452,11 +452,11 @@ struct RetroAnswerSheet: View {
                 // Context card
                 VStack(alignment: .leading, spacing: 8) {
                     Text(item.numberString)
-                        .font(.system(.caption2, design: .monospaced, weight: .bold))
+                        .font(.system(.body, design: .monospaced, weight: .bold))
                         .foregroundStyle(Color.subText)
 
                     Text(item.mistake)
-                        .font(.system(.subheadline, design: .rounded, weight: .medium))
+                        .font(.system(.body, design: .rounded, weight: .medium))
                         .foregroundStyle(Color.subText)
                         .lineSpacing(2)
                 }
@@ -470,10 +470,10 @@ struct RetroAnswerSheet: View {
                 // The question
                 HStack(alignment: .top, spacing: 10) {
                     Text("Q\(questionIndex + 1)")
-                        .font(.system(.footnote, design: .rounded, weight: .bold))
+                        .font(.system(.body, design: .rounded, weight: .bold))
                         .foregroundStyle(AppTheme.retroAmberText)
                     Text(item.retroQuestions[questionIndex])
-                        .font(.system(.subheadline, design: .rounded, weight: .semibold))
+                        .font(.system(.body, design: .rounded, weight: .semibold))
                         .fixedSize(horizontal: false, vertical: true)
                         .lineSpacing(2)
                 }
@@ -483,7 +483,7 @@ struct RetroAnswerSheet: View {
                     .focused($isFocused)
                     .frame(minHeight: 150)
                     .padding(10)
-                    .font(.system(.subheadline, design: .rounded))
+                    .font(.system(.body, design: .rounded))
                     .background(Color(.systemGray6))
                     .clipShape(RoundedRectangle(cornerRadius: 14))
                     .overlay(
@@ -494,7 +494,7 @@ struct RetroAnswerSheet: View {
                         Group {
                             if answer.isEmpty {
                                 Text("여기에 답변을 작성하세요...")
-                                    .font(.system(.subheadline, design: .rounded))
+                                    .font(.system(.body, design: .rounded))
                                     .foregroundStyle(Color.subText)
                                     .padding(.leading, 14)
                                     .padding(.top, 18)
@@ -536,7 +536,7 @@ struct RetroAnswerSheet: View {
                         dismiss()
                     }
                     .disabled(answer.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty)
-                    .font(.system(.subheadline, design: .rounded, weight: .bold))
+                    .font(.system(.body, design: .rounded, weight: .bold))
                     .foregroundStyle(answer.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty ? .secondary : AppTheme.primary)
                 }
             }
