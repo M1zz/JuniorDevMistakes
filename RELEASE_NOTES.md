@@ -1,5 +1,157 @@
 # 실수 100 릴리즈 노트
 
+## 2026.53.2
+
+### 앱스토어 (한국어)
+
+실수 100개가 한국어로 제대로 나와요
+앱과 위젯의 글자가 더 커졌어요
+진행률이 더 부드럽게 움직여요
+
+### App Store (en)
+
+All 100 mistakes now show in Korean
+Larger text in the app and widgets
+Progress moves more smoothly
+
+### App Store (en-GB)
+
+All 100 mistakes now show in Korean
+Larger text in the app and widgets
+Progress moves more smoothly
+
+### App Store (zh-Hans)
+
+韩语设备上 100 个错误正确显示韩语
+应用和小组件的文字更大了
+进度变化更流畅
+
+### App Store (zh-Hant)
+
+韓文裝置上 100 個錯誤正確顯示韓文
+App 和小工具的文字更大了
+進度變化更流暢
+
+### App Store (ja)
+
+韓国語の端末で100個のミスが韓国語で出ます
+アプリとウィジェットの文字を大きくしました
+進捗の動きがよりなめらかになりました
+
+### App Store (Russian)
+
+Все 100 ошибок теперь есть на корейском
+Текст в приложении и виджетах крупнее
+Прогресс меняется плавнее
+
+### App Store (Spanish)
+
+Los 100 errores ya se ven en coreano
+Texto más grande en la app y los widgets
+El progreso se mueve con más suavidad
+
+### App Store (German)
+
+Alle 100 Fehler jetzt auf Koreanisch
+Größere Schrift in App und Widgets
+Der Fortschritt bewegt sich flüssiger
+
+### App Store (French)
+
+Les 100 erreurs s’affichent en coréen
+Texte agrandi dans l’app et les widgets
+La progression s’anime en douceur
+
+### App Store (Italian)
+
+I 100 errori ora appaiono in coreano
+Testo più grande nell’app e nei widget
+I progressi si muovono più fluidi
+
+### App Store (pt-BR)
+
+Os 100 erros agora aparecem em coreano
+Texto maior no app e nos widgets
+O progresso se move com mais suavidade
+
+### App Store (Thai)
+
+ข้อผิดพลาด 100 ข้อแสดงเป็นภาษาเกาหลี
+ตัวอักษรในแอปและวิดเจ็ตใหญ่ขึ้น
+ความคืบหน้าเคลื่อนไหวลื่นขึ้น
+
+### App Store (Vietnamese)
+
+100 lỗi nay hiện đúng bằng tiếng Hàn
+Chữ trong ứng dụng và tiện ích lớn hơn
+Tiến độ chuyển động mượt hơn
+
+### App Store (Czech)
+
+Všech 100 chyb je nyní i v korejštině
+Větší text v aplikaci a widgetech
+Postup se mění plynuleji
+
+### App Store (Danish)
+
+Alle 100 fejl vises nu på koreansk
+Større tekst i appen og widgets
+Fremskridt bevæger sig mere jævnt
+
+### App Store (Greek)
+
+Και τα 100 λάθη πλέον στα κορεατικά
+Μεγαλύτερα γράμματα σε εφαρμογή, widget
+Η πρόοδος κινείται πιο ομαλά
+
+### App Store (Finnish)
+
+Kaikki 100 virhettä näkyvät nyt koreaksi
+Isompi teksti apissa ja widgeteissä
+Edistyminen liikkuu sulavammin
+
+### App Store (Indonesian)
+
+100 kesalahan kini tampil bahasa Korea
+Teks di aplikasi dan widget lebih besar
+Progres bergerak lebih mulus
+
+### App Store (Norwegian Bokmål)
+
+Alle 100 feil vises nå på koreansk
+Større tekst i appen og widgetene
+Fremdriften beveger seg jevnere
+
+### App Store (Dutch)
+
+Alle 100 fouten nu in het Koreaans
+Grotere tekst in de app en widgets
+Voortgang beweegt vloeiender
+
+### App Store (Polish)
+
+Wszystkie 100 błędów jest po koreańsku
+Większy tekst w aplikacji i widżetach
+Postęp zmienia się płynniej
+
+### App Store (Swedish)
+
+Alla 100 misstag visas nu på koreanska
+Större text i appen och widgetarna
+Framstegen rör sig mjukare
+
+### App Store (Turkish)
+
+100 hatanın hepsi artık Korece görünüyor
+Uygulama ve widget yazıları büyüdü
+İlerleme daha akıcı hareket ediyor
+
+### App Store (Arabic)
+
+الأخطاء المئة تظهر الآن بالكورية
+نص أكبر في التطبيق والأدوات
+يتحرك التقدم بسلاسة أكبر
+
 ## 2026.53.1
 
 ### 앱스토어 (한국어)
