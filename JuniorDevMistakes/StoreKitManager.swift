@@ -257,7 +257,7 @@ extension JuniorDevMistakesSpec {
         .init(id: "notify.daily", status: .building,
               title: String(localized: "오늘의 실수 알림", comment: "Roadmap item: notify.daily"),
               detail: String(localized: "하루에 하나씩, 정한 시간에 실수를 알려 줘요.", comment: "Roadmap item detail: notify.daily")),
-        .init(id: "widget.home", status: .building,
+        .init(id: "widget.home", status: .shipped("2026.52.1"),
               title: String(localized: "홈 화면 위젯", comment: "Roadmap item: widget.home"),
               detail: String(localized: "실수 하나와 대신 할 일을 날마다 홈 화면에서 봐요.", comment: "Roadmap item detail: widget.home")),
         .init(id: "mistake.custom", status: .planned,
